@@ -62,3 +62,26 @@
 - **非零 `EXP` 的 `ContPak` 读档截图未视觉提交**：调试存桩停在未提交 Slot 0 状态；静态检查确认 `POWER   :%d  EXP:%3d` 在 `EXP=0..999` 严格定宽 `19` 字符。
 - **MAME 0.289 未运行测试**：本机缺少 `pifntsc.bin`、`normpnt.rom`、`normslp.rom`。
 - 机器可读汇总：[data/qa_report_v3.4.json](../data/qa_report_v3.4.json)。
+
+---
+
+# QA 测试报告 (`v3.6` 最新推荐版)
+
+被测 ROM：`Daikatana_JP_zh_v3.6.z64`（SHA-256 `f06653286631a3487906a2062928d1f8e2cc44c5e67bd8df81c95d17bd849a86`，CRC `DA9A97FA / 01AFD0BA`，PJ64 RDB 键 `[DA9A97FA-01AFD0BA-C:4A]`）。
+对应 IPS：`patch/Daikatana_JP_zh_v3.6.ips`（`346,806 B`，`460` records，SHA-256 `d19659c7b24c8555d6ee6e7b0e499b8419c0d2791390db941a268a18214891cd`，对干净原盘 V64→Z64 逐字节往返精确一致）。
+
+## 7. `v3.6` 根因修复与实测证据
+
+| 问题（用户实机/RetroArch 反馈） | 根因 | `v3.6` 修复 | 复测证据 |
+| --- | --- | --- | --- |
+| 关卡内对话乱码（`Ep1M1` 机枪房 `子軍消消 ... 麼費抗首姓阻戒去話是錢`） | `Game` 覆盖层加载的 `10` 个内嵌剧情包（`Ep1M1..Ep4M2`，`121` 条）经 `sub_801AD598 → sub_801AD4A8` 读取中文 `0xFD0000` 字库，但此前仍保留日版旧字形索引 | 全量翻译并重编码全部 `10` 个包（追加 `137` 个繁体旧字形至 `1,237` 字，`0xFD0000..0xFD9AA0`，保留 Demo `0..1099` 索引零偏移）；全盘审计零残余 Shift-JIS 串、零坏索引 | **10 / 10 PASS**（[v35_all10_ingame_msgs_grid.png](images/v35_all10_ingame_msgs_grid.png)，在 `v3.6` 原样保留）；`Ep1M1[05]` 亦在 Steam RetroArch `mupen64plus_next_libretro.dll` 实测通过（[ra_ab_v34_vs_v36.png](images/ra_ab_v34_vs_v36.png)） |
+| 游戏中 `START` 暂停菜单 / `OPTION` / `BUTTON CONFIG` 左半边 / 主菜单中文全部消失 | `v3.3`、`v3.4` 及早期 `v3.5` 构建脚本导入顺序 Bug：`mips_hook_v34` 先设 `CACHE_SLOTS=48`，后导入 `build_zh_v3 → mips_hook_v3` 又静默覆盖回 `64`（`0x40`）；当 `MainSelect(7)+OPTION(40)+BUTTON CONFIG(8)=55 > 48` 时，槽 `48`（`0x80183800 = TABLE_VA`）覆写旁注表头 `count=107` 为 `0x0000`，导致全游戏动态旁注永久消失 | `mips_hook_v35.assemble_hook()` 汇编前强制锁定 `CACHE_SLOTS=48`；`build_v36.py` 新增硬性二进制断言校验 `0x801AD21C`、`0x801AD230`、`0x801AD258` 均编码 `0x30` | **PASS**（零改 ROM 自然按键遍历 A/B 对照：[v34_vs_v36_PROOF.png](images/v34_vs_v36_PROOF.png)——上排 `v3.4` 全丢，下排 `v3.6` 全留！） |
+| `Opt_Sensitivity` 的 `SLOW 慢` / `FAST 快` 贴近滑块 | 侧边定位太靠近滑条 | 移至 `MODE_BELOW` 下方居中 | **PASS**（[v35_pause_opt_matrix.png](images/v35_pause_opt_matrix.png)） |
+| 演示模式 `Demo 00` 底部闪烁细条 | 未修改原盘与汉化版在 `GLideN64` 下底部 `y=469..473` 完全一致（`max=64`），而 `Glide64mk2` / `angrylion-plus` 原盘为纯黑（`0`） | 非汉化问题，属原游戏 + `GLideN64` 过扫描边界未清屏 | 对照图：[repro_ra_sheet.png](images/repro_ra_sheet.png)（RetroArch 设 `mupen64plus-OverscanBottom` 为 `6`～`8` px 即可隐藏） |
+
+## 8. 诚实说明
+
+- `v3.5`（初始构建）仍含 `CACHE_SLOTS=64` Bug，故未单独发布补丁（仅保留 `data/build_report_v3.5.json`）；上表 `v35_all10_ingame_msgs_grid.png` 与 `v35_pause_opt_matrix.png` 采自 `v3.5`，`v3.6` 完整保留其 `10` 关剧情包与 `SLOW`/`FAST` 布局并修复缓存槽上限。
+- `v3.6` 未重新录制演示视频（Release `v3.1` 保留历史 5 分钟演示视频）。
+- 在原生 `240p` 软件精确 RDP（`angrylion-plus`）下，低分模式暂停/`OPTION` 的 `0.5×` 最近邻缩放笔画略糊（试过 `0.75×` 会与游戏内 `OPTION` 顶部 4 行重叠，故保留 `0.5×`）。
+- 继承 `v3.4` 未完成边界：纯手工 18 关自然全通关、MiSTer FPGA 接显示器/采集卡现场复测、非零 `EXP` 读档实拍仍待后续补充。

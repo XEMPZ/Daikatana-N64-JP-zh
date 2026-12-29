@@ -1,0 +1,135 @@
+{
+  "version": "v3.5",
+  "out_sha256": "1fd0c5cdc4ed5f81166229b887006fa5fc7ea2b1bd8f70b56d7fbe9d210c28aa",
+  "ips_bytes": 346806,
+  "ips_records": 460,
+  "changed_bytes": 334179,
+  "changed_pct": 1.9919,
+  "crc1": "DA9A945A",
+  "crc2": "FFEBEE44",
+  "pj64_rdb_key": "[DA9A945A-FFEBEE44-C:4A]",
+  "cache_slots": 48,
+  "sl_rdram_range": "0x80183800..0x80185000",
+  "sl_rom_range": "0xfb0000..0xfb1800",
+  "side_label_patterns": 107,
+  "side_label_table_bytes": 2920,
+  "side_label_code_bytes": 1204,
+  "stage_names_count": 18,
+  "ui_glyphs": 189,
+  "ui_stats": {
+    "msg16": 184,
+    "zgdh16": 5,
+    "msg12": 184,
+    "zgdh12": 5,
+    "zgdh16_chars": [
+      "檔",
+      "帕",
+      "擊",
+      "狀",
+      "溫"
+    ]
+  },
+  "demo_glyphs": 1237,
+  "demo_base_glyphs": 1100,
+  "ingame_new_glyphs": 137,
+  "demo_msg_eblc": 1155,
+  "demo_zgdh_fill": 81,
+  "demo_font_rom_end": "0xfd9aa0",
+  "colloquial_rewrites": 14,
+  "ingame_bundles_patched": [
+    {
+      "stage": "Ep1M1",
+      "msgs": 7,
+      "dec_bytes": 278,
+      "orig_dec": 416,
+      "slot": 304
+    },
+    {
+      "stage": "Ep1M2",
+      "msgs": 13,
+      "dec_bytes": 910,
+      "orig_dec": 1292,
+      "slot": 912
+    },
+    {
+      "stage": "Ep1M3",
+      "msgs": 14,
+      "dec_bytes": 276,
+      "orig_dec": 362,
+      "slot": 304
+    },
+    {
+      "stage": "Ep1M4",
+      "msgs": 6,
+      "dec_bytes": 250,
+      "orig_dec": 326,
+      "slot": 272
+    },
+    {
+      "stage": "Ep2M1",
+      "msgs": 10,
+      "dec_bytes": 796,
+      "orig_dec": 1106,
+      "slot": 560
+    },
+    {
+      "stage": "Ep2M2",
+      "msgs": 17,
+      "dec_bytes": 744,
+      "orig_dec": 1060,
+      "slot": 752
+    },
+    {
+      "stage": "Ep3M1",
+      "msgs": 19,
+      "dec_bytes": 3170,
+      "orig_dec": 4640,
+      "slot": 2640
+    },
+    {
+      "stage": "Ep3M4",
+      "msgs": 9,
+      "dec_bytes": 1082,
+      "orig_dec": 1504,
+      "slot": 1072
+    },
+    {
+      "stage": "Ep4M1",
+      "msgs": 19,
+      "dec_bytes": 1966,
+      "orig_dec": 2656,
+      "slot": 1696
+    },
+    {
+      "stage": "Ep4M2",
+      "msgs": 7,
+      "dec_bytes": 194,
+      "orig_dec": 234,
+      "slot": 176
+    }
+  ],
+  "relocated_bundles": [
+    [
+      "res_AB",
+      "0x2fc9b0",
+      "0xf90000",
+      5321,
+      5104
+    ],
+    [
+      "btn_diagram_CI8",
+      "0x32c6d0",
+      "0xf914d0",
+      109492,
+      104272
+    ]
+  ],
+  "free_tail_remaining": 228572,
+  "v35_changes": [
+    "All v3.4 fixes preserved (6KB DMA-safe RDRAM side-label block, CACHE_SLOTS=48, suffix matcher for 8 pickup/skill banners, Ep4M6 fix, ContPak POWER/EXP fix, localized 312x312 CI8 controller diagram).",
+    "CRITICAL FIX: Translated & re-encoded ALL 10 Game overlay in-game message bundles (Ep1M1..Ep4M2, 121 entries) loaded to 0x8017C800 via sub_801AD598 -> sub_801AD4A8 -> 0xFD0000; eliminates ALL garbled valid Hanzi in-game dialogues (including Ep1M1 turret room '子軍消消 ...'). Appended 137 new Traditional Kyujitai glyphs at IDs 1100..1236 (1237 total, 0xFD0000..0xFD9AA0).",
+    "POLISH: Moved Opt_Sensitivity 'SLOW' and 'FAST' side-labels to MODE_BELOW so neither touches the slider bar.",
+    "NOTE: Kept low-res 320x240 Pause/In-Game OPTION side-labels at 0.5x after testing 0.75x (0.75x overlapped top 4 rows of In-Game OPTION); crisp with zero overlap on GLideN64/Glide64mk2/Rice. Documented honest 240p native angrylion-plus nearest-neighbor downsample limit."
+  ],
+  "status": "superseded_by_v3.6_cache_slots_bug"
+}

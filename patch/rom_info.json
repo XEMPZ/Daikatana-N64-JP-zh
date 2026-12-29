@@ -7,6 +7,17 @@
     "sha256_v64_n64": "6b0078ecf8b0db689b0d300c68ae3ca2ecee52088b2b7dc9b9c98bbe7916c261"
   },
   "patches": {
+    "v3.6": {
+      "ips": "Daikatana_JP_zh_v3.6.ips",
+      "ips_bytes": 346806,
+      "ips_records": 460,
+      "ips_sha256": "d19659c7b24c8555d6ee6e7b0e499b8419c0d2791390db941a268a18214891cd",
+      "output_sha256": "f06653286631a3487906a2062928d1f8e2cc44c5e67bd8df81c95d17bd849a86",
+      "crc": "DA9A97FA / 01AFD0BA",
+      "pj64_rdb_key": "[DA9A97FA-01AFD0BA-C:4A]",
+      "status": "recommended",
+      "description": "最新推荐版：修复全游戏 10 个关卡内嵌剧情包乱码（121 条，字库扩容至 1,237 字）、根治 CACHE_SLOTS 导入覆盖导致暂停/OPTION/BUTTON CONFIG/主菜单动态旁注消失的致命 Bug（强制锁定 48 槽并加二进制断言）、SLOW/FAST 移至滑块下方居中"
+    },
     "v3.4": {
       "ips": "Daikatana_JP_zh_v3.4.ips",
       "ips_bytes": 333545,
