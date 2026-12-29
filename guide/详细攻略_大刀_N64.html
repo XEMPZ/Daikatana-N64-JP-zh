@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大刀 (John Romero's Daikatana) N64 详细攻略</title>
+<style>
+:root{--nav-w:300px;}
+*{box-sizing:border-box;}
+body{margin:0;font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Source Han Sans SC",sans-serif;color:#222;background:#fff;line-height:1.75;}
+#nav{position:fixed;top:0;left:0;width:var(--nav-w);height:100vh;overflow-y:auto;background:#1f2933;color:#cbd5e1;padding:18px 12px;border-right:1px solid #0b0f14;}
+#nav h2{font-size:14px;color:#fff;margin:0 0 12px;font-weight:700;letter-spacing:2px;border-bottom:1px solid #334155;padding-bottom:8px;}
+#nav ul{list-style:none;margin:0;padding:0;}
+#nav li{margin:1px 0;}
+#nav a{display:block;color:#cbd5e1;text-decoration:none;font-size:13px;padding:5px 8px;border-radius:4px;line-height:1.4;}
+#nav a:hover{background:#334155;color:#fff;}
+#nav a.active{background:#2563eb;color:#fff;}
+#nav ul ul a{font-size:12px;padding-left:22px;color:#94a3b8;}
+#nav ul ul ul a{padding-left:40px;color:#64748b;}
+#content{margin-left:var(--nav-w);padding:36px 52px 90px;max-width:1000px;}
+h1{font-size:27px;border-bottom:3px solid #2563eb;padding-bottom:12px;color:#1e3a8a;margin-top:0;}
+h2{font-size:22px;margin-top:42px;border-left:6px solid #2563eb;padding-left:14px;color:#1e40af;}
+h3{font-size:18px;margin-top:28px;color:#1d4ed8;}
+h4{font-size:15px;color:#3730a3;}
+p{margin:11px 0;}
+table.guide{border-collapse:collapse;margin:16px 0;width:100%;font-size:13.5px;}
+table.guide th,table.guide td{border:1px solid #cbd5e1;padding:7px 11px;text-align:left;vertical-align:top;}
+table.guide th{background:#e0e7ff;color:#1e3a8a;font-weight:700;}
+table.guide tr:nth-child(even) td{background:#f8fafc;}
+pre.code{background:#0f172a;color:#e2e8f0;padding:16px 18px;border-radius:8px;overflow-x:auto;font-size:13px;line-height:1.55;white-space:pre;}
+code{background:#eef2ff;color:#3730a3;padding:1px 6px;border-radius:4px;font-family:"Consolas","Courier New",monospace;font-size:12.5px;}
+pre.code code{background:none;color:inherit;padding:0;}
+blockquote{border-left:4px solid #f59e0b;background:#fffbeb;margin:14px 0;padding:10px 18px;color:#78350f;border-radius:0 6px 6px 0;}
+ul{margin:11px 0;padding-left:26px;}
+li{margin:5px 0;}
+hr{border:none;border-top:1px solid #e5e7eb;margin:30px 0;}
+.totop{position:fixed;right:24px;bottom:24px;background:#2563eb;color:#fff;padding:10px 16px;border-radius:24px;text-decoration:none;font-size:13px;box-shadow:0 2px 8px rgba(0,0,0,.3);}
+</style>
+</head>
+<body>
+<nav id="nav">
+<h2>目录导航</h2>
+<ul><li><a href="#sec1">John Romero's Daikatana（大刀）N64 日版详细攻略</a><ul><li><a href="#sec2">一、基本操作</a><ul><li><a href="#sec3">1.1 N64 手柄默认键位（常规摇杆模式）</a></li><li><a href="#sec4">1.2 菜单与选项指令（以日版 ROM 原文对照）</a></li><li><a href="#sec5">1.3 本作特有系统</a></li></ul></li><li><a href="#sec6">二、流程概述</a><ul><li><a href="#sec7">2.1 主线剧情梗概（基于日版过场剧本）</a></li><li><a href="#sec8">2.2 全 4 章 17 关路线总览</a></li></ul></li><li><a href="#sec9">三、关卡详解</a><ul><li><a href="#sec10">3.1 第 1 章：未来日本（2455 AD）</a><ul><li><a href="#sec11">E1M1：<code>MARSH</code>（沼泽）</a></li><li><a href="#sec12">E1M2：<code>SOLITARY</code>（牢房）</a></li><li><a href="#sec13">E1M3：<code>ICE LAB</code>（冰窟）</a></li><li><a href="#sec14">E1M4：<code>VAULT</code>（金库）</a></li></ul></li><li><a href="#sec15">3.2 第 2 章：古希腊（1200 BC）</a><ul><li><a href="#sec16">E2M1：<code>LEMNOS ISLE</code>（利姆诺斯岛）</a></li><li><a href="#sec17">E2M2：<code>CATACOMBS</code>（地下墓穴）</a></li><li><a href="#sec18">E2M3：<code>ACROPOLIS</code>（雅典卫城）</a></li><li><a href="#sec19">E2M4：<code>PARTHENON</code>（帕特农神庙）</a></li></ul></li><li><a href="#sec20">3.3 第 3 章：中世纪挪威（560 AD）</a><ul><li><a href="#sec21">E3M1：<code>PLAGUE VILLAGE</code>（瘟疫村）</a></li><li><a href="#sec22">E3M2：<code>WYNDRAX'S TOWER</code>（温德拉之塔）</a></li><li><a href="#sec23">E3M3：<code>NAHARRE'S TOWER</code>（纳哈雷之塔）与 E3M4：<code>KING GHARROTH'S CASTLE</code>（加罗斯王城堡）</a></li></ul></li><li><a href="#sec24">3.4 第 4 章：近未来旧金山（2030 / 2033 AD）</a><ul><li><a href="#sec25">E4M1：<code>ALCATRAZ</code>（恶魔岛）</a></li><li><a href="#sec26">E4M2：<code>MISHIMA RESEARCH CENTER</code>（三岛研究中心）</a></li><li><a href="#sec27">E4M3：<code>MISHIMA HIDEOUT</code>（三岛秘密基地）</a></li><li><a href="#sec28">E4M4：<code>NAVY SEAL TRAINING COMPLEX</code>（海豹突击训练基地）</a></li><li><a href="#sec29">E4M5：<code>NUCLEAR REACTOR CHAMBER</code>（核反应堆大厅 — 最终战）</a></li></ul></li></ul></li><li><a href="#sec30">四、数据整理</a><ul><li><a href="#sec31">4.1 武器清单（按时代分类）</a></li><li><a href="#sec32">4.2 拾取提示与五维属性</a></li></ul></li><li><a href="#sec33">五、秘籍技巧</a><ul><li><a href="#sec34">5.1 N64 内置手柄秘籍（在关卡标题画面 <code>Stage Name</code> 输入）</a></li><li><a href="#sec35">5.2 GameShark / Action Replay 金手指（美版参考）</a></li><li><a href="#sec36">5.3 实战技巧与已知差异</a></li></ul></li></ul></li></ul>
+</nav>
+<main id="content">
+<h1 id="sec1" class="h1">John Romero's Daikatana（大刀）N64 日版详细攻略</h1>
+<blockquote>- <strong>游戏原名</strong>：John Romero's Daikatana（日版，Kemco 发行/移植，2000-04-07）
+- <strong>机种与版本</strong>：Nintendo 64（严格区分于 PC 版与 GBC 版，关卡结构、武器携带与系统差异极大，<strong>切勿混用 PC 攻略</strong>）
+- <strong>译名标准</strong>：以同级 [名词对照.txt](../名词对照.txt) 及本机日版 ROM 一手字符串为准
+- <strong>资料来源</strong>：<code>ROM_JP_Primary</code>（日版 ROM 一手提取，最高权威）、<code>AlmarsGuides</code>（N64 按键与金手指）、<code>GameFAQs</code>（Simdoom N64 流程摘要）、<code>DaikatanaWiki</code>（N64 差异与武器清单）、<code>Cheats_Ref</code>（手柄秘籍参考）。未核验的房间细节、具体敌人 HP 数值与道具量化数值一律不予臆造。</blockquote>
+<hr>
+<h2 id="sec2" class="h2">一、基本操作</h2>
+<h3 id="sec3" class="h3">1.1 N64 手柄默认键位（常规摇杆模式）</h3>
+<table class="guide"><thead><tr><th>按键</th><th>游戏功能</th><th>备注</th></tr></thead><tbody><tr><td><strong>C 键上 / 下 / 左 / 右</strong></td><td>移动（前进 / 后退 / 左平移 / 右平移）</td><td>经典单摇杆 N64 FPS 布局</td></tr><tr><td><strong>3D 摇杆</strong></td><td>视角转向（默认上下反向，可在设置切换）</td><td>对应 <code>3D STICK TYPE</code></td></tr><tr><td><strong>Z 键</strong></td><td>开火（<code>FIRE WEAPON</code>）</td><td>使用当前装备武器</td></tr><tr><td><strong>R 键</strong></td><td>跳跃（<code>JUMP</code>） / 从下蹲起身</td><td>攀越平台、跨越沟壑</td></tr><tr><td><strong>A 键</strong></td><td>互动（<code>ACTION</code>）：开门、按按钮、拉拉杆、交谈</td><td>日版提示贴图明确：<strong>下蹲 = 先按 A 键，再按 R 键</strong></td></tr><tr><td><strong>B 键</strong></td><td>武器选择（<code>WEAPON SELECT</code>）</td><td>呼出环形武器菜单，用 3D 摇杆选择</td></tr><tr><td><strong>十字键</strong></td><td>切换步行/奔跑；左右快速切枪；多人模式看地图</td><td>按实际配置可能调整</td></tr><tr><td><strong>START 键</strong></td><td>跳过片头 / 暂停游戏</td><td>按住手柄 1 的 START 重启可进入记忆卡管理</td></tr></tbody></table>
+<h3 id="sec4" class="h3">1.2 菜单与选项指令（以日版 ROM 原文对照）</h3>
+<table class="guide"><thead><tr><th>菜单原文</th><th>中文含义</th><th>功能说明</th></tr></thead><tbody><tr><td><code>SINGLE PLAY</code></td><td>单人游戏</td><td>化身宫本宏（<code>HIRO MIYAMOTO</code>），跨越 4 个时代对抗三岛影</td></tr><tr><td><code>MULTI PLAY</code></td><td>多人游戏</td><td>支持 <code>FOR 2/3/4 PLAYERS</code>；含死斗模式（<code>DEATHMATCH</code>）与宝石争夺（<code>JEWEL QUEST</code>：先集齐 5 颗宝石并抵达终点者胜）</td></tr><tr><td><code>OPTION</code></td><td>设置</td><td>含 11 项参数（下表）</td></tr><tr><td><code>LOAD GAME</code> / <code>SAVE GAME</code></td><td>读档 / 存档</td><td>需 N64 记忆卡（<code>Controller Pak</code>），占用 <strong>1 个备注和 3 页空间</strong></td></tr></tbody></table>
+<p><strong><code>OPTION</code>（设置）11 项参数：</strong></p>
+<table class="guide"><thead><tr><th>原文</th><th>中文</th><th>可选值</th></tr></thead><tbody><tr><td><code>SOUND TYPE</code></td><td>声音模式</td><td><code>STEREO</code>（立体声）/ <code>MONO</code>（单声道）</td></tr><tr><td><code>BGM VOLUME</code></td><td>背景音乐</td><td><code>MIN</code> ~ <code>MAX</code></td></tr><tr><td><code>SE VOLUME</code></td><td>音效音量</td><td><code>MIN</code> ~ <code>MAX</code></td></tr><tr><td><code>3D STICK TYPE</code></td><td>摇杆模式</td><td><code>REVERSE FREE</code> / <code>REVERSE FIXED</code> / <code>NORMAL FREE</code> / <code>NORMAL FIXED</code>（说明见下）</td></tr><tr><td><code>3D STICK SENSITIVITY</code></td><td>摇杆灵敏度</td><td><code>SLOW</code> ~ <code>FAST</code></td></tr><tr><td><code>BUTTON CONFIG</code></td><td>按键设置</td><td>自定义按键或选 <code>RESET TO DEFAULT</code>（恢复默认）</td></tr><tr><td><code>AUTO WEAPON MODE</code></td><td>自动切枪</td><td><code>ON</code> / <code>OFF</code>（弹药耗尽自动切换）</td></tr><tr><td><code>CURSOR TYPE</code></td><td>准星样式</td><td><code>NONE</code> / <code>TYPE-1</code> 等</td></tr><tr><td><code>STATUS BAR VISIBILITY</code></td><td>状态栏显示</td><td><code>ON</code> / <code>OFF</code></td></tr><tr><td><code>VIDEO TYPE</code></td><td>画面模式</td><td><code>NORMAL</code>（标准 320×240）/ <code>HIGH</code>（高画质 640×480，<strong>需内存扩展卡</strong>）</td></tr><tr><td><code>BRIGHTNESS</code></td><td>画面亮度</td><td><code>DARK</code> ~ <code>BRIGHT</code></td></tr></tbody></table>
+<h3 id="sec5" class="h3">1.3 本作特有系统</h3>
+<ul><li><strong>五维属性与技能强化</strong>：击败敌人或拾取技能强化道具（<code>YOU GET THE SKILL POWERUP.</code>）获得经验值，可提升 5 项能力，满级提示 <code>MAX %s SKILL!!</code>：<li><code>VITALITY</code>（体力）</li><li><code>ATTACK</code>（攻击）</li><li><code>SPEED</code>（速度）</li><li><code>ACRO</code>（跳跃）</li><li><code>POWER</code>（力量）</li></li><li><strong>内存扩展卡（Expansion Pak）说明（更正第三方误传）</strong>：<li>部分英文资料称 N64 版强制要求扩展卡。<strong>经本机日版 ROM 实测确认</strong>：无扩展卡时可正常运行于 <code>NORMAL</code>（320×240）模式；插入扩展卡后提示“已检测到内存扩展卡。如需启用高画质模式，请在设置菜单中选择”，解锁 <code>HIGH</code>（640×480）模式。</li></li><li><strong>武器跨时代保留</strong>：与 PC 版不同，N64 版部分武器可跨越不同历史时期携带。</li><li><strong>震动包（Rumble Pak）与记忆卡（Controller Pak）</strong>：启动与切关提示在游戏前确认震动包插稳；存读档时需将震动包更换为记忆卡（3 个存档位）。</li><li><strong>多人角色差异</strong>：可选 <code>HIRO MIYAMOTO</code>（宫本宏）、<code>SUPERFLY JOHNSON</code>（苏帕弗莱·约翰逊）、<code>MIKIKO EBIHARA</code>（海老原美纪子）、<code>KAGE MISHIMA</code>（三岛影），四人五维初始分配各异。</li></ul>
+<hr>
+<h2 id="sec6" class="h2">二、流程概述</h2>
+<h3 id="sec7" class="h3">2.1 主线剧情梗概（基于日版过场剧本）</h3>
+<p>公元 2455 年，三岛一族凭借盗取来的抗疫解药与大刀统治世界。反抗组织首领海老原敏郎临终前将传说之刀“大刀”托付给剑术师宫本宏，宏与苏帕弗莱、海老原美纪子一同穿越四个历史节点，追击宿敌三岛影并纠正被篡改的历史。</p>
+<h3 id="sec8" class="h3">2.2 全 4 章 17 关路线总览</h3>
+<pre class="code"><code>[Ep1 未来日本 2455 AD]
+  E1M1 MARSH (沼泽) -&gt; E1M2 SOLITARY (牢房) -&gt; E1M3 ICE LAB (冰窟) -&gt; E1M4 VAULT (金库)
+        |
+        v
+[Ep2 古希腊 1200 BC]
+  E2M1 LEMNOS ISLE (利姆诺斯岛) -&gt; E2M2 CATACOMBS (地下墓穴) -&gt; E2M3 ACROPOLIS (雅典卫城) -&gt; E2M4 PARTHENON (帕特农神庙)
+        |
+        v
+[Ep3 中世纪挪威 560 AD]
+  E3M1 PLAGUE VILLAGE (瘟疫村) -&gt; E3M2 WYNDRAX'S TOWER (温德拉之塔) -&gt; E3M3 NAHARRE'S TOWER (纳哈雷之塔) -&gt; E3M4 KING GHARROTH'S CASTLE (加罗斯王城堡)
+        |
+        v
+[Ep4 近未来旧金山 2030/2033 AD]
+  E4M1 ALCATRAZ (恶魔岛) -&gt; E4M2 MISHIMA RESEARCH CENTER (三岛研究中心) -&gt; E4M3 MISHIMA HIDEOUT (三岛秘密基地) -&gt; E4M4 NAVY SEAL TRAINING COMPLEX (海豹突击训练基地) -&gt; E4M5 NUCLEAR REACTOR CHAMBER (核反应堆大厅 / 最终战)</code></pre>
+<table class="guide"><thead><tr><th>章节</th><th>关号</th><th>英文原名（ROM）</th><th>中文译名</th><th>核心目标与要点</th></tr></thead><tbody><tr><td>第 1 章</td><td>E1M1</td><td><code>MARSH</code></td><td>沼泽</td><td>穿越毒水沼泽外围，进入地下设施</td></tr><tr><td>第 1 章</td><td>E1M2</td><td><code>SOLITARY</code></td><td>牢房</td><td>按楼梯红按钮 → 乘笼梯 → 救出牢房同伴</td></tr><tr><td>第 1 章</td><td>E1M3</td><td><code>ICE LAB</code></td><td>冰窟</td><td>穿过低温实验区与冰水通道，开启主控闸门</td></tr><tr><td>第 1 章</td><td>E1M4</td><td><code>VAULT</code></td><td>金库</td><td>栏杆室 → 双按钮办公室 → 绿核风道 → 警示按钮放桥</td></tr><tr><td>第 2 章</td><td>E2M1</td><td><code>LEMNOS ISLE</code></td><td>利姆诺斯岛</td><td>搜集硬币 → 码头栈桥按 A 唤渡船夫交币登船</td></tr><tr><td>第 2 章</td><td>E2M2</td><td><code>CATACOMBS</code></td><td>地下墓穴</td><td>门上方隐藏通道 → 破墙拿补给 → 墓室竖井撤离</td></tr><tr><td>第 2 章</td><td>E2M3</td><td><code>ACROPOLIS</code></td><td>雅典卫城</td><td>清蜘蛛/骷髅 → 峡谷梯子 → 进入卫城激活机关</td></tr><tr><td>第 2 章</td><td>E2M4</td><td><code>PARTHENON</code></td><td>帕特农神庙</td><td>大理石柱掩体推进 → 主殿侧室拉开关开门</td></tr><tr><td>第 3 章</td><td>E3M1</td><td><code>PLAGUE VILLAGE</code></td><td>瘟疫村</td><td>清理疫病村庄 → 屋内寻钥匙 → 打开木栅门</td></tr><tr><td>第 3 章</td><td>E3M2</td><td><code>WYNDRAX'S TOWER</code></td><td>温德拉之塔</td><td>垂直多层塔楼 → 侧室开关解锁顶层魔门</td></tr><tr><td>第 3 章</td><td>E3M3</td><td><code>NAHARRE'S TOWER</code></td><td>纳哈雷之塔</td><td>追击黑暗法师纳哈雷（具体房间流程待实机补全）</td></tr><tr><td>第 3 章</td><td>E3M4</td><td><code>KING GHARROTH'S CASTLE</code></td><td>加罗斯王城堡</td><td>圣剑碎片与城堡终战（具体房间流程待实机补全）</td></tr><tr><td>第 4 章</td><td>E4M1</td><td><code>ALCATRAZ</code></td><td>恶魔岛</td><td>逃出监狱牢房 → 跨海前往三岛研究中心</td></tr><tr><td>第 4 章</td><td>E4M2</td><td><code>MISHIMA RESEARCH CENTER</code></td><td>三岛研究中心</td><td>高科技走廊突破安保与实验猿，查明解药线索</td></tr><tr><td>第 4 章</td><td>E4M3</td><td><code>MISHIMA HIDEOUT</code></td><td>三岛秘密基地</td><td>升降机 → 室外笼室开关 → 桥与甲胄陈列室</td></tr><tr><td>第 4 章</td><td>E4M4</td><td><code>NAVY SEAL TRAINING COMPLEX</code></td><td>海豹突击训练基地</td><td>拿新星光束轰炮塔 → 泳池水底通道 → 出口电梯</td></tr><tr><td>第 4 章</td><td>E4M5</td><td><code>NUCLEAR REACTOR CHAMBER</code></td><td>核反应堆大厅</td><td>最终决战三岛影（<code>KAGE MISHIMA</code>），可使用大刀</td></tr></tbody></table>
+<blockquote>敌人数据说明：已知各时代代表性敌人（沼泽机械蛙/蚊虫/鳄鱼、三岛守卫、古希腊大小蜘蛛/骷髅战士、实验猿、车载机枪塔、三岛影等）；<strong>具体 HP 数值未从 N64 源码中提取，故不在此编造数值。</strong></blockquote>
+<hr>
+<h2 id="sec9" class="h2">三、关卡详解</h2>
+<blockquote>凡涉及“按按钮 / 开门 / 交谈 / 钻风道”等<strong>触发型步骤</strong>均已按可核验来源完整保留。标有「待实机补全」的关卡表示本次未取得可靠逐房文字源，绝不臆造走法。</blockquote>
+<h3 id="sec10" class="h3">3.1 第 1 章：未来日本（2455 AD）</h3>
+<h4 id="sec11" class="h4">E1M1：<code>MARSH</code>（沼泽）</h4>
+<ul><li>沿高地移动避开泥泞与毒水区域，利用初始武器清除巡逻的三岛守卫与沼泽生物。</li><li>沿地图边缘建筑与角落收集弹药、生命回复与早期护甲。</li><li>推进至对侧重兵把守的双门/隧道入口，触发进入地下设施。</li></ul>
+<h4 id="sec12" class="h4">E1M2：<code>SOLITARY</code>（牢房）</h4>
+<ul><li>清理工业走廊守卫，留意监控探头。</li><li><strong>关键触发 1</strong>：上楼梯后在楼梯栏杆附近的墙面寻找并按下<strong>红色按钮</strong>（开启后续通道）。</li><li><strong>关键触发 2</strong>：沿走廊乘坐<strong>铁笼电梯</strong>进入主牢房区，清除正在折磨同伴的守卫。</li><li><strong>关键触发 3</strong>：接近并打开同伴牢门，<strong>按 A 与同伴交谈</strong>后即可过关。</li></ul>
+<h4 id="sec13" class="h4">E1M3：<code>ICE LAB</code>（冰窟）</h4>
+<ul><li>穿过开场大门进入冷冻区，注意冰面滑步惯性。</li><li>探索侧翼实验室寻找升级武器及解除蒸汽/陷阱的开关；冰拱下存在水下暗道与洞穴补给。</li><li><strong>关键触发</strong>：操作主控室终端按钮，开启深处重型滑门。</li></ul>
+<h4 id="sec14" class="h4">E1M4：<code>VAULT</code>（金库）</h4>
+<pre class="code"><code>起点 -&gt; 多层栏杆室(下层) -&gt; 黑黄条纹走廊 -&gt; 侧办公室[按双按钮]
+                                                  |
+终点过桥 &lt;- 安全室门 &lt;- [警示按钮放桥] &lt;- 灰色风道 &lt;- 绿核室(上层栏杆跳入)</code></pre>
+<ul><li>进入多层栏杆室（Railing Room），走下层通道找到黑黄条纹走廊。</li><li><strong>关键触发 1</strong>：清理工人/守卫房，进入相邻侧办公室<strong>按下两个按钮</strong>。</li><li><strong>关键触发 2</strong>：返回栏杆室跳上<strong>上层栏杆</strong>，抵达带发光绿色核心的房间，跳上上方走道钻入<strong>灰色风道</strong>。</li><li><strong>关键触发 3</strong>：穿过安全室门抵达金库主体，激活<strong>警示按钮</strong>放下跨越深渊的桥梁过关。</li></ul>
+<h3 id="sec15" class="h3">3.2 第 2 章：古希腊（1200 BC）</h3>
+<h4 id="sec16" class="h4">E2M1：<code>LEMNOS ISLE</code>（利姆诺斯岛）</h4>
+<ul><li>清理沿途希腊神话怪物，环岛搜索路径角落，<strong>务必拾取硬币（Coin）</strong>。</li><li><strong>关键触发</strong>：沿山路抵达海岸码头，走到<strong>栈桥最前端按 A 键</strong>召唤渡船夫，交出硬币登船过关。</li></ul>
+<h4 id="sec17" class="h4">E2M2：<code>CATACOMBS</code>（地下墓穴）</h4>
+<ul><li>起点转身走另一侧遗迹路径，注意左侧被堵路径。</li><li><strong>关键触发 1</strong>：<strong>跳上门框上方</strong>发现隐藏的上层爬行通道。</li><li>进入通道经过第一个右转口时，先<strong>击破正前方可破坏墙壁</strong>拿隐藏补给，再折返走该右转口。</li><li>穿过墓室至最终大厅，<strong>左转跳入竖井</strong>进入下一关。</li></ul>
+<h4 id="sec18" class="h4">E2M3：<code>ACROPOLIS</code>（雅典卫城）</h4>
+<ul><li>N64 版面积最大的地图之一；开场先清大小蜘蛛与骷髅战士（注意保持距离防围攻）。</li><li>推进至峡谷底部（石柱后有隐藏物品），<strong>关键触发</strong>：找到<strong>梯子</strong>爬出峡谷进入卫城建筑群。</li><li>室内激活机关开关并清理守卫，开启通往神庙的出口。</li></ul>
+<h4 id="sec19" class="h4">E2M4：<code>PARTHENON</code>（帕特农神庙）</h4>
+<ul><li>户外广场以巨型大理石柱为掩体反击高处远程敌人。</li><li>攻入主殿后注意地板触发伏击，探索主祭坛后方与侧室寻找<strong>墙面开关</strong>，开启后方大门结束第 2 章。</li></ul>
+<h3 id="sec20" class="h3">3.3 第 3 章：中世纪挪威（560 AD）</h3>
+<h4 id="sec21" class="h4">E3M1：<code>PLAGUE VILLAGE</code>（瘟疫村）</h4>
+<ul><li>绕行初始木屋外围清除鼠群与敌兵，善用十字弩等远程武器。</li><li>深入燃烧/破败木屋之间的窄巷，<strong>关键触发</strong>：进屋搜索补给与<strong>钥匙</strong>，解锁被封锁的木栅门前往山谷深处。</li></ul>
+<h4 id="sec22" class="h4">E3M2：<code>WYNDRAX'S TOWER</code>（温德拉之塔）</h4>
+<ul><li>塔外先点杀远程法术敌兵再贴近。</li><li>塔内为垂直螺旋楼梯/木架/升降机结构，失足坠落会损血并被迫重爬。</li><li><strong>关键触发</strong>：逐层探索侧室小书房中的<strong>开关</strong>，解除顶层魔法封门后突破精英守卫。</li></ul>
+<h4 id="sec23" class="h4">E3M3：<code>NAHARRE'S TOWER</code>（纳哈雷之塔）与 E3M4：<code>KING GHARROTH'S CASTLE</code>（加罗斯王城堡）</h4>
+<ul><li>剧情主线：追踪施加诅咒的黑暗法师纳哈雷，收集圣剑碎片并解救因丧亲失控的加罗斯王。</li><li><strong>资料边界说明</strong>：本次已抓取来源未提供这两关可靠的逐房开关顺序，标记为「待实机补全」。</li></ul>
+<h3 id="sec24" class="h3">3.4 第 4 章：近未来旧金山（2030 / 2033 AD）</h3>
+<h4 id="sec25" class="h4">E4M1：<code>ALCATRAZ</code>（恶魔岛）</h4>
+<ul><li>从冰冷牢房脱困并突破监狱防线，前往海湾对岸的三岛研究中心（具体逐房门禁待实机补全）。</li></ul>
+<h4 id="sec26" class="h4">E4M2：<code>MISHIMA RESEARCH CENTER</code>（三岛研究中心）</h4>
+<ul><li>沿高科技走廊推进，应对安保人员与实验猿等敌人，获取三岛盗取解药的相关线索（具体终端顺序待实机补全）。</li></ul>
+<h4 id="sec27" class="h4">E4M3：<code>MISHIMA HIDEOUT</code>（三岛秘密基地）</h4>
+<ul><li>清理初始守卫后，<strong>关键触发</strong>：乘<strong>升降机</strong>上至室外笼室，按下<strong>墙上开关</strong>解除枢纽屏障。</li><li>穿过室外桥梁及陈列日本甲胄的房间，沿出口走廊前进。</li></ul>
+<h4 id="sec28" class="h4">E4M4：<code>NAVY SEAL TRAINING COMPLEX</code>（海豹突击训练基地）</h4>
+<ul><li>开场附近拾取<strong>新星光束（<code>NOVABEAM</code>）</strong>，约两发即可摧毁车载机枪塔。</li><li>穿过电脑终端室乘电梯下行至大型室内泳池。</li><li><strong>关键触发</strong>：<strong>潜入泳池底部</strong>找到水下通道前往下层坡道，清敌后乘最终电梯抵达出口。</li></ul>
+<h4 id="sec29" class="h4">E4M5：<code>NUCLEAR REACTOR CHAMBER</code>（核反应堆大厅 — 最终战）</h4>
+<ul><li><strong>最终 Boss：三岛影（<code>KAGE MISHIMA</code>）</strong>（注：部分资料将其拆分为 E4M5/E4M6 两个场景）。</li><li><strong>核心打法</strong>：</li></ul>
+<p>1. 最终战可装备传说武器<strong>大刀</strong>。 2. 全程采用<strong>绕圈平移（Circle-Strafe）</strong>：按住 <strong>C-Left 或 C-Right</strong> 围绕三岛影大圈移动，同时用 3D 摇杆始终锁定目标，躲避其剑气与突刺。 3. 仅在其挥空或收招硬直时贴近快斩 <strong>1~2 刀</strong>，立即恢复绕圈，切勿贪刀；随时留意场地周围的生命与护甲补给。 4. 击败三岛影后触发结局过场，完成全战役。</p>
+<hr>
+<h2 id="sec30" class="h2">四、数据整理</h2>
+<h3 id="sec31" class="h3">4.1 武器清单（按时代分类）</h3>
+<blockquote>以日版 ROM <code>Game_skill</code> 字符串（22 条）为主，其余维基提及但未在日版技能表确认的武器单独标注。</blockquote>
+<table class="guide"><thead><tr><th>时代</th><th>英文原名（ROM）</th><th>中文译名</th><th>备注</th></tr></thead><tbody><tr><td>时代 1（未来日本）</td><td><code>ION BLASTER</code></td><td>离子炮</td><td>ROM 确认</td></tr><tr><td>时代 1（未来日本）</td><td><code>SHOT CYCLER</code></td><td>连发霰弹</td><td>ROM 确认</td></tr><tr><td>时代 1（未来日本）</td><td><code>C4VIZATERGO</code></td><td>C4炸药</td><td>ROM 确认</td></tr><tr><td>时代 1（未来日本）</td><td><code>SIDE WINDER</code></td><td>响尾蛇</td><td>ROM 确认</td></tr><tr><td>时代 1（未来日本）</td><td><code>SHOCK WAVE</code></td><td>冲击波</td><td>ROM 确认</td></tr><tr><td>时代 1（未来日本）</td><td>Disruptor Glove / Ultimate Gas Hands</td><td>干扰手套 / 终极毒气手</td><td>维基记载，日版技能表未见</td></tr><tr><td>时代 2（古希腊）</td><td><code>DISCUS OF DAEDALUS</code></td><td>代达罗斯飞盘</td><td>ROM 确认</td></tr><tr><td>时代 2（古希腊）</td><td><code>VENOMOUS</code></td><td>毒蛇杖</td><td>ROM 确认</td></tr><tr><td>时代 2（古希腊）</td><td><code>SUNFLARES</code></td><td>太阳耀斑</td><td>ROM 确认</td></tr><tr><td>时代 2（古希腊）</td><td><code>HAMMER</code></td><td>战锤</td><td>ROM 确认（维基作 Hades's Hammer）</td></tr><tr><td>时代 2（古希腊）</td><td><code>POSEIDON TRIDENT</code></td><td>波塞冬三叉戟</td><td>ROM 确认</td></tr><tr><td>时代 2（古希腊）</td><td>Eye of Zeus</td><td>宙斯之眼</td><td>维基记载，日版技能表未见</td></tr><tr><td>时代 3（中世纪挪威）</td><td><code>SILVER CLAW</code></td><td>银爪</td><td>ROM 确认</td></tr><tr><td>时代 3（中世纪挪威）</td><td><code>BOLTER</code></td><td>弩炮</td><td>ROM 确认</td></tr><tr><td>时代 3（中世纪挪威）</td><td><code>BALLISTA</code></td><td>重弩</td><td>ROM 确认</td></tr><tr><td>时代 3（中世纪挪威）</td><td><code>STAVROS STAVE</code></td><td>斯塔夫罗斯杖</td><td>ROM 确认</td></tr><tr><td>时代 3（中世纪挪威）</td><td><code>WYNDRAXS WISP</code></td><td>温德拉幽火</td><td>ROM 确认</td></tr><tr><td>时代 3（中世纪挪威）</td><td><code>NHARRES NIGHTMARE</code></td><td>纳哈雷噩梦</td><td>ROM 确认</td></tr><tr><td>时代 4（近未来旧金山）</td><td><code>GLOCK2020</code></td><td>格洛克2020</td><td>ROM 确认</td></tr><tr><td>时代 4（近未来旧金山）</td><td><code>SLUGGER</code></td><td>重击炮</td><td>ROM 确认</td></tr><tr><td>时代 4（近未来旧金山）</td><td><code>KINETICORE</code> / <code>KINETOCORE</code></td><td>动能核心</td><td>ROM 中存在两种拼写</td></tr><tr><td>时代 4（近未来旧金山）</td><td><code>RIP GUN</code></td><td>撕裂枪</td><td>ROM 确认</td></tr><tr><td>时代 4（近未来旧金山）</td><td><code>NOVABEAM</code></td><td>新星光束</td><td>ROM 确认</td></tr><tr><td>时代 4（近未来旧金山）</td><td><code>META MASER</code></td><td>元能脉泽</td><td>ROM 确认</td></tr><tr><td>时代 4（近未来旧金山）</td><td>Cordite Grenades</td><td>无烟火药手雷</td><td>维基记载，日版技能表未见</td></tr></tbody></table>
+<h3 id="sec32" class="h3">4.2 拾取提示与五维属性</h3>
+<table class="guide"><thead><tr><th>英文原名</th><th>中文译名</th><th>作用</th></tr></thead><tbody><tr><td><code>YOU GET HP RECOVERY!</code></td><td>获得生命回复!</td><td>回复生命值（具体回复量未提取）</td></tr><tr><td><code>YOU GET THE ARMOR!</code></td><td>获得护甲!</td><td>增加护甲（具体数值未提取）</td></tr><tr><td><code>YOU GET THE SKILL POWERUP.</code></td><td>获得技能强化.</td><td>提升经验/技能强化（<code>%s SKILL UP!!</code> / <code>MAX %s SKILL!!</code>）</td></tr><tr><td><code>VITALITY</code> / <code>ATTACK</code> / <code>SPEED</code> / <code>ACRO</code> / <code>POWER</code></td><td>体力 / 攻击 / 速度 / 跳跃 / 力量</td><td>五维角色能力（最高等级据美版金手指上限码为 <code>07</code>）</td></tr></tbody></table>
+<hr>
+<h2 id="sec33" class="h2">五、秘籍技巧</h2>
+<h3 id="sec34" class="h3">5.1 N64 内置手柄秘籍（在关卡标题画面 <code>Stage Name</code> 输入）</h3>
+<table class="guide"><thead><tr><th>效果</th><th>按键序列</th><th>成功反馈</th></tr></thead><tbody><tr><td><strong>选关（Stage Select）</strong></td><td><code>C-Up, C-Right, C-Down, C-Left, R, L, Z, C-Up, C-Right, C-Down, C-Left</code></td><td>听到尖叫音效</td></tr><tr><td><strong>全武器（All Weapons）</strong></td><td><code>C-Left, C-Down, C-Right, C-Up, Z, L, R, C-Left, C-Down, C-Right, C-Up</code></td><td>听到武器音效</td></tr></tbody></table>
+<h3 id="sec35" class="h3">5.2 GameShark / Action Replay 金手指（美版参考）</h3>
+<blockquote><strong>警示</strong>：以下地址来自美版（USA）<code>AlmarsGuides</code> 与 <code>Cheats_Ref</code>，<strong>日版 ROM 内存地址可能发生偏移，切勿直接盲开以免死机。</strong></blockquote>
+<table class="guide"><thead><tr><th>效果</th><th>代码（USA）</th></tr></thead><tbody><tr><td>启用主码（Master Code）</td><td><code>F1192B80 2400</code></td></tr><tr><td>无限生命（Infinite Health）</td><td><code>8020A965 0064</code></td></tr><tr><td>无限护甲（Infinite Armor）</td><td><code>8020A987 0064</code></td></tr><tr><td>无限经验（Infinite Experience）</td><td><code>8020A967 00FF</code></td></tr><tr><td>五维属性最大（Vitality / Attack / Speed / Acro / Power）</td><td><code>8020A969</code> / <code>6B</code> / <code>6D</code> / <code>6F</code> / <code>71</code> <code>0007</code></td></tr><tr><td>全武器无限弹药（Action Replay）</td><td><code>81261A40 A05B</code></td></tr><tr><td>按 L 超级跳（Moon Jump）</td><td><code>D020CBC5 0020</code> / <code>8120A91C 3F80</code></td></tr></tbody></table>
+<h3 id="sec36" class="h3">5.3 实战技巧与已知差异</h3>
+<p>1. <strong>模拟器配置必读</strong>：在 <code>Project64 3.0</code> 中游玩本汉化补丁版（<code>v3.0</code> 键 <code>[8C377166-BF46F845-C:4A]</code>）时，务必在 <code>Config/Project64.rdb</code> 中设置 <code>Linking=Off</code>（否则报 <code>Fatal Error: Stopping emulation</code>）。 2. <strong>下蹲组合键易忘</strong>：本作并非独立下蹲键，需<strong>先按 A 再按 R</strong>，钻通风管道（如 E1M4 金库、E2M2 墓穴）时务必牢记。 3. <strong>日版与美版差异</strong>：日版发售更早（2000-04-07），2455 AD 区域部分 NPC 对话与美版风格有差异，且经实测<strong>日版无内存扩展卡仍能启动于 320×240</strong>。 4. <strong>注意收集秘密区域与存档</strong>：探索石柱后方、可破坏墙壁、水下通道可提前获得护甲与高阶武器；在 <code>ContPak</code> 存档前请先确认记忆卡已插入手柄 1 且剩至少 1 个备注 / 3 页空间。</p>
+</main>
+<a class="totop" href="#sec1">↑ 顶部</a>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('#nav a'));
+  var map={};
+  links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a;});
+  var obs=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting){
+        links.forEach(function(l){l.classList.remove('active');});
+        var a=map[e.target.id];
+        if(a)a.classList.add('active');
+      }
+    });
+  },{rootMargin:'-8% 0px -82% 0px'});
+  document.querySelectorAll('h1[id],h2[id],h3[id],h4[id]').forEach(function(h){obs.observe(h);});
+})();
+</script>
+</body>
+</html>

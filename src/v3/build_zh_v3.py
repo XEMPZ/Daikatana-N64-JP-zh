@@ -30,6 +30,7 @@ from mips_hook_v3 import assemble_hook, HOOK_VA, HOOK_MAX_BYTES, CACHE_SLOTS_V3
 import font_hybrid as fh
 import side_label_hook as slh
 import texture_zh_v3 as tzh3
+import controller_zh_v31 as ctrl31
 
 CLEAN_ROM = r"D:\手簿软件研究\老游戏机理研究\汉化游戏研究\N64\0350 - John Romero's Daikatana (Japan)(Kemco)(128Mb).n64"
 CLEAN_SHA256 = "d733debf3a38c643127d58e84b086f44948bd630bf6449030db8cea1ca51abf8"
@@ -427,6 +428,11 @@ def main():
     tzh3.apply_i4_list_v3(d_ms, tzh3.MAINSEL_I4_V3)
     write_or_reloc_bundle(rom, clean_z64, 0x345E20, 0x34C640, bytes(d_ms), alloc, "mainsel_I4", relocated_log)
 
+    # Localize the 312x312 CI8 N64 controller diagram (BtnConfig right-side labels)
+    d_ctrl, _ = dec_any(clean_z64, ctrl31.BUNDLE_OFF)
+    ctrl31.patch_controller_diagram(d_ctrl)
+    write_or_reloc_bundle(rom, clean_z64, ctrl31.BUNDLE_OFF, ctrl31.BUNDLE_END, bytes(d_ctrl), alloc, "btn_diagram_CI8", relocated_log)
+
     d_rp, _ = dec_any(clean_z64, 0x3B0060)
     tzh3.apply_i4_list_v3(d_rp, [tzh3.RUMBLE_I4_V3])
     write_or_reloc_bundle(rom, clean_z64, 0x3B0060, 0x3B0850, bytes(d_rp), alloc, "stage_rumble", relocated_log)
@@ -436,8 +442,8 @@ def main():
     write_or_reloc_bundle(rom, clean_z64, 0x3D5280, 0x3D75C0, bytes(d_gm), alloc, "game_help_I4", relocated_log)
 
     # 7. Fix CRC1/CRC2 & write ROM + IPS + report
-    out_rom = os.path.join(HERE, "Daikatana_JP_zh_v3.0.z64")
-    out_ips = os.path.join(HERE, "Daikatana_JP_zh_v3.0.ips")
+    out_rom = os.path.join(HERE, "Daikatana_JP_zh_v3.1.z64")
+    out_ips = os.path.join(HERE, "Daikatana_JP_zh_v3.1.ips")
     crc1, crc2 = fix_n64_crc(rom)
     open(out_rom, "wb").write(rom)
     ips = make_ips(bytes(clean_z64), bytes(rom))
@@ -447,7 +453,7 @@ def main():
     out_sha = hashlib.sha256(rom).hexdigest()
     changed = sum(1 for a, b in zip(clean_z64, rom) if a != b)
     report = {
-        "version": "v3.0",
+        "version": "v3.1",
         "out_rom": out_rom,
         "out_sha256": out_sha,
         "out_ips": out_ips,
@@ -457,8 +463,8 @@ def main():
         "crc1": f"{crc1:08X}",
         "crc2": f"{crc2:08X}",
         "pj64_rdb_key": f"[{crc1:08X}-{crc2:08X}-C:4A]",
-        "font_strategy": "MS Gothic native EBLC + ZhengGeDianHei-16 hybrid (Traditional Kyujitai)",
-        "english_ui": "100% preserved with small Traditional Chinese side-label hook (sub_801ACC18)",
+        "font_strategy": "MS Gothic native EBLC (16px Demo + 12px 1:1 UI side-labels) + ZhengGeDianHei-16 hybrid (Traditional Kyujitai)",
+        "english_ui": "100% preserved with 1:1 12px Traditional Chinese side-label hook (sub_801ACC18) & localized 312x312 CI8 N64 controller diagram",
         "side_label_patterns": len(slh.SIDE_LABELS),
         "ui_glyphs": len(ui_cmap),
         "ui_stats": ui_stats,
@@ -470,7 +476,7 @@ def main():
         "relocated_bundles": relocated_log,
         "free_tail_remaining": alloc.remaining(),
     }
-    json.dump(report, open(os.path.join(HERE, "build_report_v3.0.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    json.dump(report, open(os.path.join(HERE, "build_report_v3.1.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 
     render_colloquial_compare_png()
     print(f"[DONE] ROM : {out_rom}")

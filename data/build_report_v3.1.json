@@ -1,0 +1,51 @@
+{
+  "version": "v3.1",
+  "out_rom": "D:\\手簿软件研究\\老游戏机理研究\\汉化游戏研究\\N64\\zh_build_v3\\Daikatana_JP_zh_v3.1.z64",
+  "out_sha256": "97e5b7e558548b42235afc026ac6c5e251dc05f5c309396f470a9118edb366b3",
+  "out_ips": "D:\\手簿软件研究\\老游戏机理研究\\汉化游戏研究\\N64\\zh_build_v3\\Daikatana_JP_zh_v3.1.ips",
+  "ips_bytes": 327784,
+  "changed_bytes": 316138,
+  "changed_pct": 1.8843,
+  "crc1": "8FBF4E66",
+  "crc2": "BEED3D6B",
+  "pj64_rdb_key": "[8FBF4E66-BEED3D6B-C:4A]",
+  "font_strategy": "MS Gothic native EBLC (16px Demo + 12px 1:1 UI side-labels) + ZhengGeDianHei-16 hybrid (Traditional Kyujitai)",
+  "english_ui": "100% preserved with 1:1 12px Traditional Chinese side-label hook (sub_801ACC18) & localized 312x312 CI8 N64 controller diagram",
+  "side_label_patterns": 99,
+  "ui_glyphs": 176,
+  "ui_stats": {
+    "msg16": 171,
+    "zgdh16": 5,
+    "msg12": 171,
+    "zgdh12": 5,
+    "zgdh16_chars": [
+      "檔",
+      "帕",
+      "擊",
+      "狀",
+      "溫"
+    ]
+  },
+  "demo_glyphs": 1100,
+  "demo_msg_eblc": 1031,
+  "demo_zgdh_fill": 68,
+  "demo_zgdh_chars": "你嗎剷說歲辦呢喔哪啊帕吵擊喂哼她拼哎幫咱溫氮傢伙吧絕值扔份趕碰產歷扭糕每巢跑啦偷丟狀搞趟您撐卡篡龐挪查蹭扯拖內懂晚謊污傻渴甩靶虛孽沉鑲另",
+  "colloquial_rewrites": 14,
+  "relocated_bundles": [
+    [
+      "res_AB",
+      "0x2fc9b0",
+      "0xf90000",
+      5321,
+      5104
+    ],
+    [
+      "btn_diagram_CI8",
+      "0x32c6d0",
+      "0xf914d0",
+      109492,
+      104272
+    ]
+  ],
+  "free_tail_remaining": 239100
+}

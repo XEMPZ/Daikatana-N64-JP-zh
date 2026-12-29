@@ -6,7 +6,8 @@
 
 ```text
 patch/
-  Daikatana_JP_zh_v3.0.ips    # 推荐：繁体旧字形 (MS Gothic + 正格点黑16) + 英文原样旁注小字 + 6 口语缺字书面化
+  Daikatana_JP_zh_v3.1.ips    # 推荐：完整汉化 312x312 手柄图 + 1:1 原生16px 旁注修复花字 + 排版精修
+  Daikatana_JP_zh_v3.0.ips    # 繁体旧字形首版 (MS Gothic + 正格点黑16) + 英文原样旁注小字 + 6 口语缺字书面化
   Daikatana_JP_zh_v2.0.ips    # 全中文简体版 (SimSun2.TTC，替换全部英文 UI 与关卡 Logo)
   Daikatana_JP_zh_v1.1.ips    # 仅 UI 简体基线版
   apply_patch.py              # 自动识别 V64/Z64、校验 SHA-256 并打补丁
@@ -25,9 +26,15 @@ src/
   v3/
     font_hybrid.py            # MS Gothic 原生 EBLC + ZhengGeDianHei-16 混排渲染器
     mips_hook_v3.py           # 将缓存槽从 96 减为 64，腾出 0x80184000..0x80184FFF (4 KB)
-    side_label_hook.py        # sub_801ACC18 英文旁注小字 Hook + 99 条匹配表 + 17 关名表
+    side_label_hook.py        # sub_801ACC18 1:1 16px 英文旁注小字 Hook + 99 条匹配表 + 17 关名表
+    controller_zh_v31.py      # 0x32C6D0 内 312x312 CI8 手柄按键图暖金繁体注记补丁（v3.1 新增）
     texture_zh_v3.py          # 仅汉化日文提示贴图（保留全部 17 个英文关卡 Logo）
-    build_zh_v3.py            # v3.0 构建脚本
+    build_zh_v3.py            # v3.1 构建脚本
+guide/
+  详细攻略_大刀_N64.html      # 单文件零外部依赖五章图文攻略（左侧悬浮目录）
+  详细攻略_大刀_N64.md        # 攻略 Markdown 源稿
+  名词对照.txt                # 与日版 ROM 对齐的中英日术语表
+  README_攻略索引.txt         # 攻略资料来源与说明
   research/                   # 字库覆盖与 JIS/旧字形审计脚本
 data/
   translations.json           # 171 条 UI 译文（v1.1/v2.0）

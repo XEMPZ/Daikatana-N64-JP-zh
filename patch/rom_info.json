@@ -6,6 +6,14 @@
     "size_bytes": 16777216
   },
   "patches": {
+    "v3.1": {
+      "ips": "Daikatana_JP_zh_v3.1.ips",
+      "ips_sha256": "d4c17cbeff1f819feb777702f69b0fc63e873b224058d2415da70985825c8090",
+      "output_sha256": "97e5b7e558548b42235afc026ac6c5e251dc05f5c309396f470a9118edb366b3",
+      "crc": "8FBF4E66 / BEED3D6B",
+      "pj64_rdb_key": "[8FBF4E66-BEED3D6B-C:4A]",
+      "description": "完整汉化 312x312 手柄按键图 + 1:1 原生 16px 旁注修复缩放花字 + OPTION/MULTI PLAY 排版微调"
+    },
     "v3.0": {
       "ips": "Daikatana_JP_zh_v3.0.ips",
       "ips_sha256": "7f39ac11ae4b4b605e22e602b19e6b7f2b1031577cfc55ee0abdeb4380362a9b",

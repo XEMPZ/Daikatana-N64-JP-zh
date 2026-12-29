@@ -33,15 +33,17 @@ OS_INV_ICACHE = 0x8018BC30
 
 # Mode constants:
 #   0 = right of English text
-#   1 = MainSelect button bar right edge (x = 442*sx) when inside 224px bar y=138..246, else mode 0
+#   1 = MainSelect 224px button bar right edge (x = 440*sx) when y=58..246 & x=180..340, else mode 0
 #   2 = below English text
+#   3 = MultiPlay 192px short bar right edge (x = 424*sx) when y=276..316 & x=200..260, else mode 0
 MODE_RIGHT = 0
 MODE_BAR_RIGHT = 1
 MODE_BELOW = 2
+MODE_BAR_SHORT = 3
 
 # (en_pattern, match_len (0=exact, >0=prefix, 255=MISSION stage lookup), mode, dx, dy, zh_trad)
 SIDE_LABELS: list[tuple[str, int, int, int, int, str]] = [
-    # --- MainSelect Main Menu (224px button bar, x=208..432, y=142/167/192/217/242) ---
+    # --- MainSelect Main Menu (224px button bar, x=208..432, y=62/120/142/167/192/217/242) ---
     ("SINGLE PLAY", 0, MODE_BAR_RIGHT, 0, 0, "單人"),
     ("MULTI PLAY",  0, MODE_BAR_RIGHT, 0, 0, "多人"),
     ("OPTION",      0, MODE_BAR_RIGHT, 0, 0, "設定"),
@@ -52,8 +54,8 @@ SIDE_LABELS: list[tuple[str, int, int, int, int, str]] = [
     ("FOR 2 PLAYERS", 0, MODE_RIGHT, 4, 0, "雙人"),
     ("FOR 3 PLAYERS", 0, MODE_RIGHT, 4, 0, "三人"),
     ("FOR 4 PLAYERS", 0, MODE_RIGHT, 4, 0, "四人"),
-    ("DEATHMATCH",    0, MODE_RIGHT, 4, 0, "死鬥"),
-    ("JEWEL QUEST",   0, MODE_RIGHT, 4, 0, "寶石"),
+    ("DEATHMATCH",    0, MODE_BAR_SHORT, 0, 0, "死鬥"),
+    ("JEWEL QUEST",   0, MODE_BAR_SHORT, 0, 0, "寶石"),
     ("PLAYER-",       7, MODE_BELOW, 0, 2, "玩家獲勝"),
     ("PLAYER No.",   10, MODE_BELOW, 0, 0, "玩家暫停遊戲"),
     ("PLAYER ",       7, MODE_RIGHT, 4, 0, "玩家"),
@@ -85,39 +87,39 @@ SIDE_LABELS: list[tuple[str, int, int, int, int, str]] = [
     ("SE VOLUME",             0, MODE_RIGHT, 0, 0, "音效"),
     ("3D STICK SENSITIVITY",  0, MODE_RIGHT, 0, 0, "靈敏度"),
     ("3D STICK TYPE",         0, MODE_RIGHT, 0, 0, "搖桿"),
-    ("BUTTON CONFIG",         0, MODE_RIGHT, 0, 0, "按鍵"),
+    ("BUTTON CONFIG",         0, MODE_BAR_RIGHT, 0, 0, "按鍵"),
     ("AUTO WEAPON MODE",      0, MODE_RIGHT, 0, 0, "自動切槍"),
     ("CURSOR TYPE",           0, MODE_RIGHT, 0, 0, "準星"),
-    ("STATUS BAR VISIBILITY", 0, MODE_RIGHT, 0, 0, "狀態欄"),
+    ("STATUS BAR VISIBILITY", 0, MODE_RIGHT, -4, 0, "狀態"),
     ("VIDEO TYPE",            0, MODE_RIGHT, 0, 0, "畫質"),
     ("BRIGHTNESS",            0, MODE_RIGHT, 0, 0, "亮度"),
 
     # --- Option Values ---
     ("STEREO",       0, MODE_RIGHT, 0, 0, "立體"),
     ("MONO",         0, MODE_RIGHT, 0, 0, "單聲"),
-    ("REVERSE FREE", 0, MODE_RIGHT, 0, 0, "反自由"),
-    ("REVERSE FIXED",0, MODE_RIGHT, 0, 0, "反固定"),
-    ("NORMAL FREE",  0, MODE_RIGHT, 0, 0, "正自由"),
-    ("NORMAL FIXED", 0, MODE_RIGHT, 0, 0, "正固定"),
+    ("REVERSE FREE", 0, MODE_RIGHT, 38, 0, "反自由"),
+    ("REVERSE FIXED",0, MODE_RIGHT, 32, 0, "反固定"),
+    ("NORMAL FREE",  0, MODE_RIGHT, 44, 0, "正自由"),
+    ("NORMAL FIXED", 0, MODE_RIGHT, 38, 0, "正固定"),
     ("SLOW",         0, MODE_RIGHT, 0, 0, "慢"),
     ("FAST",         0, MODE_RIGHT, 0, 0, "快"),
-    ("NONE",         0, MODE_RIGHT, 0, 0, "無"),
-    ("TYPE-",        5, MODE_RIGHT, 0, 0, "式"),
+    ("NONE",         0, MODE_RIGHT, -2, 0, "無"),
+    ("TYPE-",        5, MODE_RIGHT, -4, 0, "式"),
     ("NORMAL",       0, MODE_RIGHT, 0, 0, "標準"),
     ("HIGH",         0, MODE_RIGHT, 0, 0, "高"),
     ("DARK",         0, MODE_RIGHT, 0, 0, "暗"),
     ("BRIGHT",       0, MODE_RIGHT, 0, 0, "亮"),
-    ("MIN",          0, MODE_RIGHT, 0, 0, "小"),
+    ("MIN",          0, MODE_BELOW, 16, 0, "小"),
     ("MAX",          0, MODE_RIGHT, 0, 0, "大"),
     ("ON",           0, MODE_RIGHT, 0, 0, "開"),
     ("OFF",          0, MODE_RIGHT, 0, 0, "關"),
 
-    # --- Button Config ---
+    # --- Button Config (left side labels centered neatly below each English button word) ---
     ("RESET TO DEFAULT", 0, MODE_RIGHT, 0, 0, "預設"),
-    ("JUMP",             0, MODE_RIGHT, 0, 0, "跳躍"),
-    ("WEAPON SELECT",    0, MODE_RIGHT, 0, 0, "換槍"),
-    ("ACTION",           0, MODE_RIGHT, 0, 0, "互動"),
-    ("FIRE WEAPON",      0, MODE_RIGHT, 0, 0, "開火"),
+    ("JUMP",             0, MODE_BELOW, 16, 0, "跳躍"),
+    ("WEAPON SELECT",    0, MODE_BELOW, 88, 0, "換槍"),
+    ("ACTION",           0, MODE_BELOW, 32, 0, "互動"),
+    ("FIRE WEAPON",      0, MODE_BELOW, 72, 0, "開火"),
 
     # --- Dialogs / Pause / Continue ---
     ("CONTINUE?",  0, MODE_RIGHT, 0, 0, "繼續"),
@@ -387,10 +389,11 @@ def assemble_side_hook() -> bytes:
     # Save $t7 (zh_ptr) in $a0? Keep in $t7 until compute done, actually save in 0x0C($sp)!
     a.sw("$t7", 0x0C, "$sp")
 
-    # Compute is_hires ($s3) = (*(u32*)0x801D8534 & 0x40000000) != 0
+    # Compute is_hires ($s3) = (*(u32*)0x801D8534 & 0x40000000) != 0, save flags at 0x08($sp)
     hi_d, lo_d = _split_addr(0x801D8534)
     a.lui("$t0", hi_d)
     a.lw("$t1", lo_d, "$t0")
+    a.sw("$t1", 0x08, "$sp")
     a.lui("$t2", 0x4000)
     a.and_("$t1", "$t1", "$t2")
     a.sltu("$s3", "$zero", "$t1")
@@ -400,25 +403,13 @@ def assemble_side_hook() -> bytes:
     a.lb("$t1", 2, "$s2")
     a.lb("$t2", 3, "$s2")
 
-    # FPU helper: $f10 = orig_sx ($s6), $f12 = orig_sy ($s7), $f14 = 0.75 (0x3F400000)
+    # FPU helper: $f10 = orig_sx ($s6), $f12 = orig_sy ($s7)
+    # Use 1.0x exact pixel scale (0x3F800000) with native 16x16 MS Gothic EBLC + ZhengGeDianHei-16!
     a.emit((0x11 << 26) | (4 << 21) | (REG["$s6"] << 16) | (10 << 11))  # mtc1 $s6, $f10
     a.emit((0x11 << 26) | (4 << 21) | (REG["$s7"] << 16) | (12 << 11))  # mtc1 $s7, $f12
-    a.lui("$t3", 0x3F40)
-    a.emit((0x11 << 26) | (4 << 21) | (REG["$t3"] << 16) | (14 << 11))  # mtc1 $t3, $f14 (0.75)
-    # label_scale = orig_sx * 0.75 -> $f16
-    a.emit((0x11 << 26) | (16 << 21) | (14 << 16) | (10 << 11) | (16 << 6) | 0x02)  # mul.s $f16, $f10, $f14
-    a.emit((0x11 << 26) | (0 << 21) | (REG["$t4"] << 16) | (16 << 11))  # mfc1 $t4, $f16
+    a.lui("$t4", 0x3F80)  # label_scale = 1.0 (razor-sharp 1:1 native pixel rendering!)
 
-    # cell_px = 16 if hires else 8
-    a.bnez("$s3", "cell_16")
-    a.addiu("$t5", "$zero", 8)
-    a.b("cell_ok")
-    a.nop()
-    a.label("cell_16")
-    a.addiu("$t5", "$zero", 16)
-    a.label("cell_ok")
-
-    # en_w = trunc(float(en_len * cell_px) * orig_sx)
+    # en_w = trunc(float(en_len * (16 if hires else 8)) * orig_sx)
     a.bnez("$s3", "ew_16")
     a.sll("$t6", "$s1", 3)
     a.b("ew_mul")
@@ -437,29 +428,52 @@ def assemble_side_hook() -> bytes:
     a.addiu("$t3", "$zero", 2)
     a.beq("$t0", "$t3", "pos_below")
     a.nop()
-    # mode == 1: BAR_RIGHT only if hires & y in [138..246] & x in [180..340]
+    # mode == 3: BAR_SHORT (192px MultiPlay bottom bars x=224..416, y=276..316 -> x=424)
+    a.addiu("$t3", "$zero", 3)
+    a.beq("$t0", "$t3", "chk_bar_short")
+    a.nop()
+    # mode == 1: BAR_RIGHT (224px bars x=208..432, y=58..246 -> x=440)
     a.addiu("$t3", "$zero", 1)
     a.bne("$t0", "$t3", "pos_right")
     a.nop()
     a.beqz("$s3", "pos_right")
-    a.addiu("$t3", "$s5", -138)
-    a.sltiu("$at", "$t3", 109)    # 138..246
+    a.addiu("$t3", "$s5", -58)
+    a.sltiu("$at", "$t3", 189)    # 58..246
     a.beqz("$at", "pos_right")
     a.addiu("$t3", "$s4", -180)
     a.sltiu("$at", "$t3", 161)    # 180..340
     a.beqz("$at", "pos_right")
     a.nop()
-    # MainSelect button bar right edge: x = trunc(442.0 * orig_sx) + dx, y = orig_y + 2 + dy
-    a.addiu("$t3", "$zero", 442)
+    a.b("do_bar_x")
+    a.addiu("$t3", "$zero", 440)
+
+    a.label("chk_bar_short")
+    a.beqz("$s3", "pos_right")
+    a.addiu("$t3", "$s5", -116)
+    a.sltiu("$at", "$t3", 12)     # CharSelect top header DEATHMATCH/JEWEL QUEST (y=116..127)
+    a.bnez("$at", "do_bar_x_hdr")
+    a.addiu("$t3", "$s5", -276)
+    a.sltiu("$at", "$t3", 41)     # MultiPlay bottom bars (y=276..316)
+    a.beqz("$at", "pos_right")
+    a.addiu("$t3", "$s4", -200)
+    a.sltiu("$at", "$t3", 61)     # x=200..260
+    a.beqz("$at", "pos_right")
+    a.nop()
+    a.b("do_bar_x")
+    a.addiu("$t3", "$zero", 424)
+
+    a.label("do_bar_x_hdr")
+    a.addiu("$t3", "$zero", 440)
+
+    a.label("do_bar_x")
     a.emit((0x11 << 26) | (4 << 21) | (REG["$t3"] << 16) | (4 << 11))
     a.emit((0x11 << 26) | (20 << 21) | (0 << 16) | (4 << 11) | (4 << 6) | 0x20)
     a.emit((0x11 << 26) | (16 << 21) | (10 << 16) | (4 << 11) | (4 << 6) | 0x02)
     a.emit((0x11 << 26) | (16 << 21) | (0 << 16) | (4 << 11) | (4 << 6) | 0x0D)
     a.emit((0x11 << 26) | (0 << 21) | (REG["$t8"] << 16) | (4 << 11))
     a.addu("$t8", "$t8", "$t1")
-    a.addiu("$t9", "$s5", 2)
     a.b("pos_done")
-    a.addu("$t9", "$t9", "$t2")
+    a.addu("$t9", "$s5", "$t2")
 
     a.label("pos_below")
     a.addu("$t8", "$s4", "$t1")
@@ -482,8 +496,7 @@ def assemble_side_hook() -> bytes:
     a.label("right_16")
     a.addiu("$t8", "$t8", 8)
     a.addu("$t8", "$t8", "$t1")
-    a.addiu("$t9", "$s5", 2)
-    a.addu("$t9", "$t9", "$t2")
+    a.addu("$t9", "$s5", "$t2")
 
     a.label("pos_done")
     # Write new_x, new_y, label_scale
@@ -545,11 +558,11 @@ def assemble_side_hook() -> bytes:
     a.b("zlen_loop")
     a.addiu("$t1", "$t1", 1)
     a.label("zlen_done")
-    a.sh("$t2", 0x04, "$t0")      # cols
+    a.sh("$t2", 0x04, "$t0")      # cols = exact zh_cols
     a.addiu("$t3", "$zero", 1)
     a.sh("$t3", 0x06, "$t0")      # rows = 1
 
-    # Draw small Chinese side label!
+    # Draw crisp 1:1 native MS Gothic EBLC + ZhengGeDianHei-16 side label!
     a.fixups.append((len(a.words), "jal", "orig_acc18"))
     a.emit(0)
     a.nop()
