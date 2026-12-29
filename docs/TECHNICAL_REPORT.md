@@ -54,6 +54,8 @@
 | `v1.1` | `SimSun2.TTC` 简体，仅 UI | — | — | `75,669 B` | `40E96B66 / 3FD7F4B8` | — |
 | `v2.0` | `SimSun2.TTC` 简体，全汉化含英文 Logo | — | 1,099 | `599,105 B` | `7A59EE37 / 5B1051B9` | `238,530 B` |
 | **`v3.0`** | **`MS Gothic` + `ZhengGeDianHei-16` 繁体旧字形 + 英文旁注小字 + 6 口语缺字清零** | **177**（172 原生 / 5 补） | **1,100**（1,031 原生 / 68 补） | **`218,492 B`** | **`8C377166 / BF46F845`** | **`348,599 B`** |
+| `v3.1` | 1:1 原生 `16px` 旁注 + `312×312 CI8` 手柄图汉化 + `OPTION` 精修 | `176`（171 / 5） | `1,100`（1,031 / 68） | `327,784 B` | `8FBF4E66 / BEED3D6B` | `239,100 B` |
+| **`v3.4`（实验版）** | `CACHE_SLOTS=48` + `6 KB` 实机安全旁注区 + 后缀匹配 8 类横幅 + `Ep4M6` 修复 + `ContPak POWER/EXP` 修复 | **`189`**（184 / 5） | **`1,100`**（1,031 / 68） | **`333,545 B`**（444 records） | **`8FBF5D66 / 598C6411`** | **`232,956 B`** |
 
 ## 5. 效果对比图
 
@@ -64,3 +66,20 @@
 - [Stage_1_2_daikatana-000.png](images/Stage_1_2_daikatana-000.png) / [Stage_2_3_daikatana-000.png](images/Stage_2_3_daikatana-000.png) / [Stage_3_4_daikatana-000.png](images/Stage_3_4_daikatana-000.png) — 原版英文美术 Logo + 繁体章节/关名旁注
 - [Demo_05_daikatana-001.png](images/Demo_05_daikatana-001.png) / [Demo_16_daikatana-001.png](images/Demo_16_daikatana-001.png) / [Demo_38_daikatana-002.png](images/Demo_38_daikatana-002.png) / [Demo_43_daikatana-001.png](images/Demo_43_daikatana-001.png) — 实机渲染繁体旧字形过场字幕
 - [mister_n64_exppak.png](images/mister_n64_exppak.png) — MiSTer FPGA（`N64_20260726.rbf`）实机扩展卡提示截图
+
+## 6. `v3.2 → v3.4`（实验版）架构增量与配套工具
+
+1. **6 KB 实机安全旁注区（`src/v34/mips_hook_v34.py`、`src/v34/side_label_hook_v34.py`）**
+   - 实测局内 `OPTION` 同帧唯一汉字峰值 `33` 字；将动态 UI 字库缓存槽由 `64` 减为 **`48`**（`0x80182000..0x801837FF`，留 `1.45×` 余量），释放 `0x80183800..0x80184FFF`（`6,144 B`）。
+   - 查表（`2,920 / 4,352 B`，`107` 规则）与 Hook 代码（`1,204 / 1,792 B`）置于空闲 ROM `0xFB0000..0xFB17FF`，启动时由 `init_stub_1` 以纯 32 位 `lw` 拷入 RDRAM 并执行 `osWritebackDCache` / `osInvalICache`（零 `lbu`/`lhu` 读非缓存卡带地址，全区间低于 `4 MB` 边界 `0x80400000`）。
+2. **通用后缀匹配器（`match_len = 254`）与 8 类拾取/技能横幅**
+   - 置于属性前缀（`VITALITY`/`ATTACK`/`SPEED`/`ACRO`/`POWER`）之前，避免 `%s SKILL UP!!` 被属性名吞没。
+   - 完整补齐：` WEAPON! → 武器`、` CARTRIDGE! → 彈藥`、` MAGIC POWER! → 魔力`、` SKILL UP!! → 技能提升`、`MAX  → 技能已滿`（`MODE_RIGHT`）。
+3. **`ContPak` 合并行 `POWER/EXP` 溢出修复（`v3.4` 唯一补丁增量）**
+   - ROM `0x0386F8` 原串 `POWER   :%d  EXP:%3d` 在 `v3.3` 中因匹配前缀 `POWER` 把 `力量` 绘制在 `EXP:  0` 右侧（`x=564..594`），溢出红色框线（`x=572..575`）且错标 `EXP`。
+   - `v3.4` 在 `POWER` 前新增高优先级前缀规则 `("POWER   :", 9, MODE_BELOW, 0, -3, "力量          經驗")`，新增 `經`、`驗` 两字均为 `MS Gothic` 原生 `EBLC` 点阵（UI 字库 `187 → 189`）；静态验证 `EXP` 在 `0..999` 范围严格定宽 `19` 字符。
+   - 修复前后实测图：[v34_contpak_before_v33.png](images/v34_contpak_before_v33.png) vs [v34_contpak_after.png](images/v34_contpak_after.png)。
+4. **跨游戏后台/闭环 Mupen64Plus 输入插件（`src/tools/input_plugin/`，`MITNC-1.0`）**
+   - `mupen64plus-input-script.c`：零改 ROM、零抢焦点、原生 `PLUGIN_MEMPAK=2` 的确定性 `GetKeys` 轮询回放插件（实测启动期约 `2.68 polls/frame`，菜单期约 `1.0~1.5 polls/frame`）。
+   - `mupen64plus-input-live.c`：仅绑定 `127.0.0.1` 回环 TCP 的实时 RDRAM 只读观测与闭环控制扩展（通过 `DebugMemGetPointer(M64P_DBG_PTR_RDRAM)` XOR 端序无锁读取），用于 `Ep1M1` 实时体素导航网格提取与原盘 vs `v3.4` 同控制器物理一致性对照。
+   - 详见 [src/tools/input_plugin/README.md](../src/tools/input_plugin/README.md) 与机器可读数据 [data/qa_report_v3.4.json](../data/qa_report_v3.4.json)。

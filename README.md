@@ -6,12 +6,25 @@
 
 | 版本 | 特色 | 补丁文件 | Project64 RDB 键 |
 | --- | --- | --- | --- |
-| **`v3.1`（推荐）** | **完整汉化 `312×312` 手柄按键图**（右侧 6 处暖金繁中说明 + 左侧 4 项动态键位正下方居中）、**修复 `0.75×` 缩放花字（改用 1:1 原生 `16px` `MS Gothic EBLC` + `ZhengGeDianHei-16` 混排）**、红框外对齐与 `OPTION` 排版精修 | [patch/Daikatana_JP_zh_v3.1.ips](patch/Daikatana_JP_zh_v3.1.ips) | `[8FBF4E66-BEED3D6B-C:4A]` |
+| **`v3.4`（实验版 / Pre-release）** | **在 `v3.1` 基础上扩容 `6 KB` 实机安全 RDRAM 旁注区（`CACHE_SLOTS=48`，`ROM 0xFB0000` 纯 32 位拷贝）、补齐 8 类拾取/技能横幅后缀匹配（`武器 / 彈藥 / 魔力 / 技能提升 / 技能已滿`）、修复低分渲染同步与 `Ep4M6` 关名、修复 `ContPak` 读档 `POWER/EXP` 溢出与错标**（未自然全通关，MiSTer 屏黑未实证） | [patch/Daikatana_JP_zh_v3.4.ips](patch/Daikatana_JP_zh_v3.4.ips) | `[8FBF5D66-598C6411-C:4A]` |
+| **`v3.1`（稳定推荐）** | 完整汉化 `312×312` 手柄按键图（右侧 6 处暖金繁中说明 + 左侧 4 项动态键位正下方居中）、修复 `0.75×` 缩放花字（改用 1:1 原生 `16px` `MS Gothic EBLC` + `ZhengGeDianHei-16` 混排）、红框外对齐与 `OPTION` 排版精修 | [patch/Daikatana_JP_zh_v3.1.ips](patch/Daikatana_JP_zh_v3.1.ips) | `[8FBF4E66-BEED3D6B-C:4A]` |
 | `v3.0` | 繁体旧字形首版（保留英文 UI 与 17 关 Logo + 旁注小字，6 个非 JIS 口语缺字书面化清零） | [patch/Daikatana_JP_zh_v3.0.ips](patch/Daikatana_JP_zh_v3.0.ips) | `[8C377166-BF46F845-C:4A]` |
 | `v2.0` | 全简体中文（`SimSun2.TTC`），替换全部 UI、提示贴图与 17 关 Logo，突破 960 字过场字库上限（6,144 字） | [patch/Daikatana_JP_zh_v2.0.ips](patch/Daikatana_JP_zh_v2.0.ips) | `[7A59EE37-5B1051B9-C:4A]` |
 | `v1.1` | 仅 UI 简体基线版 | [patch/Daikatana_JP_zh_v1.1.ips](patch/Daikatana_JP_zh_v1.1.ips) | `[40E96B66-3FD7F4B8-C:4A]` |
 
-## 预览（`v3.1`）
+## 预览（`v3.4` 实验版新增验证）
+
+| `ContPak` 读档修复前（`v3.3` 溢出并错标 `EXP`） | `ContPak` 读档修复后（`v3.4` 红框内精准对齐） | 全部 9 类拾取/技能横幅（`v3.3+`） |
+| --- | --- | --- |
+| ![ContPakBefore](docs/images/v34_contpak_before_v33.png) | ![ContPakAfter](docs/images/v34_contpak_after.png) | ![PickupBanners](docs/images/v34_pickup_banners_grid.png) |
+
+| 零改 ROM 无头 `.mpk` 存读往返对照 | `18/18` 关卡调试直跳抽检 | `6/6` 关键菜单调试直跳抽检 |
+| --- | --- | --- |
+| ![SaveLoadRoundtrip](docs/images/v34_headless_saveload_sheet.png) | ![All18Stages](docs/images/v34_all18_3d_grid.png) | ![MenusGrid](docs/images/v34_menus_grid.png) |
+
+> **`v3.4` 实验版边界说明**：已完成 **`34/34`** 逐场过场抽样（`12/12` 高风险 + `22/22` 其余，`Demo 00..33` 调试直跳）、**`18/18`** 关卡调试直跳、**`6/6`** 菜单独立调试测试、隔离真实 `ContPak` `.mpk` 存读往返、**`4MB`（无扩展卡）进关与暂停菜单**实测。**尚未自然零金手指全通关**；**MiSTer FPGA 远程抓图屏黑原因未实证**（未在 HDMI/采集卡现场复测 `v3.4`），详见 [QA 报告](docs/QA_REPORT.md) 与 [已知问题](docs/KNOWN_ISSUES.md)。
+
+## 预览（`v3.1` 稳定版）
 
 | 手柄按键说明（`v3.1` 完整汉化） | 主菜单（1:1 原生 16px 暖金旁注） | 过场字幕（旧字形混排） |
 | --- | --- | --- |
@@ -23,10 +36,11 @@
 
 ## 应用补丁
 
-自动支持 V64（`.n64`，`37 80 40 12`）与 Z64（`.z64`，`80 37 12 40`）字节序，校验原盘 SHA-256（`d733debf3a38c643127d58e84b086f44948bd630bf6449030db8cea1ca51abf8`）且不修改原文件：
+自动支持 V64（`.n64`，`37 80 40 12`，SHA-256 `6b0078ecf8b0db689b0d300c68ae3ca2ecee52088b2b7dc9b9c98bbe7916c261`）与 Z64（`.z64`，`80 37 12 40`，SHA-256 `d733debf3a38c643127d58e84b086f44948bd630bf6449030db8cea1ca51abf8`）字节序，校验原盘 SHA-256 且不修改原文件：
 
 ```powershell
-python patch/apply_patch.py "你的干净日版ROM.n64" --version v3.1
+# 默认应用 v3.4 实验版（也可指定 --version v3.1）
+python patch/apply_patch.py "你的干净日版ROM.n64" --version v3.4
 ```
 
 仅校验不写出 ROM 时加 `--verify`。在 **Project64 3.0** 中运行前，请在 `Config/Project64.rdb` 中添加对应版本条目并设置 `Linking=Off`（详见 [已知问题](docs/KNOWN_ISSUES.md)）。

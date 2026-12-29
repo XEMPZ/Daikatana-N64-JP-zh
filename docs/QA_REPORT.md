@@ -34,3 +34,31 @@
   - `t+06s`（[mister_n64_boot.png](images/mister_n64_boot.png)）：版权画面正常；
   - `t+16s` / `t+28s`（[mister_n64_exppak.png](images/mister_n64_exppak.png)）：扩展卡检测与 `(A) 確定` 清晰稳定。
 - 本次 **`v3.1`** 新增内容（`side_label_hook.py` 简化与 `0x32C6D0` 手柄图重定位）已在 `Mupen64Plus 2.6.0` 全检通过，尚未在 MiSTer 上单独复测 `BtnConfig`。
+
+---
+
+# QA 测试报告 (`v3.4` 实验版 / Pre-release)
+
+被测 ROM：`Daikatana_JP_zh_v3.4.z64`（SHA-256 `eca77d158d31004628783e0aee69340f211b001b96c2973ce9c82835f273b7bf`，CRC `8FBF5D66 / 598C6411`，PJ64 RDB 键 `[8FBF5D66-598C6411-C:4A]`）。
+对应 IPS：`patch/Daikatana_JP_zh_v3.4.ips`（`333,545 B`，`444` records，SHA-256 `022737956809f57f3b3897cd630ba6905fa4d707898e9a4edccf86c12e34c1b6`，从干净日版 `.n64` 经 V64→Z64 独立重建往返逐字节一致）。
+
+## 5. `v3.4` 实测覆盖矩阵（严格区分自然输入与调试直跳）
+
+| 测试项 | 方法 | 结果 | 证据与备注 |
+| --- | --- | --- | --- |
+| **34/34 逐场过场抽样** | 调试覆盖层直跳（`Demo 00..33`） | **34 / 34 PASS**（`rc=0`） | `12/12` 高风险（含 `Demo 19/25/31` 多帧探针）[demos_sampled](images/v34_demos_sampled_grid.png) + `22/22` 其余 [demos_remaining22](images/v34_demos_remaining22_grid.png) |
+| **18/18 关卡 3D** | 调试覆盖层直跳（`Ep1M1..Ep4M6`） | **18 / 18 PASS**（`rc=0`） | [v34_all18_3d_grid.png](images/v34_all18_3d_grid.png) |
+| **6/6 关键菜单** | 独立调试测试 | **6 / 6 PASS**（`rc=0`） | `Boot_ExpPak`（注：该帧落在 Kemco Logo）、`MultiPlay`、`Opt_Stick`、`BtnConfig`、`Stage_Ep4M5`、`Stage_Ep4M6` [v34_menus_grid.png](images/v34_menus_grid.png) |
+| **隔离真实 `ContPak` 存读往返** | 真实宿主 `SendInput` + 无头 `input-script` 插件（零改 ROM、隔离 `.mpk`） | **PASS** | 修复 `v3.3` [溢出图](images/v34_contpak_before_v33.png) → `v3.4` [对齐图](images/v34_contpak_after.png)；无头往返对照 [sheet](images/v34_headless_saveload_sheet.png) |
+| **`4MB`（无扩展卡）进关与暂停** | `DisableExtraMem=True` 自然输入 | **PASS** | `MainSelect -> StageName MARSH -> 3D Ep1M1 -> Pause Menu` |
+| **拾取/技能横幅（继承自 `v3.3`）** | `sub_80243534` debug 触发 + 真实零金手指拾取 `Ion Blaster` | **9 / 9 PASS** | [v34_pickup_banners_grid.png](images/v34_pickup_banners_grid.png) |
+| **`Ep1M1` 闭环导航与原盘一致性** | `mupen64plus-input-live` 零改 ROM、零金手指 | **一致（未通关）** | `Ion Blaster` 拾取 `p=2222` 完全同步；自动切枪 `p=2562` 完全同步；开关 `p=2924 vs 2926` / 解锁 `p=3144 vs 3142`；同盲冲战斗路线 `clean_jp` 死于 `wi=118/206`、`v3.4` 对照局死于 `wi=82/206` |
+| **静态 ROM/RDRAM 与 `4MB` 安全审计** | 自动断言与反汇编 | **PASS** | `SL ROM 0xFB0000..0xFB1800` 纯 32 位 `lw` 拷贝；所有新增 RDRAM 均 `< 0x80400000` 且互不重叠 |
+
+## 6. 诚实未覆盖与已知限制（不夸大）
+
+- **未自然全通关**：18 关纯手工零金手指全程通关尚未完成。
+- **MiSTer FPGA 屏黑未实证**：通过 `SSH + .mgl + uinput` 远程抓图路径在 `v3.0` 与 `v3.2` 上均产出相同 `20,637 B` 纯黑 `1080×1451` PNG；`v3.4` 尚未在接显示器/采集卡的 MiSTer 实机上现场验证。
+- **非零 `EXP` 的 `ContPak` 读档截图未视觉提交**：调试存桩停在未提交 Slot 0 状态；静态检查确认 `POWER   :%d  EXP:%3d` 在 `EXP=0..999` 严格定宽 `19` 字符。
+- **MAME 0.289 未运行测试**：本机缺少 `pifntsc.bin`、`normpnt.rom`、`normslp.rom`。
+- 机器可读汇总：[data/qa_report_v3.4.json](../data/qa_report_v3.4.json)。

@@ -6,7 +6,8 @@
 
 ```text
 patch/
-  Daikatana_JP_zh_v3.1.ips    # 推荐：完整汉化 312x312 手柄图 + 1:1 原生16px 旁注修复花字 + 排版精修
+  Daikatana_JP_zh_v3.4.ips    # 实验版：v3.1 + 6KB DMA 安全旁注区 + 8 类拾取横幅 + Ep4M6 修复 + ContPak 溢出修复
+  Daikatana_JP_zh_v3.1.ips    # 稳定推荐：完整汉化 312x312 手柄图 + 1:1 原生16px 旁注修复花字 + 排版精修
   Daikatana_JP_zh_v3.0.ips    # 繁体旧字形首版 (MS Gothic + 正格点黑16) + 英文原样旁注小字 + 6 口语缺字书面化
   Daikatana_JP_zh_v2.0.ips    # 全中文简体版 (SimSun2.TTC，替换全部英文 UI 与关卡 Logo)
   Daikatana_JP_zh_v1.1.ips    # 仅 UI 简体基线版
@@ -30,6 +31,14 @@ src/
     controller_zh_v31.py      # 0x32C6D0 内 312x312 CI8 手柄按键图暖金繁体注记补丁（v3.1 新增）
     texture_zh_v3.py          # 仅汉化日文提示贴图（保留全部 17 个英文关卡 Logo）
     build_zh_v3.py            # v3.1 构建脚本
+  v34/
+    mips_hook_v34.py          # CACHE_SLOTS=48，释放 6 KB 实机安全 RDRAM 旁注区
+    side_label_hook_v34.py    # 107 规则旁注表 + 后缀匹配器 + 18 关名 + ContPak POWER/EXP 修复
+    build_v34_candidate.py    # v3.4 独立构建脚本（支持环境变量覆盖路径）
+  tools/input_plugin/
+    mupen64plus-input-script.c # 零改 ROM/零抢焦点确定性 Mupen64Plus 输入插件（MITNC-1.0）
+    mupen64plus-input-live.c   # 仅绑 127.0.0.1 闭环 RDRAM 遥测插件（MITNC-1.0）
+    README.md                  # 构建方法与实测记录
 guide/
   详细攻略_大刀_N64.html      # 单文件零外部依赖五章图文攻略（左侧悬浮目录）
   详细攻略_大刀_N64.md        # 攻略 Markdown 源稿

@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-29",
+  "version": "v3.4",
+  "status": "experimental",
+  "verified_artifacts": {
+    "clean_rom_v64_n64_sha256": "6b0078ecf8b0db689b0d300c68ae3ca2ecee52088b2b7dc9b9c98bbe7916c261",
+    "clean_rom_z64_sha256": "d733debf3a38c643127d58e84b086f44948bd630bf6449030db8cea1ca51abf8",
+    "v34_rom_z64_sha256": "eca77d158d31004628783e0aee69340f211b001b96c2973ce9c82835f273b7bf",
+    "v34_crc1": "8FBF5D66",
+    "v34_crc2": "598C6411",
+    "pj64_rdb_key": "[8FBF5D66-598C6411-C:4A]",
+    "v34_ips_bytes": 333545,
+    "v34_ips_records": 444,
+    "v34_ips_sha256": "022737956809f57f3b3897cd630ba6905fa4d707898e9a4edccf86c12e34c1b6",
+    "ips_rebuild_from_clean_n64": "EXACT_MATCH",
+    "changed_bytes": 321498
+  },
+  "verified_coverage": {
+    "cutscenes_sampled_direct_debug_jump": "34/34 (12/12 high-risk incl. Demo 19/25/31 multi-frame probes + 22/22 remaining Demo 00..33, all rc=0)",
+    "stages_3d_direct_debug_jump": "18/18 (Ep1M1..Ep4M6, all rc=0)",
+    "menus_direct_debug_jump": "6/6 (Boot_ExpPak [captured Kemco logo frame], MultiPlay, Opt_Stick, BtnConfig, Stage_Ep4M5, Stage_Ep4M6)",
+    "contpak_isolated_mpk_roundtrip": {
+      "real_host_sendinput_save_load_fix": "PASS (v34_02_load_populated.png verifies 力量/經驗 aligned inside red box, fixing v3.3 overflow in mpk_07_load_populated.png)",
+      "headless_input_script_plugin_parity": "PASS (clean_jp vs unmodified v3.4 Save -> Cold Restart -> Load roundtrip with isolated .mpk)"
+    },
+    "ram_4mb_no_exppak_boot_to_3d": "PASS (MainSelect -> StageName MARSH -> 3D Ep1M1 -> Pause Menu)",
+    "inherited_v33_pickup_banners": "9/9 debug-triggered (sub_80243534) + real zero-cheat Ion Blaster pickup",
+    "ep1m1_live_navmesh_parity_clean_vs_v34": {
+      "ion_blaster_pickup": "clean_jp p=2222 (766.8,280.0,857.3) === v3.4 p=2222 (766.8,280.0,857.3)",
+      "auto_equip_eq5": "clean_jp p=2562 === v3.4 p=2562",
+      "switch_on": "clean_jp p=2924 vs v3.4 p=2926",
+      "switch_unlock": "clean_jp p=3144 vs v3.4 p=3142",
+      "blind_combat_death": "clean_jp died at wi=118/206; v3.4 parity run died at wi=82/206 (same blind combat route)"
+    },
+    "static_memory_safety_audit": "PASS (SL ROM 0xFB0000..0xFB1800 pure 32-bit lw copy; RDRAM UI_CACHE(48) 0x80182000..0x80183800, SL 0x80183800..0x80185000, all disjoint and below 4MB)"
+  },
+  "honest_limitations": [
+    "Experimental release: no full natural zero-cheat playthrough clear of all 18 missions yet.",
+    "MiSTer FPGA remote capture produced identical black 20637 B 1080x1451 PNG on both v3.0 and v3.2 via SSH/.mgl/uinput; v3.4 has NOT been visually verified on MiSTer HDMI/capture-card hardware.",
+    "Non-zero EXP/POWER ContPak LOAD screenshot not visually committed yet (static width of POWER   :%d  EXP:%3d verified strictly 19 chars for EXP 0..999).",
+    "MAME 0.289 not tested (missing pifntsc.bin, normpnt.rom, normslp.rom).",
+    "Original ROM, BIOS, audio tracks, videos, and proprietary fonts are NOT distributed."
+  ],
+  "license": "MITNC-1.0 (project original code/patch/docs); third-party licenses unchanged"
+}
