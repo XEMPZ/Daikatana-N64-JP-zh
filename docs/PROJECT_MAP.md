@@ -1,0 +1,54 @@
+# 工程交接地图 (Project Map)
+
+便于其他开发者或玩家自行修 Bug、润色台词、更换字体或调整旁注坐标。
+
+## 目录结构
+
+```text
+patch/
+  Daikatana_JP_zh_v3.0.ips    # 推荐：繁体旧字形 (MS Gothic + 正格点黑16) + 英文原样旁注小字 + 6 口语缺字书面化
+  Daikatana_JP_zh_v2.0.ips    # 全中文简体版 (SimSun2.TTC，替换全部英文 UI 与关卡 Logo)
+  Daikatana_JP_zh_v1.1.ips    # 仅 UI 简体基线版
+  apply_patch.py              # 自动识别 V64/Z64、校验 SHA-256 并打补丁
+  rom_info.json               # 各版本补丁哈希与 Project64 RDB 条目
+  SHA256SUMS.txt
+src/
+  common/
+    tag1_codec.py             # 游戏 tag-1 压缩/解压编解码器（含精确 round-trip）
+    cic_crc.py                # CIC-6102/7101 CRC1/CRC2 重算
+    mips_hook.py              # sub_801AD040 双字节动态字库缓存 Hook（96 槽）
+    demo_hook.py              # sub_801AD4A8 -> 0x801AD3D0 突破 960 字上限 Hook（最高 6,144 字）
+    font_render.py            # v1.1/v2.0 通用 I4 字库渲染器（--font 可换字体）
+    texture_zh.py             # v2.0 全部 I4/CI4 贴图渲染与打包
+    build_zh_rom.py           # v1.1 构建脚本
+    build_zh_v2.py            # v2.0 构建脚本
+  v3/
+    font_hybrid.py            # MS Gothic 原生 EBLC + ZhengGeDianHei-16 混排渲染器
+    mips_hook_v3.py           # 将缓存槽从 96 减为 64，腾出 0x80184000..0x80184FFF (4 KB)
+    side_label_hook.py        # sub_801ACC18 英文旁注小字 Hook + 99 条匹配表 + 17 关名表
+    texture_zh_v3.py          # 仅汉化日文提示贴图（保留全部 17 个英文关卡 Logo）
+    build_zh_v3.py            # v3.0 构建脚本
+  research/                   # 字库覆盖与 JIS/旧字形审计脚本
+data/
+  translations.json           # 171 条 UI 译文（v1.1/v2.0）
+  demo_zh_part1.json          # Demo 00..23 过场台词译文（含颜色/翻页/结束控制标签）
+  demo_zh_part2.json          # Demo 24..44 过场台词译文
+  b5_l1_missing_jis0208.txt   # Big5 一级常用字在 JIS X 0208 中缺失的 989 字清单
+  build_report_v*.json        # 各版本构建报告（偏移、字数、重定位表、剩余空间）
+docs/
+  TECHNICAL_REPORT.md         # 完整技术报告（架构、Hook、字体与实测）
+  KNOWN_ISSUES.md             # 已知问题与模拟器配置
+  QA_REPORT.md                # 无头模拟器 + MiSTer FPGA 实测记录
+  images/                     # 字体对比图与实机/模拟器截图
+```
+
+## 常见修改入口
+
+| 需求 | 修改位置 |
+| --- | --- |
+| 修改过场台词或修复错别字 | `data/demo_zh_part1.json` / `demo_zh_part2.json`（保留 `<<C:0x...>>`、`<<PAGE>>`、`<<END>>` 与 `\n`） |
+| 修改 `v3.0` 英文旁注词条/坐标/颜色 | `src/v3/side_label_hook.py` 中的 `SIDE_LABELS` / `STAGE_NAMES_TRAD` / `tint_store` |
+| 更换 `v3.0` 补字字体 | `src/v3/font_hybrid.py` 的 `ZGDH_FONT` |
+| 调整 `v3.0` 6 个口语缺字的替换规则 | `src/v3/build_zh_v3.py` 中的 `COLLOQ_RULES` |
+| 更换 `v2.0` 整体字体 | `build_zh_v2.py --font <字体路径> --size16 16 --size12 12 --demo-size 15` |
+| 修改日文贴图翻译（记忆卡、扩展卡、A/B 提示等） | `src/common/texture_zh.py` / `src/v3/texture_zh_v3.py` |

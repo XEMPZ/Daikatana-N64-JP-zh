@@ -1,0 +1,68 @@
+{
+  "version": "v2.0",
+  "out_rom": "D:\\手簿软件研究\\老游戏机理研究\\汉化游戏研究\\N64\\zh_build\\Daikatana_JP_zh_v2.0.z64",
+  "out_sha256": "431103e1d06912e4b49ccffddaed60ded8355c77618dca1dbccb1481a72952a3",
+  "out_ips": "D:\\手簿软件研究\\老游戏机理研究\\汉化游戏研究\\N64\\zh_build\\Daikatana_JP_zh_v2.0.ips",
+  "ips_bytes": 599105,
+  "changed_bytes": 573621,
+  "changed_pct": 3.419,
+  "crc1": "7A59EE37",
+  "crc2": "5B1051B9",
+  "font": "SimSun2.TTC",
+  "ui_glyphs": 258,
+  "ui_strings": 171,
+  "demo_glyphs": 1099,
+  "demo_scripts": 44,
+  "relocated_bundles": [
+    [
+      "res_AB",
+      "0x2fc9b0",
+      "0xf90000",
+      5394,
+      5104
+    ],
+    [
+      "syserr",
+      "0x2fc6b0",
+      "0xf91520",
+      1294,
+      768
+    ],
+    [
+      "kemco_exppak",
+      "0x302290",
+      "0xf91a30",
+      6269,
+      3680
+    ],
+    [
+      "contpak_I4",
+      "0x31f7e0",
+      "0xf932b0",
+      60469,
+      52976
+    ],
+    [
+      "mainsel_I4",
+      "0x345e20",
+      "0xfa1ef0",
+      33528,
+      26656
+    ],
+    [
+      "stage_rumble",
+      "0x3b0060",
+      "0xfaa1f0",
+      2295,
+      2032
+    ],
+    [
+      "game_help_I4",
+      "0x3d5280",
+      "0xfaaaf0",
+      10222,
+      9024
+    ]
+  ],
+  "free_tail_remaining": 238530
+}

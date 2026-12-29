@@ -1,0 +1,5 @@
+Project copyright: Copyright (c) 2026 Daikatana JP Chinese Localization Contributors
+License template below: official MITNC-1.0 from https://github.com/the-shop/mitnc (versions/MITNC-1.0/LICENSE)
+
+Original project scripts, patches, translations, and documentation in this repository are licensed under MITNC-1.0 (see LICENSE).
+Third-party components (NOT bundled unless stated): original game ROM/assets belong to their respective rights holders; Windows MS Gothic (msgothic.ttc) belongs to Microsoft; ZhengGeDianHei-16 (yzdnn/ZhengGeDianHei-16) is licensed under SIL OFL-1.1.

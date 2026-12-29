@@ -1,0 +1,34 @@
+{
+  "game": "John Romero's Daikatana (Japan) (N64)",
+  "clean_rom": {
+    "sha256_z64": "d733debf3a38c643127d58e84b086f44948bd630bf6449030db8cea1ca51abf8",
+    "crc": "9D7E3C4B / E60F4A6C",
+    "size_bytes": 16777216
+  },
+  "patches": {
+    "v3.0": {
+      "ips": "Daikatana_JP_zh_v3.0.ips",
+      "ips_sha256": "7f39ac11ae4b4b605e22e602b19e6b7f2b1031577cfc55ee0abdeb4380362a9b",
+      "output_sha256": "3a39fb22eead672dd7534fb82a6baf61bbe8e2f470bec2a720be072530322e91",
+      "crc": "8C377166 / BF46F845",
+      "pj64_rdb_key": "[8C377166-BF46F845-C:4A]",
+      "description": "繁体旧字形 (MS Gothic + 正格点黑16 混排) + 英文UI原样旁注小字 + 6 口语缺字书面化"
+    },
+    "v2.0": {
+      "ips": "Daikatana_JP_zh_v2.0.ips",
+      "ips_sha256": "870640af53ce2bdce371c4e625bb605904c95b0bcfe8ab1f4c063cd738ab75cc",
+      "output_sha256": "431103e1d06912e4b49ccffddaed60ded8355c77618dca1dbccb1481a72952a3",
+      "crc": "7A59EE37 / 5B1051B9",
+      "pj64_rdb_key": "[7A59EE37-5B1051B9-C:4A]",
+      "description": "全简体中文 (SimSun2.TTC)，含全部 UI、贴图与关卡 Logo"
+    },
+    "v1.1": {
+      "ips": "Daikatana_JP_zh_v1.1.ips",
+      "ips_sha256": "ab177dc3046603ba54533b7aa3aa83336c2dad17d67110a59e3e4885982ed8f5",
+      "output_sha256": "dd2452011fc270515aa4ff02831ea220b5279054ec493cc787fa627e2db2973b",
+      "crc": "40E96B66 / 3FD7F4B8",
+      "pj64_rdb_key": "[40E96B66-3FD7F4B8-C:4A]",
+      "description": "仅 UI 简体基线版 (SimSun2.TTC)"
+    }
+  }
+}
