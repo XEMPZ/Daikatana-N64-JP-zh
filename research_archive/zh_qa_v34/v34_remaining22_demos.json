@@ -1,0 +1,336 @@
+{
+  "rom": "X:\\N64_PROJECT\\zh_qa_v34\\candidate_v34\\Daikatana_JP_zh_v3.4_candidate.z64",
+  "remaining_pass": "22/22",
+  "demos": [
+    {
+      "demo_id": 2,
+      "name": "v34r_demo_02",
+      "ok": true,
+      "rc": 0,
+      "dt": 4.9,
+      "metrics": [
+        [
+          "v34r_demo_02_daikatana-000.png",
+          13.4,
+          15.3,
+          189433
+        ]
+      ]
+    },
+    {
+      "demo_id": 3,
+      "name": "v34r_demo_03",
+      "ok": true,
+      "rc": 0,
+      "dt": 4.9,
+      "metrics": [
+        [
+          "v34r_demo_03_daikatana-000.png",
+          22.5,
+          32.1,
+          181648
+        ]
+      ]
+    },
+    {
+      "demo_id": 4,
+      "name": "v34r_demo_04",
+      "ok": true,
+      "rc": 0,
+      "dt": 4.9,
+      "metrics": [
+        [
+          "v34r_demo_04_daikatana-000.png",
+          28.4,
+          27.3,
+          102065
+        ]
+      ]
+    },
+    {
+      "demo_id": 5,
+      "name": "v34r_demo_05",
+      "ok": true,
+      "rc": 0,
+      "dt": 4.9,
+      "metrics": [
+        [
+          "v34r_demo_05_daikatana-000.png",
+          26.3,
+          30.9,
+          231523
+        ]
+      ]
+    },
+    {
+      "demo_id": 6,
+      "name": "v34r_demo_06",
+      "ok": true,
+      "rc": 0,
+      "dt": 4.8,
+      "metrics": [
+        [
+          "v34r_demo_06_daikatana-000.png",
+          24.7,
+          32.7,
+          195812
+        ]
+      ]
+    },
+    {
+      "demo_id": 7,
+      "name": "v34r_demo_07",
+      "ok": true,
+      "rc": 0,
+      "dt": 4.9,
+      "metrics": [
+        [
+          "v34r_demo_07_daikatana-000.png",
+          21.7,
+          29.6,
+          187475
+        ]
+      ]
+    },
+    {
+      "demo_id": 9,
+      "name": "v34r_demo_09",
+      "ok": true,
+      "rc": 0,
+      "dt": 4.8,
+      "metrics": [
+        [
+          "v34r_demo_09_daikatana-000.png",
+          69.1,
+          68.1,
+          130648
+        ]
+      ]
+    },
+    {
+      "demo_id": 10,
+      "name": "v34r_demo_10",
+      "ok": true,
+      "rc": 0,
+      "dt": 5.5,
+      "metrics": [
+        [
+          "v34r_demo_10_daikatana-000.png",
+          55.3,
+          60.7,
+          141564
+        ]
+      ]
+    },
+    {
+      "demo_id": 11,
+      "name": "v34r_demo_11",
+      "ok": true,
+      "rc": 0,
+      "dt": 6.0,
+      "metrics": [
+        [
+          "v34r_demo_11_daikatana-000.png",
+          42.6,
+          46.7,
+          212662
+        ]
+      ]
+    },
+    {
+      "demo_id": 12,
+      "name": "v34r_demo_12",
+      "ok": true,
+      "rc": 0,
+      "dt": 5.0,
+      "metrics": [
+        [
+          "v34r_demo_12_daikatana-000.png",
+          18.8,
+          28.0,
+          185679
+        ]
+      ]
+    },
+    {
+      "demo_id": 14,
+      "name": "v34r_demo_14",
+      "ok": true,
+      "rc": 0,
+      "dt": 4.8,
+      "metrics": [
+        [
+          "v34r_demo_14_daikatana-000.png",
+          20.8,
+          29.4,
+          241506
+        ]
+      ]
+    },
+    {
+      "demo_id": 15,
+      "name": "v34r_demo_15",
+      "ok": true,
+      "rc": 0,
+      "dt": 4.8,
+      "metrics": [
+        [
+          "v34r_demo_15_daikatana-000.png",
+          26.4,
+          33.7,
+          225562
+        ]
+      ]
+    },
+    {
+      "demo_id": 17,
+      "name": "v34r_demo_17",
+      "ok": true,
+      "rc": 0,
+      "dt": 4.8,
+      "metrics": [
+        [
+          "v34r_demo_17_daikatana-000.png",
+          24.3,
+          30.5,
+          211512
+        ]
+      ]
+    },
+    {
+      "demo_id": 18,
+      "name": "v34r_demo_18",
+      "ok": true,
+      "rc": 0,
+      "dt": 4.8,
+      "metrics": [
+        [
+          "v34r_demo_18_daikatana-000.png",
+          18.3,
+          23.5,
+          257695
+        ]
+      ]
+    },
+    {
+      "demo_id": 20,
+      "name": "v34r_demo_20",
+      "ok": true,
+      "rc": 0,
+      "dt": 4.8,
+      "metrics": [
+        [
+          "v34r_demo_20_daikatana-000.png",
+          30.7,
+          48.8,
+          281949
+        ]
+      ]
+    },
+    {
+      "demo_id": 21,
+      "name": "v34r_demo_21",
+      "ok": true,
+      "rc": 0,
+      "dt": 4.8,
+      "metrics": [
+        [
+          "v34r_demo_21_daikatana-000.png",
+          30.6,
+          36.1,
+          242573
+        ]
+      ]
+    },
+    {
+      "demo_id": 22,
+      "name": "v34r_demo_22",
+      "ok": true,
+      "rc": 0,
+      "dt": 4.8,
+      "metrics": [
+        [
+          "v34r_demo_22_daikatana-000.png",
+          20.4,
+          25.1,
+          196794
+        ]
+      ]
+    },
+    {
+      "demo_id": 23,
+      "name": "v34r_demo_23",
+      "ok": true,
+      "rc": 0,
+      "dt": 4.8,
+      "metrics": [
+        [
+          "v34r_demo_23_daikatana-000.png",
+          21.1,
+          23.8,
+          199110
+        ]
+      ]
+    },
+    {
+      "demo_id": 26,
+      "name": "v34r_demo_26",
+      "ok": true,
+      "rc": 0,
+      "dt": 4.8,
+      "metrics": [
+        [
+          "v34r_demo_26_daikatana-000.png",
+          38.1,
+          47.7,
+          176793
+        ]
+      ]
+    },
+    {
+      "demo_id": 27,
+      "name": "v34r_demo_27",
+      "ok": true,
+      "rc": 0,
+      "dt": 4.8,
+      "metrics": [
+        [
+          "v34r_demo_27_daikatana-000.png",
+          39.7,
+          41.7,
+          141710
+        ]
+      ]
+    },
+    {
+      "demo_id": 28,
+      "name": "v34r_demo_28",
+      "ok": true,
+      "rc": 0,
+      "dt": 5.0,
+      "metrics": [
+        [
+          "v34r_demo_28_daikatana-000.png",
+          27.9,
+          35.5,
+          212678
+        ]
+      ]
+    },
+    {
+      "demo_id": 30,
+      "name": "v34r_demo_30",
+      "ok": true,
+      "rc": 0,
+      "dt": 4.8,
+      "metrics": [
+        [
+          "v34r_demo_30_daikatana-000.png",
+          5.7,
+          14.6,
+          56988
+        ]
+      ]
+    }
+  ]
+}

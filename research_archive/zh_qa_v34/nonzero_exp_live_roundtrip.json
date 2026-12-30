@@ -1,0 +1,84 @@
+{
+  "mode": "DEBUG_STATE_SEED_ON_UNMODIFIED_V34_SAVE + READ_ONLY_UNMODIFIED_V34_COLD_LOAD",
+  "seeded_values": {
+    "ep": 0,
+    "ms": 1,
+    "VIT": 4,
+    "ATK": 3,
+    "SPD": 5,
+    "ACR": 2,
+    "PWR": 6,
+    "addr_801ED252": 123,
+    "addr_801ED270": 456,
+    "wp": "0x21",
+    "eq": 5
+  },
+  "seed_acks": [
+    [
+      "ms_ep",
+      "OK"
+    ],
+    [
+      "exp_252",
+      "OK"
+    ],
+    [
+      "skills",
+      "OK"
+    ],
+    [
+      "eq",
+      "OK"
+    ],
+    [
+      "exp_270",
+      "OK"
+    ],
+    [
+      "wp",
+      "OK"
+    ]
+  ],
+  "seed_readback_at_1740": {
+    "p": 1740,
+    "ep": 0,
+    "ms": 1,
+    "sv": 4,
+    "sp": 6,
+    "e1": 123,
+    "e2": 456
+  },
+  "mpk": [
+    [
+      "DAIKATANA-295CB2EF.mpk",
+      131072,
+      "8c68fbde9a7baa835ae74fa3e89bfa65949c0536e4f7c2f59228377d7d3c1736"
+    ]
+  ],
+  "step2_cold_load": {
+    "name": "nz_live_load",
+    "rc": 0,
+    "dt": 15.35,
+    "shots": [
+      {
+        "file": "nz_live_load_daikatana-000.png",
+        "mean": 2.0,
+        "std": 3.4,
+        "bytes": 48073
+      },
+      {
+        "file": "nz_live_load_daikatana-001.png",
+        "mean": 13.2,
+        "std": 24.6,
+        "bytes": 75557
+      },
+      {
+        "file": "nz_live_load_daikatana-002.png",
+        "mean": 13.3,
+        "std": 24.7,
+        "bytes": 75672
+      }
+    ],
+    "polls": "[input-script] Shutdown after 2601 polls."
+  }
+}

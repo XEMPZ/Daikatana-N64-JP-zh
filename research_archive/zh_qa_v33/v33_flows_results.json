@@ -1,0 +1,95 @@
+[
+  {
+    "name": "v33_real_full_boot",
+    "ok": false,
+    "rc": -1,
+    "dt": 60.1,
+    "metrics": []
+  },
+  {
+    "name": "v33_contpak_save_real",
+    "ok": true,
+    "rc": 0,
+    "dt": 1.9,
+    "metrics": [
+      [
+        "v33_contpak_save_real_daikatana-000.png",
+        9.0,
+        16.4,
+        54508
+      ]
+    ]
+  },
+  {
+    "name": "v33_mainsel_to_load",
+    "ok": true,
+    "rc": 0,
+    "dt": 2.8,
+    "metrics": [
+      [
+        "v33_mainsel_to_load_daikatana-000.png",
+        12.1,
+        25.9,
+        243138
+      ],
+      [
+        "v33_mainsel_to_load_daikatana-001.png",
+        12.1,
+        25.9,
+        242589
+      ]
+    ]
+  },
+  {
+    "name": "v33_real_pickup_arc",
+    "ok": true,
+    "rc": 0,
+    "dt": 1.7,
+    "metrics": [
+      [
+        "v33_real_pickup_arc_daikatana-000.png",
+        36.9,
+        30.3,
+        382068
+      ],
+      [
+        "v33_real_pickup_arc_daikatana-001.png",
+        39.1,
+        31.9,
+        391557
+      ],
+      [
+        "v33_real_pickup_arc_daikatana-002.png",
+        41.7,
+        32.7,
+        377352
+      ],
+      [
+        "v33_real_pickup_arc_daikatana-003.png",
+        42.5,
+        32.8,
+        372286
+      ]
+    ]
+  },
+  {
+    "name": "v33_mainsel_multiplay",
+    "ok": true,
+    "rc": 0,
+    "dt": 2.2,
+    "metrics": [
+      [
+        "v33_mainsel_multiplay_daikatana-000.png",
+        11.8,
+        25.1,
+        240090
+      ],
+      [
+        "v33_mainsel_multiplay_daikatana-001.png",
+        12.1,
+        25.9,
+        243170
+      ]
+    ]
+  }
+]

@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.2",
+  "date": "2026-12-29",
+  "latest_candidate": {
+    "version": "v3.4-candidate",
+    "rom_path": "X:\\N64_PROJECT\\zh_qa_v34\\candidate_v34\\Daikatana_JP_zh_v3.4_candidate.z64",
+    "rom_sha256": "eca77d158d31004628783e0aee69340f211b001b96c2973ce9c82835f273b7bf",
+    "ips_path": "X:\\N64_PROJECT\\zh_qa_v34\\candidate_v34\\Daikatana_JP_zh_v3.4_candidate.ips",
+    "ips_bytes": 333545,
+    "ips_records": 444,
+    "ips_roundtrip_from_clean_v64": "EXACT_MATCH",
+    "crc1": "8FBF5D66",
+    "crc2": "598C6411",
+    "pj64_rdb_key": "[8FBF5D66-598C6411-C:4A]",
+    "ui_glyphs": 189,
+    "ui_msg16": 184,
+    "ui_zgdh16": 5,
+    "side_label_patterns": 107,
+    "side_label_table_bytes": "2920/4352",
+    "side_label_code_bytes": "1204/1792",
+    "free_tail_bytes": 232956,
+    "bug_fixed_from_v33": {
+      "location": "ContPak overlay ROM 0x0386f8 ('POWER   :%d  EXP:%3d')",
+      "symptom_in_v33": "Prefix rule 'POWER' drew '力量' at x=564..594, overflowing right red status border (x=572..575) and mislabeling 'EXP:  0' as '力量' with no '經驗' label.",
+      "fix_in_v34": "Added higher-priority prefix rule ('POWER   :', 9, MODE_BELOW, 0, -3, '力量          經驗') before 'POWER'. Both '經' and '驗' are native MS Gothic EBLC bitmaps.",
+      "before_png": "zh_qa_v34/shots/mpk_07_load_populated.png",
+      "after_png": "zh_qa_v34/shots/v34_02_load_populated.png",
+      "verified_pixel_alignment": "PASS (力量 directly below POWER, 經驗 directly below EXP, both inside box borders)"
+    }
+  },
+  "protected_baselines_unchanged": {
+    "orig_v64_n64_sha256": "6b0078ecf8b0db689b0d300c68ae3ca2ecee52088b2b7dc9b9c98bbe7916c261",
+    "orig_z64_sha256": "d733debf3a38c643127d58e84b086f44948bd630bf6449030db8cea1ca51abf8",
+    "v31_sha256": "97e5b7e558548b42235afc026ac6c5e251dc05f5c309396f470a9118edb366b3",
+    "v32_candidate_sha256": "f771cb69e842f7262fa746e9b5455479d0983a6669c2d01f1e87b63372e75ac1",
+    "v33_candidate_sha256": "e307f3430d49d14de41a0ebeafb60c3dd58c1586669603826c1f0b1469e6ace1",
+    "release_repo_git_status": "clean (read-only)"
+  },
+  "priority1_kemco_a_button_root_cause": {
+    "verdict": "QA_TOOL_DEFECT_ONLY (zero game/patch bug)",
+    "method": "3-way A/B test using real host SendInput (VK_LSHIFT = key(304) = N64 A) on Mupen64Plus Input-SDL-Control1",
+    "results": {
+      "clean_jp": "ExpPak -> MainSelect PASS (rc=0)",
+      "v31": "ExpPak -> MainSelect PASS (rc=0)",
+      "v33": "ExpPak -> MainSelect PASS (rc=0)"
+    },
+    "static_diff": "Kemco overlay diff = 0 B, sub_801A46E0 diff = 0 B, single osContGetReadData call site in entire ROM (0x206fc)",
+    "natural_flow_harness": "zh_qa_v34/test_real_save_load_switch.py (PIL ImageGrab feedback loop, zero ROM hooks, isolated .mpk)"
+  },
+  "round_v34_real_host_tests": {
+    "unmodified_v33_feedback_suite": {
+      "mainsel_dpad_S": "PASS (row 0 -> 1 MULTI PLAY)",
+      "mainsel_analog_arrow_down": "PASS (row 1 -> 2 OPTION)",
+      "save_confirm_default_cancel": "PASS (observed default cursor on 取消, screenshot fin_06_save_confirm1.png; empty load accurately shows 沒有存檔數據！)",
+      "official_stage_select_cheat_0x8022EB7C": "PASS (Ep1M1 MARSH -> DD -> Ep1M2 SOLITARY 第2關 牢房 -> SY_D -> Ep1M3 ICE LAB 第3關 冰窟 -> live 3D Ep1M3 -> Pause Menu)",
+      "input_classification": "natural inputs for boot/menus/save/load/Ep1M1; official built-in JP Stage-Select cheat (0x8022EB7C) explicitly used for Ep1M2/Ep1M3 transition",
+      "ram_4mb_no_exppak_3d_and_pause": "PASS (DisableExtraMem=True -> MainSelect -> StageName MARSH -> live 3D Ep1M1 -> Pause Menu)",
+      "sheet": "zh_qa_v34/v34_final_natural_sheet.png"
+    },
+    "unmodified_v33_mpk_roundtrip": {
+      "save_slot_0": "PASS (DAIKATANA-F2013D6A.mpk, 131072 B, sha256 c124d790fac6cdf8feac0bec5dfe3bce8203a11545f4804177a8f5dc13f8b568)",
+      "cold_restart_load_slot_0": "PASS (caught real POWER/EXP border overflow bug in mpk_07_load_populated.png)",
+      "sheet": "zh_qa_v34/v34_mpk_roundtrip_sheet.png"
+    },
+    "unmodified_v34_verification": {
+      "save_slot_0": "PASS (DAIKATANA-295CB2EF.mpk, 131072 B, sha256 5100c57ff43d8178ee9027454726effd7f6e682a80ef929a79f2b9b838e10d8a)",
+      "cold_restart_load_slot_0_power_exp_fix": "PASS (v34_02_load_populated.png: 力量 under POWER, 經驗 under EXP, zero overflow)",
+      "ram_4mb_no_exppak_3d_and_pause": "PASS (MainSelect -> StageName MARSH -> live 3D Ep1M1 -> Pause Menu)",
+      "sheet": "zh_qa_v34/v34_candidate_verify_sheet.png"
+    }
+  },
+  "inherited_coverage": {
+    "from_v32_regression_report": {
+      "stages_3d_pass": "18/18",
+      "demos_0_33_merged_pass": "34/34 (Demo 19/25/31 via multi-frame non-black probes)",
+      "menus_pass": "6/6",
+      "demo13_long_double_line_spotcheck": "PASS (zh_qa_v32/shots/v32_demo_13_daikatana-000.png)"
+    },
+    "from_v33_targeted_qa": {
+      "pickup_banners_debug_triggered": "9/9 PASS (sub_80243534)",
+      "real_physical_ion_blaster_pickup_zero_cheat": "PASS (YOU GET THE 獲得 / ION BLASTER WEAPON! 武器)",
+      "gameover_continue_debug_triggered": "PASS (sub_802327B8)",
+      "cache_slots_48_dense_option_stress": "PASS (33 unique Hanzi peak, zero corruption)",
+      "ep4m6_stage_name": "PASS (第6關 核反應堆大廳)",
+      "spot_checks_3d_ep2m1_ep3m1_ep4m1_ep4m6": "4/4 PASS"
+    }
+  },
+  "static_memory_safety_audit": {
+    "rom_regions_disjoint": true,
+    "rdram_regions_disjoint_and_below_4mb": true,
+    "sl_rom_range": "0xfb0000..0xfb1800",
+    "sl_rdram_range": "0x80183800..0x80185000",
+    "ui_cache_48_rdram_range": "0x80182000..0x80183800",
+    "cart_read_method": "pure 32-bit lw inside init_stub_1 + DCache writeback / ICache invalidate (zero lbu/lhu on 0xB0xxxxxx)"
+  },
+  "mister_fpga_status": {
+    "core": "/media/fat/_Console/N64_20260726.rbf",
+    "uploaded_v33": "/media/fat/games/N64/DOT_QA_Daikatana_v33/Daikatana_JP_zh_v3.3_candidate.z64 (sha256 verified)",
+    "remote_capture_limit": "SSH + .mgl + uinput produces identical 20637 B black 1080x1451 PNG on both v3.0 and v3.2; not retried repeatedly.",
+    "manual_onsite_steps": [
+      "1. Connect HDMI display or capture card to MiSTer FPGA.",
+      "2. From MiSTer OSD -> Console -> N64, load /media/fat/games/N64/DOT_QA_Daikatana_v33/Daikatana_JP_zh_v3.3_candidate.z64 (or copy v3.4_candidate.z64 to a new DOT_QA_Daikatana_v34/ folder to also inspect the ContPak POWER/EXP fix).",
+      "3. Verify cold boot Kemco -> Expansion Pak prompt (已檢測到內存擴展卡 (A) 確定) -> press A -> MainSelect.",
+      "4. Test OPTION -> Button Config Chinese labels and return; test SAVE GAME -> Slot 0 -> D-Pad Down to 保存 -> A -> power cycle / reload -> LOAD GAME Slot 0 (on v3.4 verify 力量/經驗 sit neatly beneath POWER/EXP inside red box).",
+      "5. Start SINGLE PLAY -> StageName MARSH (第1關 沼澤) -> Ep1M1 3D -> Pause menu alignment -> walk left/forward to pick up Ion Blaster (verify YOU GET THE 獲得 / ION BLASTER WEAPON! 武器)."
+    ]
+  },
+  "remaining_unverified_limits": [
+    "Full manual zero-cheat clear of all 18 missions (Ep1M1 reached 114/206 natural waypoints before dying in blind combat; clean JP also dies at 118/206 on the same blind route).",
+    "Populated non-zero EXP/POWER ContPak LOAD screenshot (debug-seed MainSelect stub parked before slot 0 commit; fixed-width 19-char %3d format verified statically for EXP 0..999).",
+    "On-site HDMI/capture-card visual confirmation on MiSTer FPGA hardware."
+  ],
+  "round_v36_closed_loop_live_qa": {
+    "plugin": {
+      "source": "zh_qa_v34/input_plugin/mupen64plus-input-live.c",
+      "binary": "zh_qa_v34/input_plugin/mupen64plus-input-live.dll (58938 B, x64, -lws2_32, MITNC-1.0)",
+      "transport": "strictly 127.0.0.1 loopback TCP JSON-line (never 0.0.0.0/WAN)",
+      "rdram_access": "lock-free DebugMemGetPointer(M64P_DBG_PTR_RDRAM) with XOR endian (off^3/off^2/off) + READ <va> <len>",
+      "known_pitfall_fixed": "DebugMemRead* stalls in non-debug core; CoreDoCommand(M64CMD_TAKE_NEXT_SCREENSHOT) deadlocks inside GetKeys()."
+    },
+    "ep1m1_live_navmesh_extraction": {
+      "source_va": "0x80152400 (30x10x30 blocks, 20-unit voxels) + 0x801E856C (active entities)",
+      "voxels_extracted": 7323,
+      "collision_rule_proven": "ct==0 is solid; standable floor requires solid(x,y,z) and headroom=1 (y+20 not solid ct==0)",
+      "discovered_objects": {
+        "spawn": [822.0, 300.02, 924.0],
+        "ion_blaster_type44": [769.0, 280.0, 851.0],
+        "switch_ct16_loc_802B2970": [550, 220, 130],
+        "switch_ct17_sub_802B38B8": [910, 260, 270],
+        "exit_ct5": [[940, 160, 620], [940, 160, 640], [960, 160, 640], [960, 160, 620]]
+      }
+    },
+    "ep1m1_natural_closed_loop_parity_clean_vs_v34": {
+      "report": "zh_qa_v34/ep1m1_clean_vs_v34_parity.json",
+      "ion_blaster_pickup": "clean_jp p=2222 (766.8,280.0,857.3) === v34 p=2222 (766.8,280.0,857.3) [0 delta]",
+      "auto_equip_ion_blaster_eq5": "clean_jp p=2562 === v34 p=2562 [0 delta]",
+      "switch_on_0x80000004": "clean_jp p=2924 (470.6,240.0,699.2) vs v34 p=2926 (470.0,240.0,699.4)",
+      "switch_unlock_0x4": "clean_jp p=3144 vs v34 p=3142",
+      "deepest_natural_progress": "v34 wi=114/206 (min_x=67.7, min_z=309.6, min_y=184.9, healed 86->100, fired 30 rounds); clean_jp died at wi=118/206 on same blind combat route"
+    },
+    "v34_complete_direct_demos": {
+      "report": "zh_qa_v34/v34_remaining22_demos.json",
+      "remaining22_grid": "zh_qa_v34/v34_remaining22_demos_grid.png",
+      "direct_total_pass": "34/34 (12/12 high-risk + 22/22 remaining, all rc=0)"
+    },
+    "nonzero_exp_contpak_attempt": {
+      "status": "NOT_VISUALLY_COMMITTED (debug-seed stub parked at 0x807FF16C before slot 0 commit)",
+      "static_width_proof": "ROM 0x0386f8 'POWER   :%d  EXP:%3d' is strictly 19 chars for EXP 0..999"
+    }
+  },
+  "round_v35_headless_and_audit": {
+    "reusable_headless_input_plugin": {
+      "source": "zh_qa_v34/input_plugin/mupen64plus-input-script.c",
+      "binary": "zh_qa_v34/input_plugin/mupen64plus-input-script.dll (54727 B, x64, zero warnings, MITNC-1.0)",
+      "docs": "zh_qa_v34/input_plugin/README.md",
+      "key_benefits": "Zero ROM patch, zero SetForegroundWindow/keybd_event, native PLUGIN_MEMPAK=2, deterministic poll log."
+    },
+    "old_hook_exact_root_cause": [
+      "Clobbered delay slot 0x801A4700 (sw $s0, 0x10($sp)) after jal 0x8019F160 inside sub_801A46E0.",
+      "Hardcoded PLAYER_ROM_OFF = 0xFE0F10, which stopped being copied after v3.3 moved side-label block to 0xFB0000."
+    ],
+    "headless_parity_clean_vs_v34": {
+      "exp_pak_to_mainsel": "PASS identical (zh_qa_v34/headless_parity_sheet.png)",
+      "save_cold_load_roundtrip": "PASS identical (zh_qa_v34/headless_saveload_roundtrip_sheet.png; clean mpk=61c25afbc15e, v34 mpk=bb137c3e16c4; v34 shows 已保存。/已讀取。 + 力量/經驗 cleanly aligned)",
+      "ep1m1_3d_walk_attack_pause": "PASS identical (clean/v34/v34_4mb all m=37.4 -> walk m=28.4 -> Pause m=7.1/7.3; zh_qa_v34/headless_complete_sheet.png)",
+      "poll_rate_finding": "Boot ~2.68 polls/frame; MainSelect ~1.0-1.5 polls/frame (logged via M64P_INPUT_LOG)."
+    },
+    "direct_v34_regression": {
+      "report": "zh_qa_v34/v34_direct_regression.json",
+      "stages_3d_pass": "18/18 (zh_qa_v34/v34_all18_3d_grid.png, debug_overlay_jump)",
+      "demos_sampled_pass": "12/12 incl. Demo 19/25/31 multi-frame probes (zh_qa_v34/v34_demos_sampled_grid.png)",
+      "menus_pass": "6/6 (zh_qa_v34/v34_menus_grid.png)",
+      "new_defects_found": 0
+    },
+    "joint_untranslated_audit": {
+      "english_ui_strings_uncovered": "0 across SystemError, ContPak, Kemco, Title, MainSelect, StageName, Game, mGame",
+      "ep_overlay_ascii_messages": "0 across Ep1..Ep4M6",
+      "unpatched_sjis_kana_runs": "0 across 8 core overlays",
+      "cutscene_display_lists_patched": "44/44 (Demo00..Demo39 + Demo41..Demo44)"
+    }
+  },
+  "license": "MITNC-1.0 (project code/patch); third-party licenses unchanged; no ROMs/media published"
+}

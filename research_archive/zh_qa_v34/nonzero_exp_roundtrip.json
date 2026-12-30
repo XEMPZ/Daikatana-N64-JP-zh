@@ -1,0 +1,61 @@
+{
+  "mode": "debug_state_assisted_seed_save + unmodified_v34_headless_cold_load",
+  "seeded_stats": {
+    "ep": 0,
+    "ms": 1,
+    "stage": "SOLITARY",
+    "VIT": 4,
+    "ATK": 3,
+    "SPD": 5,
+    "ACR": 2,
+    "PWR": 6,
+    "EXP": 123,
+    "wp": "0x21"
+  },
+  "mpk": [
+    [
+      "DAIKATANA-295CB2EF.mpk",
+      131072,
+      "c69f5488e4b19c7b5b75c0192af3f6a9392cf3555031aa03c37c0f36bb773ec7"
+    ],
+    [
+      "DAIKATANA-BC3D70DA.mpk",
+      131072,
+      "c69f5488e4b19c7b5b75c0192af3f6a9392cf3555031aa03c37c0f36bb773ec7"
+    ]
+  ],
+  "step1_save": {
+    "name": "nz_dbg_save",
+    "rc": 0,
+    "dt": 8.18,
+    "shots": [
+      {
+        "file": "nz_dbg_save_daikatana-000.png",
+        "mean": 12.6,
+        "std": 26.5,
+        "bytes": 253763
+      },
+      {
+        "file": "nz_dbg_save_daikatana-001.png",
+        "mean": 12.6,
+        "std": 26.3,
+        "bytes": 253751
+      }
+    ],
+    "polls": "[input-script] Shutdown after 1183 polls."
+  },
+  "step2_load": {
+    "name": "nz_unmod_load",
+    "rc": 0,
+    "dt": 11.5,
+    "shots": [
+      {
+        "file": "nz_unmod_load_daikatana-000.png",
+        "mean": 11.6,
+        "std": 22.2,
+        "bytes": 57598
+      }
+    ],
+    "polls": "[input-script] Shutdown after 2156 polls."
+  }
+}

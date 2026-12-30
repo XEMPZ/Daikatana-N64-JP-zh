@@ -2,6 +2,8 @@
 
 本项目为 N64 日版《大刀》（`John Romero's Daikatana (Japan)`）的爱好者汉化研究、补丁与攻略仓库。**不包含任何原版游戏 ROM、已打补丁 ROM、BIOS 或 Windows 专有字体。** 请自备合法持有的干净日版 ROM 应用 IPS 补丁。
 
+> **2026-12-30 实机兼容性更新：** MiSTer N64 核心在汉化版按 A 离开标题时出现黑屏；原盘无此问题，精确软件模拟器未复现。暂停进一步修复，等待独立玩家复现。见 [诊断记录](research_archive/mister_boot/README.md)。完整[研究结项归档](research_archive/README.md)已提供。
+
 ## 版本选择
 
 | 版本 | 特色 | 补丁文件 | Project64 RDB 键 |

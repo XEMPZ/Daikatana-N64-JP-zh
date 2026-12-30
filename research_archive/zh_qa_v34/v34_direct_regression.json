@@ -1,0 +1,567 @@
+{
+  "rom": "X:\\N64_PROJECT\\zh_qa_v34\\candidate_v34\\Daikatana_JP_zh_v3.4_candidate.z64",
+  "mode": "direct_v34_regression (debug_overlay_jump for stages/demos/menus; natural flow tested separately)",
+  "stages_3d": [
+    {
+      "name": "v34r_3d_Ep1M1_Marsh",
+      "ok": true,
+      "rc": 0,
+      "dt": 2.4,
+      "metrics": [
+        [
+          "v34r_3d_Ep1M1_Marsh_daikatana-000.png",
+          37.4,
+          26.4,
+          379672
+        ]
+      ]
+    },
+    {
+      "name": "v34r_3d_Ep1M2_Solitary",
+      "ok": true,
+      "rc": 0,
+      "dt": 2.5,
+      "metrics": [
+        [
+          "v34r_3d_Ep1M2_Solitary_daikatana-000.png",
+          27.9,
+          21.4,
+          280906
+        ]
+      ]
+    },
+    {
+      "name": "v34r_3d_Ep1M3_IceLab",
+      "ok": true,
+      "rc": 0,
+      "dt": 2.4,
+      "metrics": [
+        [
+          "v34r_3d_Ep1M3_IceLab_daikatana-000.png",
+          35.4,
+          26.4,
+          282104
+        ]
+      ]
+    },
+    {
+      "name": "v34r_3d_Ep1M4_Vault",
+      "ok": true,
+      "rc": 0,
+      "dt": 2.4,
+      "metrics": [
+        [
+          "v34r_3d_Ep1M4_Vault_daikatana-000.png",
+          32.0,
+          23.9,
+          269502
+        ]
+      ]
+    },
+    {
+      "name": "v34r_3d_Ep2M1_Lemnos",
+      "ok": true,
+      "rc": 0,
+      "dt": 2.4,
+      "metrics": [
+        [
+          "v34r_3d_Ep2M1_Lemnos_daikatana-000.png",
+          74.1,
+          53.3,
+          333616
+        ]
+      ]
+    },
+    {
+      "name": "v34r_3d_Ep2M2_Catacombs",
+      "ok": true,
+      "rc": 0,
+      "dt": 2.4,
+      "metrics": [
+        [
+          "v34r_3d_Ep2M2_Catacombs_daikatana-000.png",
+          71.1,
+          49.1,
+          290376
+        ]
+      ]
+    },
+    {
+      "name": "v34r_3d_Ep2M3_Acropolis",
+      "ok": true,
+      "rc": 0,
+      "dt": 2.4,
+      "metrics": [
+        [
+          "v34r_3d_Ep2M3_Acropolis_daikatana-000.png",
+          35.8,
+          34.5,
+          333090
+        ]
+      ]
+    },
+    {
+      "name": "v34r_3d_Ep2M4_Parthenon",
+      "ok": true,
+      "rc": 0,
+      "dt": 2.4,
+      "metrics": [
+        [
+          "v34r_3d_Ep2M4_Parthenon_daikatana-000.png",
+          66.2,
+          62.7,
+          339062
+        ]
+      ]
+    },
+    {
+      "name": "v34r_3d_Ep3M1_PlagueVillage",
+      "ok": true,
+      "rc": 0,
+      "dt": 2.4,
+      "metrics": [
+        [
+          "v34r_3d_Ep3M1_PlagueVillage_daikatana-000.png",
+          56.2,
+          59.0,
+          351561
+        ]
+      ]
+    },
+    {
+      "name": "v34r_3d_Ep3M2_WyndraxTower",
+      "ok": true,
+      "rc": 0,
+      "dt": 2.4,
+      "metrics": [
+        [
+          "v34r_3d_Ep3M2_WyndraxTower_daikatana-000.png",
+          24.9,
+          16.9,
+          296951
+        ]
+      ]
+    },
+    {
+      "name": "v34r_3d_Ep3M3_NaharreTower",
+      "ok": true,
+      "rc": 0,
+      "dt": 2.4,
+      "metrics": [
+        [
+          "v34r_3d_Ep3M3_NaharreTower_daikatana-000.png",
+          46.0,
+          51.7,
+          297367
+        ]
+      ]
+    },
+    {
+      "name": "v34r_3d_Ep3M4_GharrothCastle",
+      "ok": true,
+      "rc": 0,
+      "dt": 2.4,
+      "metrics": [
+        [
+          "v34r_3d_Ep3M4_GharrothCastle_daikatana-000.png",
+          22.4,
+          16.4,
+          351420
+        ]
+      ]
+    },
+    {
+      "name": "v34r_3d_Ep4M1_Alcatraz",
+      "ok": true,
+      "rc": 0,
+      "dt": 2.4,
+      "metrics": [
+        [
+          "v34r_3d_Ep4M1_Alcatraz_daikatana-000.png",
+          35.0,
+          23.5,
+          353853
+        ]
+      ]
+    },
+    {
+      "name": "v34r_3d_Ep4M2_MishimaRes",
+      "ok": true,
+      "rc": 0,
+      "dt": 2.4,
+      "metrics": [
+        [
+          "v34r_3d_Ep4M2_MishimaRes_daikatana-000.png",
+          82.5,
+          58.4,
+          290537
+        ]
+      ]
+    },
+    {
+      "name": "v34r_3d_Ep4M3_MishimaHide",
+      "ok": true,
+      "rc": 0,
+      "dt": 2.4,
+      "metrics": [
+        [
+          "v34r_3d_Ep4M3_MishimaHide_daikatana-000.png",
+          27.4,
+          20.4,
+          297950
+        ]
+      ]
+    },
+    {
+      "name": "v34r_3d_Ep4M4_SealTraining",
+      "ok": true,
+      "rc": 0,
+      "dt": 2.4,
+      "metrics": [
+        [
+          "v34r_3d_Ep4M4_SealTraining_daikatana-000.png",
+          54.9,
+          43.6,
+          366573
+        ]
+      ]
+    },
+    {
+      "name": "v34r_3d_Ep4M5_ReactorA",
+      "ok": true,
+      "rc": 0,
+      "dt": 3.4,
+      "metrics": [
+        [
+          "v34r_3d_Ep4M5_ReactorA_daikatana-000.png",
+          38.9,
+          34.1,
+          361018
+        ]
+      ]
+    },
+    {
+      "name": "v34r_3d_Ep4M6_ReactorFinal",
+      "ok": true,
+      "rc": 0,
+      "dt": 2.4,
+      "metrics": [
+        [
+          "v34r_3d_Ep4M6_ReactorFinal_daikatana-000.png",
+          48.8,
+          50.1,
+          371616
+        ]
+      ]
+    }
+  ],
+  "demos_sampled": [
+    {
+      "demo_id": 0,
+      "name": "v34r_demo_00",
+      "ok": true,
+      "rc": 0,
+      "dt": 4.9,
+      "metrics": [
+        [
+          "v34r_demo_00_daikatana-000.png",
+          19.5,
+          18.9,
+          190668
+        ]
+      ]
+    },
+    {
+      "demo_id": 1,
+      "name": "v34r_demo_01",
+      "ok": true,
+      "rc": 0,
+      "dt": 4.8,
+      "metrics": [
+        [
+          "v34r_demo_01_daikatana-000.png",
+          18.8,
+          19.2,
+          165428
+        ]
+      ]
+    },
+    {
+      "demo_id": 8,
+      "name": "v34r_demo_08",
+      "ok": true,
+      "rc": 0,
+      "dt": 4.8,
+      "metrics": [
+        [
+          "v34r_demo_08_daikatana-000.png",
+          49.4,
+          46.8,
+          162928
+        ]
+      ]
+    },
+    {
+      "demo_id": 13,
+      "name": "v34r_demo_13",
+      "ok": true,
+      "rc": 0,
+      "dt": 4.8,
+      "metrics": [
+        [
+          "v34r_demo_13_daikatana-000.png",
+          43.7,
+          56.0,
+          257493
+        ]
+      ]
+    },
+    {
+      "demo_id": 16,
+      "name": "v34r_demo_16",
+      "ok": true,
+      "rc": 0,
+      "dt": 4.8,
+      "metrics": [
+        [
+          "v34r_demo_16_daikatana-000.png",
+          45.6,
+          55.1,
+          277996
+        ]
+      ]
+    },
+    {
+      "demo_id": 19,
+      "name": "v34r_demo_19",
+      "ok": true,
+      "rc": 0,
+      "dt": 5.8,
+      "metrics": [
+        [
+          "v34r_demo_19_daikatana-000.png",
+          19.9,
+          28.0,
+          244837
+        ],
+        [
+          "v34r_demo_19_daikatana-001.png",
+          21.5,
+          28.4,
+          226567
+        ],
+        [
+          "v34r_demo_19_daikatana-002.png",
+          30.5,
+          36.7,
+          272800
+        ]
+      ]
+    },
+    {
+      "demo_id": 24,
+      "name": "v34r_demo_24",
+      "ok": true,
+      "rc": 0,
+      "dt": 4.8,
+      "metrics": [
+        [
+          "v34r_demo_24_daikatana-000.png",
+          42.3,
+          54.2,
+          239500
+        ]
+      ]
+    },
+    {
+      "demo_id": 25,
+      "name": "v34r_demo_25",
+      "ok": true,
+      "rc": 0,
+      "dt": 5.8,
+      "metrics": [
+        [
+          "v34r_demo_25_daikatana-000.png",
+          15.4,
+          21.8,
+          201938
+        ],
+        [
+          "v34r_demo_25_daikatana-001.png",
+          16.3,
+          22.5,
+          200889
+        ],
+        [
+          "v34r_demo_25_daikatana-002.png",
+          17.2,
+          22.5,
+          160315
+        ]
+      ]
+    },
+    {
+      "demo_id": 29,
+      "name": "v34r_demo_29",
+      "ok": true,
+      "rc": 0,
+      "dt": 4.8,
+      "metrics": [
+        [
+          "v34r_demo_29_daikatana-000.png",
+          21.3,
+          22.1,
+          111965
+        ]
+      ]
+    },
+    {
+      "demo_id": 31,
+      "name": "v34r_demo_31",
+      "ok": true,
+      "rc": 0,
+      "dt": 5.8,
+      "metrics": [
+        [
+          "v34r_demo_31_daikatana-000.png",
+          32.8,
+          39.4,
+          160653
+        ],
+        [
+          "v34r_demo_31_daikatana-001.png",
+          31.8,
+          38.1,
+          162172
+        ],
+        [
+          "v34r_demo_31_daikatana-002.png",
+          17.8,
+          26.7,
+          192855
+        ]
+      ]
+    },
+    {
+      "demo_id": 32,
+      "name": "v34r_demo_32",
+      "ok": true,
+      "rc": 0,
+      "dt": 4.8,
+      "metrics": [
+        [
+          "v34r_demo_32_daikatana-000.png",
+          22.3,
+          30.9,
+          199756
+        ]
+      ]
+    },
+    {
+      "demo_id": 33,
+      "name": "v34r_demo_33",
+      "ok": true,
+      "rc": 0,
+      "dt": 4.8,
+      "metrics": [
+        [
+          "v34r_demo_33_daikatana-000.png",
+          30.5,
+          48.6,
+          228254
+        ]
+      ]
+    }
+  ],
+  "menus": [
+    {
+      "name": "v34r_Boot_ExpPak",
+      "ok": true,
+      "rc": 0,
+      "dt": 2.8,
+      "metrics": [
+        [
+          "v34r_Boot_ExpPak_daikatana-000.png",
+          6.1,
+          28.0,
+          33181
+        ]
+      ]
+    },
+    {
+      "name": "v34r_MultiPlay",
+      "ok": true,
+      "rc": 0,
+      "dt": 1.9,
+      "metrics": [
+        [
+          "v34r_MultiPlay_daikatana-000.png",
+          11.4,
+          25.3,
+          234692
+        ]
+      ]
+    },
+    {
+      "name": "v34r_Opt_Stick",
+      "ok": true,
+      "rc": 0,
+      "dt": 2.0,
+      "metrics": [
+        [
+          "v34r_Opt_Stick_daikatana-000.png",
+          13.2,
+          27.9,
+          251110
+        ]
+      ]
+    },
+    {
+      "name": "v34r_BtnConfig",
+      "ok": true,
+      "rc": 0,
+      "dt": 1.9,
+      "metrics": [
+        [
+          "v34r_BtnConfig_daikatana-000.png",
+          13.4,
+          35.9,
+          207773
+        ]
+      ]
+    },
+    {
+      "name": "v34r_Stage_Ep4M5",
+      "ok": true,
+      "rc": 0,
+      "dt": 2.0,
+      "metrics": [
+        [
+          "v34r_Stage_Ep4M5_daikatana-000.png",
+          24.0,
+          34.5,
+          326401
+        ]
+      ]
+    },
+    {
+      "name": "v34r_Stage_Ep4M6",
+      "ok": true,
+      "rc": 0,
+      "dt": 1.9,
+      "metrics": [
+        [
+          "v34r_Stage_Ep4M6_daikatana-000.png",
+          24.0,
+          34.5,
+          326519
+        ]
+      ]
+    }
+  ],
+  "summary": {
+    "stages_3d_pass": "18/18",
+    "demos_sampled_pass": "12/12",
+    "menus_pass": "6/6"
+  }
+}

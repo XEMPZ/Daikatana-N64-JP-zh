@@ -1,0 +1,890 @@
+{
+  "schema_version": "1.1",
+  "candidate_v33": {
+    "version": "v3.3-candidate",
+    "out_rom": "X:\\N64_PROJECT\\zh_qa_v33\\candidate_v33\\Daikatana_JP_zh_v3.3_candidate.z64",
+    "out_sha256": "e307f3430d49d14de41a0ebeafb60c3dd58c1586669603826c1f0b1469e6ace1",
+    "out_ips": "X:\\N64_PROJECT\\zh_qa_v33\\candidate_v33\\Daikatana_JP_zh_v3.3_candidate.ips",
+    "ips_bytes": 333033,
+    "ips_records": 444,
+    "changed_bytes": 321041,
+    "changed_pct": 1.9136,
+    "crc1": "8FBF5D66",
+    "crc2": "598C6411",
+    "pj64_rdb_key": "[8FBF5D66-598C6411-C:4A]",
+    "cache_slots": 48,
+    "sl_rdram_range": "0x80183800..0x80185000",
+    "sl_rom_range": "0xfb0000..0xfb1800",
+    "side_label_patterns": 106,
+    "side_label_table_bytes": 2883,
+    "side_label_code_bytes": 1204,
+    "stage_names_count": 18,
+    "ui_glyphs": 187,
+    "ui_stats": {
+      "msg16": 182,
+      "zgdh16": 5,
+      "msg12": 182,
+      "zgdh12": 5,
+      "zgdh16_chars": [
+        "檔",
+        "帕",
+        "擊",
+        "狀",
+        "溫"
+      ]
+    },
+    "demo_glyphs": 1100,
+    "demo_msg_eblc": 1031,
+    "demo_zgdh_fill": 68,
+    "colloquial_rewrites": 14,
+    "relocated_bundles": [
+      [
+        "res_AB",
+        "0x2fc9b0",
+        "0xf90000",
+        5321,
+        5104
+      ],
+      [
+        "btn_diagram_CI8",
+        "0x32c6d0",
+        "0xf914d0",
+        109492,
+        104272
+      ]
+    ],
+    "free_tail_remaining": 232956,
+    "v33_changes": [
+      "All v3.2 fixes preserved (low-res 320x240 sp_16x16 switch + rsp_dl_next sync + Pause red-bar alignment + Ep4M6 idx=17 fix + YOU GET THE / MAX / FOR USE ON THIS SYSTEM.)",
+      "Expand side-label RDRAM block 4KB -> 6KB (0x80183800..0x80184FFF, CACHE_SLOTS 64->48), stored in free ROM 0x00FB0000..0x00FB17FF (pure 32-bit lw DMA-safe copy)",
+      "Add generic suffix matcher (match_len=254) evaluated BEFORE stat prefixes",
+      "Complete all 8 Game pickup/skill banners: ' WEAPON!' -> 武器, ' CARTRIDGE!' -> 彈藥, ' MAGIC POWER!' -> 魔力, ' SKILL UP!!' -> 技能提升; MAX -> 技能已滿 (MODE_RIGHT)"
+    ]
+  },
+  "inherited_v32_full_sweep": {
+    "stages_3d_pass": "18/18",
+    "demos_0_33_pass": "34/34",
+    "menus_pass": "6/6",
+    "demos_merged": [
+      {
+        "demo_id": 0,
+        "name": "v32_demo_00",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_00_daikatana-000.png",
+            19.5,
+            18.9,
+            190668
+          ]
+        ]
+      },
+      {
+        "demo_id": 1,
+        "name": "v32_demo_01",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_01_daikatana-000.png",
+            18.8,
+            19.2,
+            165428
+          ]
+        ]
+      },
+      {
+        "demo_id": 2,
+        "name": "v32_demo_02",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_02_daikatana-000.png",
+            13.4,
+            15.3,
+            189433
+          ]
+        ]
+      },
+      {
+        "demo_id": 3,
+        "name": "v32_demo_03",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_03_daikatana-000.png",
+            22.5,
+            32.1,
+            181648
+          ]
+        ]
+      },
+      {
+        "demo_id": 4,
+        "name": "v32_demo_04",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_04_daikatana-000.png",
+            28.4,
+            27.3,
+            102065
+          ]
+        ]
+      },
+      {
+        "demo_id": 5,
+        "name": "v32_demo_05",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_05_daikatana-000.png",
+            26.3,
+            30.9,
+            231523
+          ]
+        ]
+      },
+      {
+        "demo_id": 6,
+        "name": "v32_demo_06",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_06_daikatana-000.png",
+            24.7,
+            32.7,
+            195812
+          ]
+        ]
+      },
+      {
+        "demo_id": 7,
+        "name": "v32_demo_07",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_07_daikatana-000.png",
+            21.7,
+            29.6,
+            187475
+          ]
+        ]
+      },
+      {
+        "demo_id": 8,
+        "name": "v32_demo_08",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_08_daikatana-000.png",
+            49.4,
+            46.8,
+            162928
+          ]
+        ]
+      },
+      {
+        "demo_id": 9,
+        "name": "v32_demo_09",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_09_daikatana-000.png",
+            69.1,
+            68.1,
+            130648
+          ]
+        ]
+      },
+      {
+        "demo_id": 10,
+        "name": "v32_demo_10",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_10_daikatana-000.png",
+            55.3,
+            60.7,
+            141564
+          ]
+        ]
+      },
+      {
+        "demo_id": 11,
+        "name": "v32_demo_11",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_11_daikatana-000.png",
+            42.6,
+            46.7,
+            212662
+          ]
+        ]
+      },
+      {
+        "demo_id": 12,
+        "name": "v32_demo_12",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_12_daikatana-000.png",
+            18.8,
+            28.0,
+            185679
+          ]
+        ]
+      },
+      {
+        "demo_id": 13,
+        "name": "v32_demo_13",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_13_daikatana-000.png",
+            43.7,
+            56.0,
+            257493
+          ]
+        ]
+      },
+      {
+        "demo_id": 14,
+        "name": "v32_demo_14",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_14_daikatana-000.png",
+            20.8,
+            29.4,
+            241506
+          ]
+        ]
+      },
+      {
+        "demo_id": 15,
+        "name": "v32_demo_15",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_15_daikatana-000.png",
+            26.4,
+            33.7,
+            225562
+          ]
+        ]
+      },
+      {
+        "demo_id": 16,
+        "name": "v32_demo_16",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_16_daikatana-000.png",
+            45.6,
+            55.1,
+            277996
+          ]
+        ]
+      },
+      {
+        "demo_id": 17,
+        "name": "v32_demo_17",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_17_daikatana-000.png",
+            24.3,
+            30.5,
+            211512
+          ]
+        ]
+      },
+      {
+        "demo_id": 18,
+        "name": "v32_demo_18",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_18_daikatana-000.png",
+            18.3,
+            23.5,
+            257695
+          ]
+        ]
+      },
+      {
+        "demo_id": 19,
+        "name": "v32_demo_19",
+        "ok": true,
+        "verification_mode": "multi_frame_probe_merge",
+        "initial_frame500_ok": false,
+        "initial_frame500_note": "Mid-scene fade-to-black at exact frame 500",
+        "probe_frames": [
+          {
+            "file": "v32_demo_19_probe_daikatana-000.png",
+            "mean": 19.5,
+            "std": 27.3,
+            "bytes": 241351,
+            "non_black": true
+          },
+          {
+            "file": "v32_demo_19_probe_daikatana-001.png",
+            "mean": 30.5,
+            "std": 36.7,
+            "bytes": 272800,
+            "non_black": true
+          },
+          {
+            "file": "v32_demo_19_probe_daikatana-002.png",
+            "mean": 29.8,
+            "std": 36.2,
+            "bytes": 268509,
+            "non_black": true
+          }
+        ],
+        "probe_non_black_count": "3/3",
+        "note": "Demo 19 ends around frame ~1100; QA stub has no exit handler so testshots=1400 timed out after capturing 3 valid non-black frames."
+      },
+      {
+        "demo_id": 20,
+        "name": "v32_demo_20",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_20_daikatana-000.png",
+            30.7,
+            48.8,
+            281949
+          ]
+        ]
+      },
+      {
+        "demo_id": 21,
+        "name": "v32_demo_21",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_21_daikatana-000.png",
+            30.6,
+            36.1,
+            242573
+          ]
+        ]
+      },
+      {
+        "demo_id": 22,
+        "name": "v32_demo_22",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_22_daikatana-000.png",
+            20.4,
+            25.1,
+            196794
+          ]
+        ]
+      },
+      {
+        "demo_id": 23,
+        "name": "v32_demo_23",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_23_daikatana-000.png",
+            21.1,
+            23.8,
+            199110
+          ]
+        ]
+      },
+      {
+        "demo_id": 24,
+        "name": "v32_demo_24",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_24_daikatana-000.png",
+            42.3,
+            54.2,
+            239500
+          ]
+        ]
+      },
+      {
+        "demo_id": 25,
+        "name": "v32_demo_25",
+        "ok": true,
+        "verification_mode": "multi_frame_probe_merge",
+        "initial_frame500_ok": false,
+        "initial_frame500_note": "Mid-scene fade-to-black at exact frame 500",
+        "probe_frames": [
+          {
+            "file": "v32_demo_25_probe_daikatana-000.png",
+            "mean": 15.0,
+            "std": 21.6,
+            "bytes": 202367,
+            "non_black": true
+          },
+          {
+            "file": "v32_demo_25_probe_daikatana-001.png",
+            "mean": 17.2,
+            "std": 22.5,
+            "bytes": 160315,
+            "non_black": true
+          },
+          {
+            "file": "v32_demo_25_probe_daikatana-002.png",
+            "mean": 25.0,
+            "std": 30.4,
+            "bytes": 190685,
+            "non_black": true
+          },
+          {
+            "file": "v32_demo_25_probe_daikatana-003.png",
+            "mean": 34.4,
+            "std": 44.1,
+            "bytes": 206575,
+            "non_black": true
+          }
+        ],
+        "probe_non_black_count": "4/4",
+        "note": "4/4 probe frames valid and non-black."
+      },
+      {
+        "demo_id": 26,
+        "name": "v32_demo_26",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_26_daikatana-000.png",
+            38.1,
+            47.7,
+            176793
+          ]
+        ]
+      },
+      {
+        "demo_id": 27,
+        "name": "v32_demo_27",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_27_daikatana-000.png",
+            39.7,
+            41.7,
+            141710
+          ]
+        ]
+      },
+      {
+        "demo_id": 28,
+        "name": "v32_demo_28",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_28_daikatana-000.png",
+            27.9,
+            35.5,
+            212678
+          ]
+        ]
+      },
+      {
+        "demo_id": 29,
+        "name": "v32_demo_29",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_29_daikatana-000.png",
+            21.3,
+            22.1,
+            111965
+          ]
+        ]
+      },
+      {
+        "demo_id": 30,
+        "name": "v32_demo_30",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_30_daikatana-000.png",
+            5.7,
+            14.6,
+            56988
+          ]
+        ]
+      },
+      {
+        "demo_id": 31,
+        "name": "v32_demo_31",
+        "ok": true,
+        "verification_mode": "multi_frame_probe_merge",
+        "initial_frame500_ok": false,
+        "initial_frame500_note": "Mid-scene fade-to-black at exact frame 500",
+        "probe_frames": [
+          {
+            "file": "v32_demo_31_probe_daikatana-000.png",
+            "mean": 33.1,
+            "std": 38.9,
+            "bytes": 151175,
+            "non_black": true
+          },
+          {
+            "file": "v32_demo_31_probe_daikatana-001.png",
+            "mean": 17.8,
+            "std": 26.7,
+            "bytes": 192855,
+            "non_black": true
+          },
+          {
+            "file": "v32_demo_31_probe_daikatana-002.png",
+            "mean": 27.5,
+            "std": 37.9,
+            "bytes": 195713,
+            "non_black": true
+          },
+          {
+            "file": "v32_demo_31_probe_daikatana-003.png",
+            "mean": 29.0,
+            "std": 39.4,
+            "bytes": 200902,
+            "non_black": true
+          }
+        ],
+        "probe_non_black_count": "4/4",
+        "note": "4/4 probe frames valid and non-black."
+      },
+      {
+        "demo_id": 32,
+        "name": "v32_demo_32",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_32_daikatana-000.png",
+            22.3,
+            30.9,
+            199756
+          ]
+        ]
+      },
+      {
+        "demo_id": 33,
+        "name": "v32_demo_33",
+        "ok": true,
+        "verification_mode": "frame_500_single",
+        "metrics": [
+          [
+            "v32_demo_33_daikatana-000.png",
+            30.5,
+            48.6,
+            228254
+          ]
+        ]
+      }
+    ]
+  },
+  "v33_targeted_qa": {
+    "pickup_banners_debug_triggered": [
+      {
+        "name": "v33_bnr_00_SkillUp",
+        "ok": true,
+        "rc": 0,
+        "dt": 1.8,
+        "metrics": [
+          [
+            "v33_bnr_00_SkillUp_daikatana-000.png",
+            37.5,
+            26.7,
+            383844
+          ]
+        ]
+      },
+      {
+        "name": "v33_bnr_05_MaxSkill",
+        "ok": true,
+        "rc": 0,
+        "dt": 1.8,
+        "metrics": [
+          [
+            "v33_bnr_05_MaxSkill_daikatana-000.png",
+            37.5,
+            26.7,
+            384271
+          ]
+        ]
+      },
+      {
+        "name": "v33_bnr_10_HPRecovery",
+        "ok": true,
+        "rc": 0,
+        "dt": 1.7,
+        "metrics": [
+          [
+            "v33_bnr_10_HPRecovery_daikatana-000.png",
+            37.6,
+            26.7,
+            385003
+          ]
+        ]
+      },
+      {
+        "name": "v33_bnr_11_Armor",
+        "ok": true,
+        "rc": 0,
+        "dt": 1.8,
+        "metrics": [
+          [
+            "v33_bnr_11_Armor_daikatana-000.png",
+            37.6,
+            26.8,
+            385286
+          ]
+        ]
+      },
+      {
+        "name": "v33_bnr_35_SkillPowerup",
+        "ok": true,
+        "rc": 0,
+        "dt": 1.8,
+        "metrics": [
+          [
+            "v33_bnr_35_SkillPowerup_daikatana-000.png",
+            37.6,
+            26.7,
+            384926
+          ]
+        ]
+      },
+      {
+        "name": "v33_bnr_44_Weapon_IonBlaster",
+        "ok": true,
+        "rc": 0,
+        "dt": 1.7,
+        "metrics": [
+          [
+            "v33_bnr_44_Weapon_IonBlaster_daikatana-000.png",
+            37.7,
+            26.9,
+            386840
+          ]
+        ]
+      },
+      {
+        "name": "v33_bnr_104_Cartridge_Ion",
+        "ok": true,
+        "rc": 0,
+        "dt": 1.7,
+        "metrics": [
+          [
+            "v33_bnr_104_Cartridge_Ion_daikatana-000.png",
+            37.7,
+            26.9,
+            387377
+          ]
+        ]
+      },
+      {
+        "name": "v33_bnr_108_Magic_Venomous",
+        "ok": true,
+        "rc": 0,
+        "dt": 1.7,
+        "metrics": [
+          [
+            "v33_bnr_108_Magic_Venomous_daikatana-000.png",
+            37.7,
+            26.9,
+            387280
+          ]
+        ]
+      },
+      {
+        "name": "v33_bnr_48_Weapon_DiscusLong",
+        "ok": true,
+        "rc": 0,
+        "dt": 1.7,
+        "metrics": [
+          [
+            "v33_bnr_48_Weapon_DiscusLong_daikatana-000.png",
+            37.7,
+            26.9,
+            387173
+          ]
+        ]
+      }
+    ],
+    "real_physical_ion_blaster_pickup": {
+      "name": "v33_real_pickup_HIT",
+      "cheat_used": false,
+      "debug_hook_used": false,
+      "evidence_pngs": [
+        "zh_qa_v33/shots/v33_real_pickup_HIT_daikatana-000.png",
+        "zh_qa_v33/shots/v33_real_pickup_HIT_daikatana-001.png"
+      ],
+      "observed_text": "YOU GET THE 獲得 / ION BLASTER WEAPON! 武器",
+      "ok": true
+    },
+    "gameover_continue_debug_triggered": [
+      {
+        "name": "v33_gameover_continue",
+        "ok": true,
+        "rc": 0,
+        "dt": 1.7,
+        "metrics": [
+          [
+            "v33_gameover_continue_daikatana-000.png",
+            1.8,
+            8.0,
+            27953
+          ]
+        ]
+      }
+    ],
+    "cache48_stress_and_menus": [
+      "v33_ingame_opt_cache48 PASS (33 unique Hanzi peak, zero corruption)",
+      "v33_Stage_Ep4M6 PASS (第6關 核反應堆大廳)",
+      "v33_BtnConfig PASS",
+      "v33_MainSelect_OptStick PASS",
+      "v33_Boot_ExpPak PASS",
+      "v33_Boot_NoPak PASS",
+      "v33_3d_Ep2M1/Ep3M1/Ep4M1/Ep4M6 PASS (4/4 spot checks)"
+    ],
+    "flows_v33": [
+      {
+        "name": "v33_real_full_boot",
+        "ok": false,
+        "rc": -1,
+        "dt": 60.1,
+        "metrics": []
+      },
+      {
+        "name": "v33_contpak_save_real",
+        "ok": true,
+        "rc": 0,
+        "dt": 1.9,
+        "metrics": [
+          [
+            "v33_contpak_save_real_daikatana-000.png",
+            9.0,
+            16.4,
+            54508
+          ]
+        ]
+      },
+      {
+        "name": "v33_mainsel_to_load",
+        "ok": true,
+        "rc": 0,
+        "dt": 2.8,
+        "metrics": [
+          [
+            "v33_mainsel_to_load_daikatana-000.png",
+            12.1,
+            25.9,
+            243138
+          ],
+          [
+            "v33_mainsel_to_load_daikatana-001.png",
+            12.1,
+            25.9,
+            242589
+          ]
+        ]
+      },
+      {
+        "name": "v33_real_pickup_arc",
+        "ok": true,
+        "rc": 0,
+        "dt": 1.7,
+        "metrics": [
+          [
+            "v33_real_pickup_arc_daikatana-000.png",
+            36.9,
+            30.3,
+            382068
+          ],
+          [
+            "v33_real_pickup_arc_daikatana-001.png",
+            39.1,
+            31.9,
+            391557
+          ],
+          [
+            "v33_real_pickup_arc_daikatana-002.png",
+            41.7,
+            32.7,
+            377352
+          ],
+          [
+            "v33_real_pickup_arc_daikatana-003.png",
+            42.5,
+            32.8,
+            372286
+          ]
+        ]
+      },
+      {
+        "name": "v33_mainsel_multiplay",
+        "ok": true,
+        "rc": 0,
+        "dt": 2.2,
+        "metrics": [
+          [
+            "v33_mainsel_multiplay_daikatana-000.png",
+            11.8,
+            25.1,
+            240090
+          ],
+          [
+            "v33_mainsel_multiplay_daikatana-001.png",
+            12.1,
+            25.9,
+            243170
+          ]
+        ]
+      }
+    ],
+    "contpak_save_screen_and_mpk": {
+      "save_ui_png": "zh_qa_v33/shots/v33_contpak_save_real_daikatana-000.png",
+      "mpk_created": "DAIKATANA-E38EC448.mpk",
+      "note": "SAVE GAME 存檔 / Empty 空 / (A) 確定 / (B) 返回 crisp & verified; automated BTN_A/BTN_B progression inside ContPak/MainSelect still noted as input-hook timing limitation."
+    }
+  },
+  "honest_boundaries": [
+    "No manual end-to-end puzzle/combat playthrough from Ep1M1 through Ep4M6 completed.",
+    "Pickup banners for cases 0,5,10,11,35,104,108,48 were verified via QA-only trigger of sub_80243534; case 44 (ION BLASTER WEAPON!) was ALSO verified via real physical 3D movement pickup with zero cheat/debug.",
+    "Game Over CONTINUE? (YES/NO) was verified via QA-only trigger of sub_802327B8.",
+    "MiSTer FPGA real-hardware visual capture remains blocked by black output under SSH+MGL+uinput (A/B tested identical on previously-working v3.0); misterclaw v0.8.1 confirmed safe on 127.0.0.1:9900 with CORENAME=N64 for v3.3-candidate."
+  ]
+}

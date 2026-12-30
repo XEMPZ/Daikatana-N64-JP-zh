@@ -1,0 +1,131 @@
+{
+  "natural_flow": [
+    {
+      "tag": "01_exppak_or_logo",
+      "file": "nat_01_exppak_or_logo.png",
+      "mean": 1.6,
+      "std": 14.4
+    },
+    {
+      "tag": "02_mainsel",
+      "file": "nat_02_mainsel.png",
+      "mean": 11.5,
+      "std": 24.3
+    },
+    {
+      "tag": "03_option_sound",
+      "file": "nat_03_option_sound.png",
+      "mean": 0.0,
+      "std": 0.0
+    },
+    {
+      "tag": "04_btnconfig",
+      "file": "nat_04_btnconfig.png",
+      "mean": 23.3,
+      "std": 30.0
+    },
+    {
+      "tag": "05_hover_save",
+      "file": "nat_05_hover_save.png",
+      "mean": 24.8,
+      "std": 32.2
+    },
+    {
+      "tag": "06_save_menu",
+      "file": "nat_06_save_menu.png",
+      "mean": 0.0,
+      "std": 0.0
+    },
+    {
+      "tag": "07_save_confirm",
+      "file": "nat_07_save_confirm.png",
+      "mean": 37.4,
+      "std": 26.4
+    },
+    {
+      "tag": "08_after_save",
+      "file": "nat_08_after_save.png",
+      "mean": 37.4,
+      "std": 26.5
+    },
+    {
+      "tag": "09_after_singleplay",
+      "file": "nat_09_after_singleplay.png",
+      "mean": 37.4,
+      "std": 26.4
+    },
+    {
+      "tag": "10_demo_or_stagename",
+      "file": "nat_10_demo_or_stagename.png",
+      "mean": 37.4,
+      "std": 26.4
+    },
+    {
+      "tag": "11_after_skip",
+      "file": "nat_11_after_skip.png",
+      "mean": 37.4,
+      "std": 26.3
+    },
+    {
+      "tag": "12_ep1_or_demo",
+      "file": "nat_12_ep1_or_demo.png",
+      "mean": 37.4,
+      "std": 26.4
+    },
+    {
+      "tag": "13_in_stage",
+      "file": "nat_13_in_stage.png",
+      "mean": 37.4,
+      "std": 26.4
+    }
+  ],
+  "isolated_mpk_files": [
+    "DAIKATANA-F2013D6A.mpk"
+  ],
+  "cold_reload": [
+    {
+      "tag": "01_load_menu",
+      "file": "reload_01_load_menu.png",
+      "mean": 0.0,
+      "std": 0.0
+    },
+    {
+      "tag": "02_load_after_A",
+      "file": "reload_02_load_after_A.png",
+      "mean": 23.3,
+      "std": 29.9
+    },
+    {
+      "tag": "03_loaded_state",
+      "file": "reload_03_loaded_state.png",
+      "mean": 24.1,
+      "std": 31.1
+    }
+  ],
+  "ram_4mb": [
+    {
+      "tag": "01_no_exppak_warning",
+      "file": "ram4mb_01_no_exppak_warning.png",
+      "mean": 1.7,
+      "std": 15.1
+    },
+    {
+      "tag": "02_4mb_mainsel",
+      "file": "ram4mb_02_4mb_mainsel.png",
+      "mean": 11.5,
+      "std": 24.3
+    },
+    {
+      "tag": "03_4mb_option",
+      "file": "ram4mb_03_4mb_option.png",
+      "mean": 0.0,
+      "std": 0.0
+    },
+    {
+      "tag": "04_4mb_singleplay",
+      "file": "ram4mb_04_4mb_singleplay.png",
+      "mean": 23.9,
+      "std": 30.9
+    }
+  ]
+}

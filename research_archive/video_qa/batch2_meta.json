@@ -1,0 +1,192 @@
+[
+  {
+    "name": "A01b_btnconfig",
+    "file": "X:\\N64_PROJECT\\DOT_AGY_发布视频_20261229_1838\\A_main_video\\clips\\A01b_btnconfig.mp4",
+    "frames_vi": [
+      1280,
+      2360
+    ],
+    "png_count": 540,
+    "duration_s": 18.0,
+    "raw_audio_dur_s": 49.78,
+    "audio_start_s": 31.78,
+    "audio_peak_all": 26109,
+    "audio_peak_clip": 7299,
+    "audio_rms_clip": 653.3,
+    "size_mb": 1.05,
+    "rec_wall_s": 51.8,
+    "polls": "[input-script] Shutdown after 2938 polls.",
+    "caption": "v3.4 中文按鍵設定 · 漢化手柄圖 [零改動原流程]"
+  },
+  {
+    "name": "A03b_demo00_dialogue",
+    "file": "X:\\N64_PROJECT\\DOT_AGY_发布视频_20261229_1838\\A_main_video\\clips\\A03b_demo00_dialogue.mp4",
+    "frames_vi": [
+      1100,
+      2780
+    ],
+    "png_count": 840,
+    "duration_s": 28.0,
+    "raw_audio_dur_s": 77.81,
+    "audio_start_s": 49.81,
+    "audio_peak_all": 16450,
+    "audio_peak_clip": 16450,
+    "audio_rms_clip": 2315.0,
+    "size_mb": 4.41,
+    "rec_wall_s": 80.2,
+    "polls": "[input-script] Shutdown after 3063 polls.",
+    "caption": "v3.4 開場過場 Demo 00（續）· 劇情對話 [原聲·繁中字幕]"
+  },
+  {
+    "name": "A05_cutscene_demo05",
+    "file": "X:\\N64_PROJECT\\DOT_AGY_发布视频_20261229_1838\\A_main_video\\clips\\A05_cutscene_demo05.mp4",
+    "frames_vi": [
+      60,
+      1380
+    ],
+    "png_count": 660,
+    "duration_s": 22.0,
+    "raw_audio_dur_s": 42.54,
+    "audio_start_s": 20.54,
+    "audio_peak_all": 20902,
+    "audio_peak_clip": 20902,
+    "audio_rms_clip": 2566.6,
+    "size_mb": 2.69,
+    "rec_wall_s": 44.2,
+    "polls": "[input-script] Shutdown after 1636 polls.",
+    "caption": "v3.4 劇情過場 Demo 05 [原聲·繁中字幕]"
+  },
+  {
+    "name": "A06_cutscene_demo16",
+    "file": "X:\\N64_PROJECT\\DOT_AGY_发布视频_20261229_1838\\A_main_video\\clips\\A06_cutscene_demo16.mp4",
+    "frames_vi": [
+      60,
+      1380
+    ],
+    "png_count": 660,
+    "duration_s": 22.0,
+    "raw_audio_dur_s": 45.05,
+    "audio_start_s": 23.05,
+    "audio_peak_all": 26112,
+    "audio_peak_clip": 26112,
+    "audio_rms_clip": 2963.9,
+    "size_mb": 8.43,
+    "rec_wall_s": 47.0,
+    "polls": "[input-script] Shutdown after 1645 polls.",
+    "caption": "v3.4 劇情過場 Demo 16 [原聲·繁中字幕]"
+  },
+  {
+    "name": "A07_ep2m3_acropolis_3d",
+    "file": "X:\\N64_PROJECT\\DOT_AGY_发布视频_20261229_1838\\A_main_video\\clips\\A07_ep2m3_acropolis_3d.mp4",
+    "frames_vi": [
+      90,
+      1410
+    ],
+    "png_count": 660,
+    "duration_s": 22.0,
+    "raw_audio_dur_s": 64.3,
+    "audio_start_s": 42.3,
+    "audio_peak_all": 26111,
+    "audio_peak_clip": 26111,
+    "audio_rms_clip": 2585.5,
+    "size_mb": 5.59,
+    "rec_wall_s": 66.4,
+    "polls": "[input-script] Shutdown after 1708 polls.",
+    "caption": "v3.4 Ep2M3 雅典衛城 3D 戰鬥 [全武器秘籍]"
+  },
+  {
+    "name": "A08_ep3m1_plague_3d",
+    "file": "X:\\N64_PROJECT\\DOT_AGY_发布视频_20261229_1838\\A_main_video\\clips\\A08_ep3m1_plague_3d.mp4",
+    "frames_vi": [
+      90,
+      1410
+    ],
+    "png_count": 660,
+    "duration_s": 22.0,
+    "raw_audio_dur_s": 48.88,
+    "audio_start_s": 26.88,
+    "audio_peak_all": 17055,
+    "audio_peak_clip": 11417,
+    "audio_rms_clip": 1391.3,
+    "size_mb": 3.6,
+    "rec_wall_s": 50.7,
+    "polls": "[input-script] Shutdown after 1754 polls.",
+    "caption": "v3.4 Ep3M1 瘟疫村 3D 戰鬥 [全武器秘籍]"
+  },
+  {
+    "name": "A09a_ep4m6_stagename",
+    "file": "X:\\N64_PROJECT\\DOT_AGY_发布视频_20261229_1838\\A_main_video\\clips\\A09a_ep4m6_stagename.mp4",
+    "frames_vi": [
+      40,
+      520
+    ],
+    "png_count": 240,
+    "duration_s": 8.0,
+    "raw_audio_dur_s": 15.6,
+    "audio_start_s": 7.6,
+    "audio_peak_all": 10020,
+    "audio_peak_clip": 10020,
+    "audio_rms_clip": 1978.3,
+    "size_mb": 0.39,
+    "rec_wall_s": 16.8,
+    "polls": "[input-script] Shutdown after 754 polls.",
+    "caption": "v3.4 Ep4M6 關卡標題 · 第6關 核反應堆大廳"
+  },
+  {
+    "name": "A09b_ep4m6_boss_3d",
+    "file": "X:\\N64_PROJECT\\DOT_AGY_发布视频_20261229_1838\\A_main_video\\clips\\A09b_ep4m6_boss_3d.mp4",
+    "frames_vi": [
+      90,
+      1410
+    ],
+    "png_count": 660,
+    "duration_s": 22.0,
+    "raw_audio_dur_s": 54.8,
+    "audio_start_s": 32.8,
+    "audio_peak_all": 26112,
+    "audio_peak_clip": 26112,
+    "audio_rms_clip": 4816.2,
+    "size_mb": 5.14,
+    "rec_wall_s": 56.7,
+    "polls": "[input-script] Shutdown after 1669 polls.",
+    "caption": "v3.4 Ep4M6 核反應堆大廳 最終戰 [全武器秘籍]"
+  },
+  {
+    "name": "A10a_cutscene_demo25",
+    "file": "X:\\N64_PROJECT\\DOT_AGY_发布视频_20261229_1838\\A_main_video\\clips\\A10a_cutscene_demo25.mp4",
+    "frames_vi": [
+      60,
+      1020
+    ],
+    "png_count": 480,
+    "duration_s": 16.0,
+    "raw_audio_dur_s": 36.06,
+    "audio_start_s": 20.06,
+    "audio_peak_all": 16538,
+    "audio_peak_clip": 16538,
+    "audio_rms_clip": 1398.5,
+    "size_mb": 1.71,
+    "rec_wall_s": 37.7,
+    "polls": "[input-script] Shutdown after 1282 polls.",
+    "caption": "v3.4 劇情過場 Demo 25 [原聲·繁中字幕]"
+  },
+  {
+    "name": "A10b_cutscene_demo43_end",
+    "file": "X:\\N64_PROJECT\\DOT_AGY_发布视频_20261229_1838\\A_main_video\\clips\\A10b_cutscene_demo43_end.mp4",
+    "frames_vi": [
+      60,
+      1500
+    ],
+    "png_count": 720,
+    "duration_s": 24.0,
+    "raw_audio_dur_s": 40.03,
+    "audio_start_s": 16.03,
+    "audio_peak_all": 16240,
+    "audio_peak_clip": 16240,
+    "audio_rms_clip": 1793.3,
+    "size_mb": 1.26,
+    "rec_wall_s": 41.8,
+    "polls": "[input-script] Shutdown after 1799 polls.",
+    "caption": "v3.4 結局過場 Demo 43 [原聲·繁中字幕]"
+  }
+]

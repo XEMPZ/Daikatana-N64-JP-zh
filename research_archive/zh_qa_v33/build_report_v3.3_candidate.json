@@ -1,0 +1,61 @@
+{
+  "version": "v3.3-candidate",
+  "out_rom": "X:\\N64_PROJECT\\zh_qa_v33\\candidate_v33\\Daikatana_JP_zh_v3.3_candidate.z64",
+  "out_sha256": "e307f3430d49d14de41a0ebeafb60c3dd58c1586669603826c1f0b1469e6ace1",
+  "out_ips": "X:\\N64_PROJECT\\zh_qa_v33\\candidate_v33\\Daikatana_JP_zh_v3.3_candidate.ips",
+  "ips_bytes": 333033,
+  "ips_records": 444,
+  "changed_bytes": 321041,
+  "changed_pct": 1.9136,
+  "crc1": "8FBF5D66",
+  "crc2": "598C6411",
+  "pj64_rdb_key": "[8FBF5D66-598C6411-C:4A]",
+  "cache_slots": 48,
+  "sl_rdram_range": "0x80183800..0x80185000",
+  "sl_rom_range": "0xfb0000..0xfb1800",
+  "side_label_patterns": 106,
+  "side_label_table_bytes": 2883,
+  "side_label_code_bytes": 1204,
+  "stage_names_count": 18,
+  "ui_glyphs": 187,
+  "ui_stats": {
+    "msg16": 182,
+    "zgdh16": 5,
+    "msg12": 182,
+    "zgdh12": 5,
+    "zgdh16_chars": [
+      "檔",
+      "帕",
+      "擊",
+      "狀",
+      "溫"
+    ]
+  },
+  "demo_glyphs": 1100,
+  "demo_msg_eblc": 1031,
+  "demo_zgdh_fill": 68,
+  "colloquial_rewrites": 14,
+  "relocated_bundles": [
+    [
+      "res_AB",
+      "0x2fc9b0",
+      "0xf90000",
+      5321,
+      5104
+    ],
+    [
+      "btn_diagram_CI8",
+      "0x32c6d0",
+      "0xf914d0",
+      109492,
+      104272
+    ]
+  ],
+  "free_tail_remaining": 232956,
+  "v33_changes": [
+    "All v3.2 fixes preserved (low-res 320x240 sp_16x16 switch + rsp_dl_next sync + Pause red-bar alignment + Ep4M6 idx=17 fix + YOU GET THE / MAX / FOR USE ON THIS SYSTEM.)",
+    "Expand side-label RDRAM block 4KB -> 6KB (0x80183800..0x80184FFF, CACHE_SLOTS 64->48), stored in free ROM 0x00FB0000..0x00FB17FF (pure 32-bit lw DMA-safe copy)",
+    "Add generic suffix matcher (match_len=254) evaluated BEFORE stat prefixes",
+    "Complete all 8 Game pickup/skill banners: ' WEAPON!' -> 武器, ' CARTRIDGE!' -> 彈藥, ' MAGIC POWER!' -> 魔力, ' SKILL UP!!' -> 技能提升; MAX -> 技能已滿 (MODE_RIGHT)"
+  ]
+}

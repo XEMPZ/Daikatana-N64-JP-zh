@@ -1,0 +1,209 @@
+[
+  {
+    "name": "v33_bnr_00_SkillUp",
+    "ok": true,
+    "rc": 0,
+    "dt": 1.8,
+    "metrics": [
+      [
+        "v33_bnr_00_SkillUp_daikatana-000.png",
+        37.5,
+        26.7,
+        383844
+      ]
+    ]
+  },
+  {
+    "name": "v33_bnr_05_MaxSkill",
+    "ok": true,
+    "rc": 0,
+    "dt": 1.8,
+    "metrics": [
+      [
+        "v33_bnr_05_MaxSkill_daikatana-000.png",
+        37.5,
+        26.7,
+        384271
+      ]
+    ]
+  },
+  {
+    "name": "v33_bnr_10_HPRecovery",
+    "ok": true,
+    "rc": 0,
+    "dt": 1.7,
+    "metrics": [
+      [
+        "v33_bnr_10_HPRecovery_daikatana-000.png",
+        37.6,
+        26.7,
+        385003
+      ]
+    ]
+  },
+  {
+    "name": "v33_bnr_11_Armor",
+    "ok": true,
+    "rc": 0,
+    "dt": 1.8,
+    "metrics": [
+      [
+        "v33_bnr_11_Armor_daikatana-000.png",
+        37.6,
+        26.8,
+        385286
+      ]
+    ]
+  },
+  {
+    "name": "v33_bnr_35_SkillPowerup",
+    "ok": true,
+    "rc": 0,
+    "dt": 1.8,
+    "metrics": [
+      [
+        "v33_bnr_35_SkillPowerup_daikatana-000.png",
+        37.6,
+        26.7,
+        384926
+      ]
+    ]
+  },
+  {
+    "name": "v33_bnr_44_Weapon_IonBlaster",
+    "ok": true,
+    "rc": 0,
+    "dt": 1.7,
+    "metrics": [
+      [
+        "v33_bnr_44_Weapon_IonBlaster_daikatana-000.png",
+        37.7,
+        26.9,
+        386840
+      ]
+    ]
+  },
+  {
+    "name": "v33_bnr_104_Cartridge_Ion",
+    "ok": true,
+    "rc": 0,
+    "dt": 1.7,
+    "metrics": [
+      [
+        "v33_bnr_104_Cartridge_Ion_daikatana-000.png",
+        37.7,
+        26.9,
+        387377
+      ]
+    ]
+  },
+  {
+    "name": "v33_bnr_108_Magic_Venomous",
+    "ok": true,
+    "rc": 0,
+    "dt": 1.7,
+    "metrics": [
+      [
+        "v33_bnr_108_Magic_Venomous_daikatana-000.png",
+        37.7,
+        26.9,
+        387280
+      ]
+    ]
+  },
+  {
+    "name": "v33_bnr_48_Weapon_DiscusLong",
+    "ok": true,
+    "rc": 0,
+    "dt": 1.7,
+    "metrics": [
+      [
+        "v33_bnr_48_Weapon_DiscusLong_daikatana-000.png",
+        37.7,
+        26.9,
+        387173
+      ]
+    ]
+  },
+  {
+    "name": "v33_real_walk_pickup",
+    "ok": true,
+    "rc": 0,
+    "dt": 2.1,
+    "metrics": [
+      [
+        "v33_real_walk_pickup_daikatana-000.png",
+        38.7,
+        31.0,
+        376176
+      ],
+      [
+        "v33_real_walk_pickup_daikatana-001.png",
+        41.2,
+        32.4,
+        373384
+      ],
+      [
+        "v33_real_walk_pickup_daikatana-002.png",
+        42.5,
+        29.4,
+        355782
+      ],
+      [
+        "v33_real_walk_pickup_daikatana-003.png",
+        42.4,
+        28.8,
+        339460
+      ]
+    ]
+  },
+  {
+    "name": "v33_gameover_continue",
+    "ok": true,
+    "rc": 0,
+    "dt": 1.7,
+    "metrics": [
+      [
+        "v33_gameover_continue_daikatana-000.png",
+        1.8,
+        8.0,
+        27953
+      ]
+    ]
+  },
+  {
+    "name": "v33_contpak_save",
+    "ok": true,
+    "rc": 0,
+    "dt": 1.9,
+    "metrics": [
+      [
+        "v33_contpak_save_daikatana-000.png",
+        9.9,
+        23.1,
+        219393
+      ]
+    ]
+  },
+  {
+    "name": "v33_contpak_load",
+    "ok": true,
+    "rc": 0,
+    "dt": 1.9,
+    "metrics": [
+      [
+        "v33_contpak_load_daikatana-000.png",
+        9.9,
+        23.1,
+        219393
+      ]
+    ]
+  },
+  {
+    "name": "v33_real_boot_flow",
+    "ok": false,
+    "rc": -1,
+    "dt": 75.1,
+    "metrics": []
+  }
+]

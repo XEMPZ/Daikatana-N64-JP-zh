@@ -1,0 +1,202 @@
+{
+  "clean": {
+    "save": {
+      "name": "hl_clean_save",
+      "rc": 0,
+      "dt": 12.66,
+      "shots": [
+        {
+          "file": "hl_clean_save_daikatana-000.png",
+          "mean": 8.9,
+          "std": 16.1,
+          "bytes": 52325
+        },
+        {
+          "file": "hl_clean_save_daikatana-001.png",
+          "mean": 8.9,
+          "std": 16.1,
+          "bytes": 52325
+        },
+        {
+          "file": "hl_clean_save_daikatana-002.png",
+          "mean": 8.9,
+          "std": 16.1,
+          "bytes": 52325
+        }
+      ],
+      "polls": "[input-script] Shutdown after 2329 polls."
+    },
+    "mpk": [
+      [
+        "John Romero's Daikatana (J) [!]-57D31EA7.mpk",
+        131072,
+        "9927a4016e084faa8a94d18c970b33112a3d8a1aa5b801f21eaef7d7017e1af5"
+      ]
+    ],
+    "load": {
+      "name": "hl_clean_load",
+      "rc": 0,
+      "dt": 12.51,
+      "shots": [
+        {
+          "file": "hl_clean_load_daikatana-000.png",
+          "mean": 11.4,
+          "std": 22.1,
+          "bytes": 53761
+        },
+        {
+          "file": "hl_clean_load_daikatana-001.png",
+          "mean": 11.4,
+          "std": 22.1,
+          "bytes": 53761
+        },
+        {
+          "file": "hl_clean_load_daikatana-002.png",
+          "mean": 11.4,
+          "std": 22.1,
+          "bytes": 53761
+        }
+      ],
+      "polls": "[input-script] Shutdown after 2519 polls."
+    },
+    "play": {
+      "name": "hl_clean_play",
+      "rc": 0,
+      "dt": 15.86,
+      "shots": [
+        {
+          "file": "hl_clean_play_daikatana-000.png",
+          "mean": 37.4,
+          "std": 26.4,
+          "bytes": 379209
+        },
+        {
+          "file": "hl_clean_play_daikatana-001.png",
+          "mean": 7.1,
+          "std": 8.5,
+          "bytes": 127545
+        },
+        {
+          "file": "hl_clean_play_daikatana-002.png",
+          "mean": 7.1,
+          "std": 8.5,
+          "bytes": 127545
+        }
+      ],
+      "polls": "[input-script] Shutdown after 2574 polls."
+    }
+  },
+  "v34": {
+    "save": {
+      "name": "hl_v34_save",
+      "rc": 0,
+      "dt": 12.7,
+      "shots": [
+        {
+          "file": "hl_v34_save_daikatana-000.png",
+          "mean": 9.0,
+          "std": 16.4,
+          "bytes": 54508
+        },
+        {
+          "file": "hl_v34_save_daikatana-001.png",
+          "mean": 9.0,
+          "std": 16.4,
+          "bytes": 54508
+        },
+        {
+          "file": "hl_v34_save_daikatana-002.png",
+          "mean": 9.0,
+          "std": 16.4,
+          "bytes": 54508
+        }
+      ],
+      "polls": "[input-script] Shutdown after 2323 polls."
+    },
+    "mpk": [
+      [
+        "DAIKATANA-295CB2EF.mpk",
+        131072,
+        "2ec800a73edba584cf864b7ab516a8109832773da2061812f5e53f404e762c28"
+      ]
+    ],
+    "load": {
+      "name": "hl_v34_load",
+      "rc": 0,
+      "dt": 12.52,
+      "shots": [
+        {
+          "file": "hl_v34_load_daikatana-000.png",
+          "mean": 11.6,
+          "std": 22.2,
+          "bytes": 57598
+        },
+        {
+          "file": "hl_v34_load_daikatana-001.png",
+          "mean": 11.6,
+          "std": 22.2,
+          "bytes": 57598
+        },
+        {
+          "file": "hl_v34_load_daikatana-002.png",
+          "mean": 11.6,
+          "std": 22.2,
+          "bytes": 57598
+        }
+      ],
+      "polls": "[input-script] Shutdown after 2513 polls."
+    },
+    "play": {
+      "name": "hl_v34_play",
+      "rc": 0,
+      "dt": 15.83,
+      "shots": [
+        {
+          "file": "hl_v34_play_daikatana-000.png",
+          "mean": 37.4,
+          "std": 26.4,
+          "bytes": 379281
+        },
+        {
+          "file": "hl_v34_play_daikatana-001.png",
+          "mean": 28.4,
+          "std": 17.7,
+          "bytes": 221207
+        },
+        {
+          "file": "hl_v34_play_daikatana-002.png",
+          "mean": 7.3,
+          "std": 9.3,
+          "bytes": 130343
+        }
+      ],
+      "polls": "[input-script] Shutdown after 2568 polls."
+    }
+  },
+  "v34_4mb": {
+    "name": "hl_v34_4mb",
+    "rc": 0,
+    "dt": 15.87,
+    "shots": [
+      {
+        "file": "hl_v34_4mb_daikatana-000.png",
+        "mean": 37.4,
+        "std": 26.4,
+        "bytes": 379230
+      },
+      {
+        "file": "hl_v34_4mb_daikatana-001.png",
+        "mean": 28.4,
+        "std": 17.7,
+        "bytes": 221207
+      },
+      {
+        "file": "hl_v34_4mb_daikatana-002.png",
+        "mean": 7.3,
+        "std": 9.3,
+        "bytes": 130343
+      }
+    ],
+    "polls": "[input-script] Shutdown after 2546 polls."
+  }
+}

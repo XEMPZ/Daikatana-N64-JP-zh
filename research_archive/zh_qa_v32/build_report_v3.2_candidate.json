@@ -1,0 +1,58 @@
+{
+  "version": "v3.2-candidate",
+  "out_rom": "X:\\N64_PROJECT\\zh_qa_v32\\candidate_v32\\Daikatana_JP_zh_v3.2_candidate.z64",
+  "out_sha256": "f771cb69e842f7262fa746e9b5455479d0983a6669c2d01f1e87b63372e75ac1",
+  "out_ips": "X:\\N64_PROJECT\\zh_qa_v32\\candidate_v32\\Daikatana_JP_zh_v3.2_candidate.ips",
+  "ips_bytes": 329292,
+  "changed_bytes": 317495,
+  "changed_pct": 1.8924,
+  "crc1": "8FBF4E66",
+  "crc2": "BEED3D6B",
+  "pj64_rdb_key": "[8FBF4E66-BEED3D6B-C:4A]",
+  "font_strategy": "MS Gothic native EBLC (16px Demo + 12px 1:1 UI side-labels) + ZhengGeDianHei-16 hybrid (Traditional Kyujitai)",
+  "english_ui": "100% preserved with 1:1 12px Traditional Chinese side-label hook (sub_801ACC18) & localized 312x312 CI8 N64 controller diagram",
+  "side_label_patterns": 102,
+  "ui_glyphs": 181,
+  "ui_stats": {
+    "msg16": 176,
+    "zgdh16": 5,
+    "msg12": 176,
+    "zgdh12": 5,
+    "zgdh16_chars": [
+      "檔",
+      "帕",
+      "擊",
+      "狀",
+      "溫"
+    ]
+  },
+  "demo_glyphs": 1100,
+  "demo_msg_eblc": 1031,
+  "demo_zgdh_fill": 68,
+  "demo_zgdh_chars": "你嗎剷說歲辦呢喔哪啊帕吵擊喂哼她拼哎幫咱溫氮傢伙吧絕值扔份趕碰產歷扭糕每巢跑啦偷丟狀搞趟您撐卡篡龐挪查蹭扯拖內懂晚謊污傻渴甩靶虛孽沉鑲另",
+  "colloquial_rewrites": 14,
+  "relocated_bundles": [
+    [
+      "res_AB",
+      "0x2fc9b0",
+      "0xf90000",
+      5321,
+      5104
+    ],
+    [
+      "btn_diagram_CI8",
+      "0x32c6d0",
+      "0xf914d0",
+      109492,
+      104272
+    ]
+  ],
+  "free_tail_remaining": 239100,
+  "v32_fixes": [
+    "Fix low-res 320x240 garbled Chinese glyphs (Pause Menu, in-game Option, Pickups, SystemError, mGame) by switching to sp_16x16 (bmsiz=0, 16x16 bank16) & syncing rsp_dl_next (0x801B4A40 <-> 0x801B4A84)",
+    "Align 4 Pause Menu Chinese side-labels cleanly outside 320x240 red bars (x=212)",
+    "Fix Ep4M6 (EPISODE 4 MISSION 6, idx=17) StageName clamping bug (previously showed 第1關 沼澤 -> now 第6關 核反應堆大廳)",
+    "Add missing Game/SystemError side-labels: YOU GET THE -> 獲得, MAX  -> 技能已滿, FOR USE ON THIS SYSTEM. -> 僅限對應主機"
+  ],
+  "stage_names_count": 18
+}

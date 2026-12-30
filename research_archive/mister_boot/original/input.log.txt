@@ -1,0 +1,10 @@
+[input-script] Loaded 2 events from X:\USER_HOME\N64_precise_boot_20261230\original\input.txt (port=0, pak=2)
+[input-script] InitiateControllers: port=0 Present=1 Plugin=2
+[input-script] RomOpen (events=2)
+[poll     0] btns=0x0000 sx=0 sy=0
+[poll   850] btns=0x0080 sx=0 sy=0
+[poll   880] btns=0x0000 sx=0 sy=0
+[poll  1050] btns=0x0080 sx=0 sy=0
+[poll  1080] btns=0x0000 sx=0 sy=0
+[input-script] RomClosed (total polls=1485)
+[input-script] Shutdown after 1485 polls.

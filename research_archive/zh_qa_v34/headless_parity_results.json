@@ -1,0 +1,532 @@
+{
+  "ab": {
+    "ab_clean": {
+      "name": "ab_clean",
+      "rc": 0,
+      "dt": 4.47,
+      "shots": [
+        {
+          "file": "ab_clean_daikatana-000.png",
+          "mean": 6.1,
+          "std": 27.9,
+          "bytes": 11955
+        },
+        {
+          "file": "ab_clean_daikatana-001.png",
+          "mean": 2.6,
+          "std": 20.9,
+          "bytes": 6864
+        },
+        {
+          "file": "ab_clean_daikatana-002.png",
+          "mean": 14.3,
+          "std": 17.7,
+          "bytes": 71580
+        },
+        {
+          "file": "ab_clean_daikatana-003.png",
+          "mean": 14.0,
+          "std": 17.3,
+          "bytes": 71662
+        }
+      ],
+      "input_log": [
+        "[input-script] Loaded 2 events from X:\\AGENT_SCRATCH\\headless_qa\\ab_clean\\input.txt (port=0, pak=2)",
+        "[input-script] InitiateControllers: port=0 Present=1 Plugin=2",
+        "[input-script] RomOpen (events=2)",
+        "[poll     0] btns=0x0000 sx=0 sy=0",
+        "[poll   850] btns=0x0080 sx=0 sy=0",
+        "[poll   880] btns=0x0000 sx=0 sy=0",
+        "[input-script] RomClosed (total polls=1016)",
+        "[input-script] Shutdown after 1016 polls."
+      ],
+      "stderr_tail": [
+        "",
+        "Core: Initializing 4 RDRAM modules for a total of 8 MB",
+        "Core: Starting R4300 emulator: Dynamic Recompiler",
+        "Core Warning: cont: Unknown command 23 01 03",
+        "Core: Removing pak from controller 2",
+        "Core: Captured screenshot for frame 260.",
+        "Core: Captured screenshot for frame 340.",
+        "Core: Captured screenshot for frame 420.",
+        "Core: Captured screenshot for frame 480.",
+        "Core Status: Stopping emulation.",
+        "Core: R4300 emulator finished.",
+        "Core Status: Rom closed."
+      ]
+    },
+    "ab_v34": {
+      "name": "ab_v34",
+      "rc": 0,
+      "dt": 4.47,
+      "shots": [
+        {
+          "file": "ab_v34_daikatana-000.png",
+          "mean": 6.1,
+          "std": 27.9,
+          "bytes": 11955
+        },
+        {
+          "file": "ab_v34_daikatana-001.png",
+          "mean": 1.6,
+          "std": 14.5,
+          "bytes": 6371
+        },
+        {
+          "file": "ab_v34_daikatana-002.png",
+          "mean": 13.9,
+          "std": 17.2,
+          "bytes": 71615
+        },
+        {
+          "file": "ab_v34_daikatana-003.png",
+          "mean": 13.6,
+          "std": 16.6,
+          "bytes": 71861
+        }
+      ],
+      "input_log": [
+        "[input-script] Loaded 2 events from X:\\AGENT_SCRATCH\\headless_qa\\ab_v34\\input.txt (port=0, pak=2)",
+        "[input-script] InitiateControllers: port=0 Present=1 Plugin=2",
+        "[input-script] RomOpen (events=2)",
+        "[poll     0] btns=0x0000 sx=0 sy=0",
+        "[poll   850] btns=0x0080 sx=0 sy=0",
+        "[poll   880] btns=0x0000 sx=0 sy=0",
+        "[input-script] RomClosed (total polls=1012)",
+        "[input-script] Shutdown after 1012 polls."
+      ],
+      "stderr_tail": [
+        "",
+        "Core: Initializing 4 RDRAM modules for a total of 8 MB",
+        "Core: Starting R4300 emulator: Dynamic Recompiler",
+        "Core Warning: cont: Unknown command 23 01 03",
+        "Core: Removing pak from controller 2",
+        "Core: Captured screenshot for frame 260.",
+        "Core: Captured screenshot for frame 340.",
+        "Core: Captured screenshot for frame 420.",
+        "Core: Captured screenshot for frame 480.",
+        "Core Status: Stopping emulation.",
+        "Core: R4300 emulator finished.",
+        "Core Status: Rom closed."
+      ]
+    }
+  },
+  "clean": {
+    "save": {
+      "name": "clean_save",
+      "rc": 0,
+      "dt": 7.35,
+      "shots": [
+        {
+          "file": "clean_save_daikatana-000.png",
+          "mean": 11.7,
+          "std": 25.0,
+          "bytes": 73899
+        },
+        {
+          "file": "clean_save_daikatana-001.png",
+          "mean": 11.4,
+          "std": 24.2,
+          "bytes": 72788
+        },
+        {
+          "file": "clean_save_daikatana-002.png",
+          "mean": 11.5,
+          "std": 24.5,
+          "bytes": 73131
+        }
+      ],
+      "input_log": [
+        "[input-script] Loaded 10 events from X:\\AGENT_SCRATCH\\headless_qa\\clean_save\\input.txt (port=0, pak=2)",
+        "[input-script] InitiateControllers: port=0 Present=1 Plugin=2",
+        "[input-script] RomOpen (events=10)",
+        "[poll     0] btns=0x0000 sx=0 sy=0",
+        "[poll   850] btns=0x0080 sx=0 sy=0",
+        "[poll   880] btns=0x0000 sx=0 sy=0",
+        "[poll  1050] btns=0x0080 sx=0 sy=0",
+        "[poll  1080] btns=0x0000 sx=0 sy=0",
+        "[poll  1260] btns=0x0004 sx=0 sy=0",
+        "[poll  1280] btns=0x0000 sx=0 sy=0",
+        "[poll  1340] btns=0x0004 sx=0 sy=0",
+        "[poll  1360] btns=0x0000 sx=0 sy=0",
+        "[input-script] RomClosed (total polls=1405)",
+        "[input-script] Shutdown after 1405 polls."
+      ],
+      "stderr_tail": [
+        "Video: ",
+        "",
+        "Core: Initializing 4 RDRAM modules for a total of 8 MB",
+        "Core: Starting R4300 emulator: Dynamic Recompiler",
+        "Core Warning: cont: Unknown command 23 01 03",
+        "Core: Removing pak from controller 2",
+        "Core: Captured screenshot for frame 640.",
+        "Core: Captured screenshot for frame 720.",
+        "Core: Captured screenshot for frame 820.",
+        "Core Status: Stopping emulation.",
+        "Core: R4300 emulator finished.",
+        "Core Status: Rom closed."
+      ]
+    },
+    "mpk": [
+      [
+        "John Romero's Daikatana (J) [!]-57D31EA7.mpk",
+        131072,
+        "796f7fc3aa84de2e2f92905de5cb7bb099e7a2a69337d0cc7d5fef9621253a87"
+      ]
+    ],
+    "load": {
+      "name": "clean_load",
+      "rc": 0,
+      "dt": 6.97,
+      "shots": [
+        {
+          "file": "clean_load_daikatana-000.png",
+          "mean": 11.7,
+          "std": 24.9,
+          "bytes": 73700
+        },
+        {
+          "file": "clean_load_daikatana-001.png",
+          "mean": 11.3,
+          "std": 24.1,
+          "bytes": 72405
+        },
+        {
+          "file": "clean_load_daikatana-002.png",
+          "mean": 11.3,
+          "std": 24.0,
+          "bytes": 72338
+        }
+      ],
+      "input_log": [
+        "[input-script] Loaded 9 events from X:\\AGENT_SCRATCH\\headless_qa\\clean_load\\input.txt (port=0, pak=2)",
+        "[input-script] InitiateControllers: port=0 Present=1 Plugin=2",
+        "[input-script] RomOpen (events=9)",
+        "[poll     0] btns=0x0000 sx=0 sy=0",
+        "[poll   850] btns=0x0080 sx=0 sy=0",
+        "[poll   880] btns=0x0000 sx=0 sy=0",
+        "[poll  1050] btns=0x0080 sx=0 sy=0",
+        "[poll  1080] btns=0x0000 sx=0 sy=0",
+        "[poll  1260] btns=0x0004 sx=0 sy=0",
+        "[poll  1280] btns=0x0000 sx=0 sy=0",
+        "[poll  1340] btns=0x0004 sx=0 sy=0",
+        "[poll  1360] btns=0x0000 sx=0 sy=0",
+        "[input-script] RomClosed (total polls=1365)",
+        "[input-script] Shutdown after 1365 polls."
+      ],
+      "stderr_tail": [
+        "Video: ",
+        "",
+        "Core: Initializing 4 RDRAM modules for a total of 8 MB",
+        "Core: Starting R4300 emulator: Dynamic Recompiler",
+        "Core Warning: cont: Unknown command 23 01 03",
+        "Core: Removing pak from controller 2",
+        "Core: Captured screenshot for frame 630.",
+        "Core: Captured screenshot for frame 700.",
+        "Core: Captured screenshot for frame 780.",
+        "Core Status: Stopping emulation.",
+        "Core: R4300 emulator finished.",
+        "Core Status: Rom closed."
+      ]
+    },
+    "play": {
+      "name": "clean_play",
+      "rc": 0,
+      "dt": 8.15,
+      "shots": [
+        {
+          "file": "clean_play_daikatana-000.png",
+          "mean": 11.6,
+          "std": 24.7,
+          "bytes": 73247
+        },
+        {
+          "file": "clean_play_daikatana-001.png",
+          "mean": 15.6,
+          "std": 21.6,
+          "bytes": 55601
+        },
+        {
+          "file": "clean_play_daikatana-002.png",
+          "mean": 26.8,
+          "std": 37.5,
+          "bytes": 54106
+        },
+        {
+          "file": "clean_play_daikatana-003.png",
+          "mean": 14.5,
+          "std": 18.5,
+          "bytes": 73720
+        }
+      ],
+      "input_log": [
+        "[input-script] Loaded 8 events from X:\\AGENT_SCRATCH\\headless_qa\\clean_play\\input.txt (port=0, pak=2)",
+        "[input-script] InitiateControllers: port=0 Present=1 Plugin=2",
+        "[input-script] RomOpen (events=8)",
+        "[poll     0] btns=0x0000 sx=0 sy=0",
+        "[poll   850] btns=0x0080 sx=0 sy=0",
+        "[poll   880] btns=0x0000 sx=0 sy=0",
+        "[poll  1050] btns=0x0080 sx=0 sy=0",
+        "[poll  1080] btns=0x0000 sx=0 sy=0",
+        "[poll  1260] btns=0x0080 sx=0 sy=0",
+        "[poll  1290] btns=0x0000 sx=0 sy=0",
+        "[poll  1550] btns=0x0080 sx=0 sy=0",
+        "[poll  1580] btns=0x0000 sx=0 sy=0",
+        "[input-script] RomClosed (total polls=1594)",
+        "[input-script] Shutdown after 1594 polls."
+      ],
+      "stderr_tail": [
+        "",
+        "Core: Initializing 4 RDRAM modules for a total of 8 MB",
+        "Core: Starting R4300 emulator: Dynamic Recompiler",
+        "Core Warning: cont: Unknown command 23 01 03",
+        "Core: Removing pak from controller 2",
+        "Core: Captured screenshot for frame 600.",
+        "Core: Captured screenshot for frame 740.",
+        "Core: Captured screenshot for frame 860.",
+        "Core: Captured screenshot for frame 920.",
+        "Core Status: Stopping emulation.",
+        "Core: R4300 emulator finished.",
+        "Core Status: Rom closed."
+      ]
+    }
+  },
+  "v34": {
+    "save": {
+      "name": "v34_save",
+      "rc": 0,
+      "dt": 7.35,
+      "shots": [
+        {
+          "file": "v34_save_daikatana-000.png",
+          "mean": 11.9,
+          "std": 25.0,
+          "bytes": 75197
+        },
+        {
+          "file": "v34_save_daikatana-001.png",
+          "mean": 11.6,
+          "std": 24.4,
+          "bytes": 74284
+        },
+        {
+          "file": "v34_save_daikatana-002.png",
+          "mean": 11.7,
+          "std": 24.6,
+          "bytes": 74601
+        }
+      ],
+      "input_log": [
+        "[input-script] Loaded 10 events from X:\\AGENT_SCRATCH\\headless_qa\\v34_save\\input.txt (port=0, pak=2)",
+        "[input-script] InitiateControllers: port=0 Present=1 Plugin=2",
+        "[input-script] RomOpen (events=10)",
+        "[poll     0] btns=0x0000 sx=0 sy=0",
+        "[poll   850] btns=0x0080 sx=0 sy=0",
+        "[poll   880] btns=0x0000 sx=0 sy=0",
+        "[poll  1050] btns=0x0080 sx=0 sy=0",
+        "[poll  1080] btns=0x0000 sx=0 sy=0",
+        "[poll  1260] btns=0x0004 sx=0 sy=0",
+        "[poll  1280] btns=0x0000 sx=0 sy=0",
+        "[poll  1340] btns=0x0004 sx=0 sy=0",
+        "[poll  1360] btns=0x0000 sx=0 sy=0",
+        "[input-script] RomClosed (total polls=1400)",
+        "[input-script] Shutdown after 1400 polls."
+      ],
+      "stderr_tail": [
+        "Video: ",
+        "",
+        "Core: Initializing 4 RDRAM modules for a total of 8 MB",
+        "Core: Starting R4300 emulator: Dynamic Recompiler",
+        "Core Warning: cont: Unknown command 23 01 03",
+        "Core: Removing pak from controller 2",
+        "Core: Captured screenshot for frame 640.",
+        "Core: Captured screenshot for frame 720.",
+        "Core: Captured screenshot for frame 820.",
+        "Core Status: Stopping emulation.",
+        "Core: R4300 emulator finished.",
+        "Core Status: Rom closed."
+      ]
+    },
+    "mpk": [
+      [
+        "DAIKATANA-295CB2EF.mpk",
+        131072,
+        "bd71b7111086dc172404497ca0a3ac2ded30868cc5d36dc91f46954350780cbd"
+      ]
+    ],
+    "load": {
+      "name": "v34_load",
+      "rc": 0,
+      "dt": 6.97,
+      "shots": [
+        {
+          "file": "v34_load_daikatana-000.png",
+          "mean": 11.8,
+          "std": 25.0,
+          "bytes": 75123
+        },
+        {
+          "file": "v34_load_daikatana-001.png",
+          "mean": 11.5,
+          "std": 24.2,
+          "bytes": 73724
+        },
+        {
+          "file": "v34_load_daikatana-002.png",
+          "mean": 11.5,
+          "std": 24.3,
+          "bytes": 73874
+        }
+      ],
+      "input_log": [
+        "[input-script] Loaded 9 events from X:\\AGENT_SCRATCH\\headless_qa\\v34_load\\input.txt (port=0, pak=2)",
+        "[input-script] InitiateControllers: port=0 Present=1 Plugin=2",
+        "[input-script] RomOpen (events=9)",
+        "[poll     0] btns=0x0000 sx=0 sy=0",
+        "[poll   850] btns=0x0080 sx=0 sy=0",
+        "[poll   880] btns=0x0000 sx=0 sy=0",
+        "[poll  1050] btns=0x0080 sx=0 sy=0",
+        "[poll  1080] btns=0x0000 sx=0 sy=0",
+        "[poll  1260] btns=0x0004 sx=0 sy=0",
+        "[poll  1280] btns=0x0000 sx=0 sy=0",
+        "[poll  1340] btns=0x0004 sx=0 sy=0",
+        "[input-script] RomClosed (total polls=1360)",
+        "[input-script] Shutdown after 1360 polls."
+      ],
+      "stderr_tail": [
+        "Video: ",
+        "",
+        "Core: Initializing 4 RDRAM modules for a total of 8 MB",
+        "Core: Starting R4300 emulator: Dynamic Recompiler",
+        "Core Warning: cont: Unknown command 23 01 03",
+        "Core: Removing pak from controller 2",
+        "Core: Captured screenshot for frame 630.",
+        "Core: Captured screenshot for frame 700.",
+        "Core: Captured screenshot for frame 780.",
+        "Core Status: Stopping emulation.",
+        "Core: R4300 emulator finished.",
+        "Core Status: Rom closed."
+      ]
+    },
+    "play": {
+      "name": "v34_play",
+      "rc": 0,
+      "dt": 8.15,
+      "shots": [
+        {
+          "file": "v34_play_daikatana-000.png",
+          "mean": 11.7,
+          "std": 24.7,
+          "bytes": 74632
+        },
+        {
+          "file": "v34_play_daikatana-001.png",
+          "mean": 15.9,
+          "std": 21.6,
+          "bytes": 54531
+        },
+        {
+          "file": "v34_play_daikatana-002.png",
+          "mean": 24.5,
+          "std": 34.8,
+          "bytes": 55062
+        },
+        {
+          "file": "v34_play_daikatana-003.png",
+          "mean": 0.0,
+          "std": 0.0,
+          "bytes": 302
+        }
+      ],
+      "input_log": [
+        "[input-script] Loaded 8 events from X:\\AGENT_SCRATCH\\headless_qa\\v34_play\\input.txt (port=0, pak=2)",
+        "[input-script] InitiateControllers: port=0 Present=1 Plugin=2",
+        "[input-script] RomOpen (events=8)",
+        "[poll     0] btns=0x0000 sx=0 sy=0",
+        "[poll   850] btns=0x0080 sx=0 sy=0",
+        "[poll   880] btns=0x0000 sx=0 sy=0",
+        "[poll  1050] btns=0x0080 sx=0 sy=0",
+        "[poll  1080] btns=0x0000 sx=0 sy=0",
+        "[poll  1260] btns=0x0080 sx=0 sy=0",
+        "[poll  1290] btns=0x0000 sx=0 sy=0",
+        "[poll  1550] btns=0x0080 sx=0 sy=0",
+        "[poll  1580] btns=0x0000 sx=0 sy=0",
+        "[input-script] RomClosed (total polls=1588)",
+        "[input-script] Shutdown after 1588 polls."
+      ],
+      "stderr_tail": [
+        "",
+        "Core: Initializing 4 RDRAM modules for a total of 8 MB",
+        "Core: Starting R4300 emulator: Dynamic Recompiler",
+        "Core Warning: cont: Unknown command 23 01 03",
+        "Core: Removing pak from controller 2",
+        "Core: Captured screenshot for frame 600.",
+        "Core: Captured screenshot for frame 740.",
+        "Core: Captured screenshot for frame 860.",
+        "Core: Captured screenshot for frame 920.",
+        "Core Status: Stopping emulation.",
+        "Core: R4300 emulator finished.",
+        "Core Status: Rom closed."
+      ]
+    }
+  },
+  "v34_4mb": {
+    "name": "v34_4mb_play",
+    "rc": 0,
+    "dt": 8.13,
+    "shots": [
+      {
+        "file": "v34_4mb_play_daikatana-000.png",
+        "mean": 6.1,
+        "std": 27.9,
+        "bytes": 11955
+      },
+      {
+        "file": "v34_4mb_play_daikatana-001.png",
+        "mean": 13.5,
+        "std": 16.4,
+        "bytes": 73368
+      },
+      {
+        "file": "v34_4mb_play_daikatana-002.png",
+        "mean": 18.3,
+        "std": 22.0,
+        "bytes": 62343
+      },
+      {
+        "file": "v34_4mb_play_daikatana-003.png",
+        "mean": 0.0,
+        "std": 0.0,
+        "bytes": 302
+      }
+    ],
+    "input_log": [
+      "[input-script] Loaded 8 events from X:\\AGENT_SCRATCH\\headless_qa\\v34_4mb_play\\input.txt (port=0, pak=2)",
+      "[input-script] InitiateControllers: port=0 Present=1 Plugin=2",
+      "[input-script] RomOpen (events=8)",
+      "[poll     0] btns=0x0000 sx=0 sy=0",
+      "[poll   850] btns=0x0080 sx=0 sy=0",
+      "[poll   880] btns=0x0000 sx=0 sy=0",
+      "[poll  1050] btns=0x0080 sx=0 sy=0",
+      "[poll  1080] btns=0x0000 sx=0 sy=0",
+      "[poll  1260] btns=0x0080 sx=0 sy=0",
+      "[poll  1290] btns=0x0000 sx=0 sy=0",
+      "[input-script] RomClosed (total polls=1550)",
+      "[input-script] Shutdown after 1550 polls."
+    ],
+    "stderr_tail": [
+      "",
+      "Core: Initializing 2 RDRAM modules for a total of 4 MB",
+      "Core: Starting R4300 emulator: Dynamic Recompiler",
+      "Core Warning: cont: Unknown command 23 01 03",
+      "Core: Removing pak from controller 2",
+      "Core: Captured screenshot for frame 260.",
+      "Core: Captured screenshot for frame 480.",
+      "Core: Captured screenshot for frame 740.",
+      "Core: Captured screenshot for frame 920.",
+      "Core Status: Stopping emulation.",
+      "Core: R4300 emulator finished.",
+      "Core Status: Rom closed."
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "variant": "Daikatana-v36-nosidelabel-DIAGNOSTIC.z64",
+  "entry_rom_offset": "0x28c18",
+  "patched_entry": "0806b51200000000",
+  "original_entry": "27bdffe0afbf001c",
+  "crc": [
+    "0x9509083f",
+    "0xab1f379c"
+  ],
+  "sha256": "673ecf3cf913ac4862f4075d42afc25e52761e139a1a037e5ebf8da0b34f3faa",
+  "purpose": "diagnostic only: bypass injected side-label initializer, all other patches unchanged"
+}

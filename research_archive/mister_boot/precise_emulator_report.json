@@ -1,0 +1,47 @@
+[
+  {
+    "name": "original",
+    "returncode": 0,
+    "elapsed": 12.43,
+    "sha256": "d733debf3a38c643127d58e84b086f44948bd630bf6449030db8cea1ca51abf8",
+    "shots": [
+      "X:\\USER_HOME\\N64_precise_boot_20261230\\original\\screens\\daikatana-000.png",
+      "X:\\USER_HOME\\N64_precise_boot_20261230\\original\\screens\\daikatana-001.png",
+      "X:\\USER_HOME\\N64_precise_boot_20261230\\original\\screens\\daikatana-002.png",
+      "X:\\USER_HOME\\N64_precise_boot_20261230\\original\\screens\\daikatana-003.png",
+      "X:\\USER_HOME\\N64_precise_boot_20261230\\original\\screens\\daikatana-004.png",
+      "X:\\USER_HOME\\N64_precise_boot_20261230\\original\\screens\\daikatana-005.png"
+    ],
+    "input_log": "[input-script] Loaded 2 events from X:\\USER_HOME\\N64_precise_boot_20261230\\original\\input.txt (port=0, pak=2)\n[input-script] InitiateControllers: port=0 Present=1 Plugin=2\n[input-script] RomOpen (events=2)\n[poll     0] btns=0x0000 sx=0 sy=0\n[poll   850] btns=0x0080 sx=0 sy=0\n[poll   880] btns=0x0000 sx=0 sy=0\n[poll  1050] btns=0x0080 sx=0 sy=0\n[poll  1080] btns=0x0000 sx=0 sy=0\n[input-script] RomClosed (total polls=1485)\n[input-script] Shutdown after 1485 polls.\n"
+  },
+  {
+    "name": "v36",
+    "returncode": 0,
+    "elapsed": 11.63,
+    "sha256": "f06653286631a3487906a2062928d1f8e2cc44c5e67bd8df81c95d17bd849a86",
+    "shots": [
+      "X:\\USER_HOME\\N64_precise_boot_20261230\\v36\\screens\\daikatana-000.png",
+      "X:\\USER_HOME\\N64_precise_boot_20261230\\v36\\screens\\daikatana-001.png",
+      "X:\\USER_HOME\\N64_precise_boot_20261230\\v36\\screens\\daikatana-002.png",
+      "X:\\USER_HOME\\N64_precise_boot_20261230\\v36\\screens\\daikatana-003.png",
+      "X:\\USER_HOME\\N64_precise_boot_20261230\\v36\\screens\\daikatana-004.png",
+      "X:\\USER_HOME\\N64_precise_boot_20261230\\v36\\screens\\daikatana-005.png"
+    ],
+    "input_log": "[input-script] Loaded 2 events from X:\\USER_HOME\\N64_precise_boot_20261230\\v36\\input.txt (port=0, pak=2)\n[input-script] InitiateControllers: port=0 Present=1 Plugin=2\n[input-script] RomOpen (events=2)\n[poll     0] btns=0x0000 sx=0 sy=0\n[poll   850] btns=0x0080 sx=0 sy=0\n[poll   880] btns=0x0000 sx=0 sy=0\n[poll  1050] btns=0x0080 sx=0 sy=0\n[poll  1080] btns=0x0000 sx=0 sy=0\n[input-script] RomClosed (total polls=1480)\n[input-script] Shutdown after 1480 polls.\n"
+  },
+  {
+    "name": "bypass",
+    "returncode": 0,
+    "elapsed": 11.51,
+    "sha256": "673ecf3cf913ac4862f4075d42afc25e52761e139a1a037e5ebf8da0b34f3faa",
+    "shots": [
+      "X:\\USER_HOME\\N64_precise_boot_20261230\\bypass\\screens\\daikatana-000.png",
+      "X:\\USER_HOME\\N64_precise_boot_20261230\\bypass\\screens\\daikatana-001.png",
+      "X:\\USER_HOME\\N64_precise_boot_20261230\\bypass\\screens\\daikatana-002.png",
+      "X:\\USER_HOME\\N64_precise_boot_20261230\\bypass\\screens\\daikatana-003.png",
+      "X:\\USER_HOME\\N64_precise_boot_20261230\\bypass\\screens\\daikatana-004.png",
+      "X:\\USER_HOME\\N64_precise_boot_20261230\\bypass\\screens\\daikatana-005.png"
+    ],
+    "input_log": "[input-script] Loaded 2 events from X:\\USER_HOME\\N64_precise_boot_20261230\\bypass\\input.txt (port=0, pak=2)\n[input-script] InitiateControllers: port=0 Present=1 Plugin=2\n[input-script] RomOpen (events=2)\n[poll     0] btns=0x0000 sx=0 sy=0\n[poll   850] btns=0x0080 sx=0 sy=0\n[poll   880] btns=0x0000 sx=0 sy=0\n[poll  1050] btns=0x0080 sx=0 sy=0\n[poll  1080] btns=0x0000 sx=0 sy=0\n[input-script] RomClosed (total polls=1480)\n[input-script] Shutdown after 1480 polls.\n"
+  }
+]

@@ -1,0 +1,125 @@
+{
+  "nav_key": "DD",
+  "mpks": [
+    [
+      "DAIKATANA-F2013D6A.mpk",
+      131072
+    ]
+  ],
+  "shots": [
+    {
+      "tag": "01_mainsel_start",
+      "file": "fin_01_mainsel_start.png",
+      "mean": 11.7,
+      "std": 24.7
+    },
+    {
+      "tag": "02_after_dpad_S",
+      "file": "fin_02_after_dpad_S.png",
+      "mean": 13.1,
+      "std": 28.0
+    },
+    {
+      "tag": "03_after_arrow_DOWN",
+      "file": "fin_03_after_arrow_DOWN.png",
+      "mean": 11.6,
+      "std": 24.6
+    },
+    {
+      "tag": "04_nav_step",
+      "file": "fin_04_nav_step.png",
+      "mean": 11.7,
+      "std": 24.7
+    },
+    {
+      "tag": "04_nav_step",
+      "file": "fin_04_nav_step.png",
+      "mean": 11.6,
+      "std": 24.6
+    },
+    {
+      "tag": "05_save_screen",
+      "file": "fin_05_save_screen.png",
+      "mean": 9.0,
+      "std": 16.4
+    },
+    {
+      "tag": "06_save_confirm1",
+      "file": "fin_06_save_confirm1.png",
+      "mean": 11.4,
+      "std": 21.9
+    },
+    {
+      "tag": "07_save_confirm2",
+      "file": "fin_07_save_confirm2.png",
+      "mean": 9.0,
+      "std": 16.4
+    },
+    {
+      "tag": "08_hover_load",
+      "file": "fin_08_hover_load.png",
+      "mean": 11.7,
+      "std": 24.7
+    },
+    {
+      "tag": "09_load_screen",
+      "file": "fin_09_load_screen.png",
+      "mean": 11.6,
+      "std": 22.2
+    },
+    {
+      "tag": "10_after_load_A",
+      "file": "fin_10_after_load_A.png",
+      "mean": 11.6,
+      "std": 22.2
+    },
+    {
+      "tag": "11_stagename_marsh",
+      "file": "fin_11_stagename_marsh.png",
+      "mean": 23.0,
+      "std": 29.5
+    },
+    {
+      "tag": "12_after_cheat_dd",
+      "file": "fin_12_after_cheat_dd.png",
+      "mean": 24.9,
+      "std": 32.2
+    },
+    {
+      "tag": "12b_after_cheat_syd",
+      "file": "fin_12b_after_cheat_syd.png",
+      "mean": 24.6,
+      "std": 31.2
+    },
+    {
+      "tag": "13_after_enter_3d",
+      "file": "fin_13_after_enter_3d.png",
+      "mean": 35.5,
+      "std": 26.5
+    },
+    {
+      "tag": "14_ep1m2_pause",
+      "file": "fin_14_ep1m2_pause.png",
+      "mean": 8.5,
+      "std": 10.1
+    },
+    {
+      "tag": "15_4mb_stagename",
+      "file": "fin_15_4mb_stagename.png",
+      "mean": 23.0,
+      "std": 29.5
+    },
+    {
+      "tag": "16_4mb_3d_ep1m1",
+      "file": "fin_16_4mb_3d_ep1m1.png",
+      "mean": 37.4,
+      "std": 26.4
+    },
+    {
+      "tag": "17_4mb_pause",
+      "file": "fin_17_4mb_pause.png",
+      "mean": 9.4,
+      "std": 10.0
+    }
+  ]
+}

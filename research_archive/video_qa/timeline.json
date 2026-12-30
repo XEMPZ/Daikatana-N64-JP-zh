@@ -1,0 +1,262 @@
+{
+  "output_file": "X:\\N64_PROJECT\\DOT_AGY_发布视频_20261229_1838\\A_main_video\\Daikatana_JP_zh_v3.4_发布演示.mp4",
+  "output_sha256": "744c9d1b55d1c357090f175f091ea2bfc41cfd969da918726af692b817df4d79",
+  "output_size_bytes": 67314446,
+  "planned_duration_s": 300.0,
+  "segment_count": 18,
+  "audio_capture": "Dual-pass zero-stall pure audio on NVIDIA Quadro P4000 (1x SDL disk audio, default buffers)",
+  "segments": [
+    {
+      "id": "01",
+      "start_s": 0.0,
+      "end_s": 22.0,
+      "duration_s": 22.0,
+      "source_file": "X:\\AGENT_SCRATCH\\clean_v34\\clips_a_fixed\\A01_boot_title_menus.mp4",
+      "source_trim_s": [
+        0.0,
+        22.0
+      ],
+      "mode": "natural",
+      "on_screen_label": "v3.4 實機冷啟動 · 菜單 · 中文手柄圖 [零改動原流程]",
+      "description": "Kemco -> 內存擴展卡提示 -> 大刀標題 -> 主菜單 -> 多人模式 -> 進入設定"
+    },
+    {
+      "id": "02",
+      "start_s": 22.0,
+      "end_s": 46.5,
+      "duration_s": 24.5,
+      "source_file": "X:\\AGENT_SCRATCH\\clean_v34\\clips_b_fixed\\B06_menus.mp4",
+      "source_trim_s": [
+        0.0,
+        24.5
+      ],
+      "mode": "natural",
+      "on_screen_label": "v3.4 漢化設定 · 本地化 N64 手柄按鍵圖 · 亮度 [零改動原流程]",
+      "description": "OPTION 選項 -> BUTTON CONFIG 漢化手柄圖 -> 自動換槍/音量/亮度 -> 主菜單 -> 存檔空槽"
+    },
+    {
+      "id": "03",
+      "start_s": 46.5,
+      "end_s": 56.5,
+      "duration_s": 10.0,
+      "source_file": "X:\\AGENT_SCRATCH\\clean_v34\\clips_a_fixed\\A02a_save_game.mp4",
+      "source_trim_s": [
+        5.0,
+        15.0
+      ],
+      "mode": "natural",
+      "on_screen_label": "v3.4 記憶卡存檔 · 確認保存 [隔離MPK]",
+      "description": "SAVE GAME -> 空槽位 -> 要保存在這裏嗎？ -> 保存 -> 已保存。"
+    },
+    {
+      "id": "04",
+      "start_s": 56.5,
+      "end_s": 67.0,
+      "duration_s": 10.5,
+      "source_file": "X:\\AGENT_SCRATCH\\clean_v34\\clips_a_fixed\\A02b_cold_load_fix.mp4",
+      "source_trim_s": [
+        5.5,
+        16.0
+      ],
+      "mode": "natural",
+      "on_screen_label": "v3.4 冷重啟讀檔 · 修復 POWER/EXP 力量與經驗對齊",
+      "description": "冷重啟 LOAD GAME -> 力量/經驗像素對齊修復 -> 要讀取此存檔嗎？ -> 已讀取。"
+    },
+    {
+      "id": "05",
+      "start_s": 67.0,
+      "end_s": 94.0,
+      "duration_s": 27.0,
+      "source_file": "X:\\AGENT_SCRATCH\\clean_v34\\clips_a_fixed\\A03_newgame_demo00.mp4",
+      "source_trim_s": [
+        0.0,
+        27.0
+      ],
+      "mode": "natural",
+      "on_screen_label": "v3.4 新遊戲 → 開場過場動畫 Demo 00 [原聲·繁中字幕]",
+      "description": "SINGLE PLAY -> 未來東京三島道場 3D 開場過場 -> 主角拔刀"
+    },
+    {
+      "id": "06",
+      "start_s": 94.0,
+      "end_s": 110.0,
+      "duration_s": 16.0,
+      "source_file": "X:\\AGENT_SCRATCH\\clean_v34\\clips_a_fixed\\A03b_demo00_dialogue.mp4",
+      "source_trim_s": [
+        3.8,
+        19.8
+      ],
+      "mode": "debug_cutscene",
+      "on_screen_label": "v3.4 開場過場 Demo 00（續）· 道場練刀 [調試直入過場·原聲]",
+      "description": "主角宮本宏道場揮砍竹蓆與鏡頭運鏡"
+    },
+    {
+      "id": "07",
+      "start_s": 110.0,
+      "end_s": 120.0,
+      "duration_s": 10.0,
+      "source_file": "X:\\AGENT_SCRATCH\\clean_v34\\clips_b_fixed\\B01a_ion.mp4",
+      "source_trim_s": [
+        0.0,
+        10.0
+      ],
+      "mode": "natural",
+      "on_screen_label": "v3.4 Ep1M1 沼澤 · 自然拾取離子槍與戰鬥 [零金手指原流程]",
+      "description": "關卡標題 MARSH -> 實機移動、自然拾取 Ion Blaster（離子槍!）、切換武器與戰鬥"
+    },
+    {
+      "id": "08",
+      "start_s": 120.0,
+      "end_s": 123.5,
+      "duration_s": 3.5,
+      "source_file": "X:\\AGENT_SCRATCH\\clean_v34\\clips_b_fixed\\B01a_ion.mp4",
+      "source_trim_s": [
+        14.5,
+        18.0
+      ],
+      "mode": "natural",
+      "on_screen_label": "v3.4 Ep1M1 沼澤 · 實機射擊戰鬥 [零金手指原流程]",
+      "description": "Ep1M1 沼澤實機交戰（跳過 10.5–14.0s 既有字形異常字幕，已如實披露）"
+    },
+    {
+      "id": "09",
+      "start_s": 123.5,
+      "end_s": 141.0,
+      "duration_s": 17.5,
+      "source_file": "X:\\AGENT_SCRATCH\\clean_v34\\clips_b_fixed\\B01b_skill.mp4",
+      "source_trim_s": [
+        0.0,
+        17.5
+      ],
+      "mode": "natural",
+      "on_screen_label": "v3.4 Ep1M1 沼澤 · 實機探索、戰鬥與續關 [零金手指原流程]",
+      "description": "EXP=2 實機戰鬥、爬梯探索與陣亡觸發 CONTINUE? 繼續"
+    },
+    {
+      "id": "10",
+      "start_s": 141.0,
+      "end_s": 157.0,
+      "duration_s": 16.0,
+      "source_file": "X:\\AGENT_SCRATCH\\clean_v34\\clips_b_fixed\\B02_pause.mp4",
+      "source_trim_s": [
+        0.0,
+        16.0
+      ],
+      "mode": "natural",
+      "on_screen_label": "v3.4 Ep1M1 沼澤 · 暫停菜單與局內設定 [零金手指原流程]",
+      "description": "START 暫停菜單 -> 局內 OPTION（立體/單聲、小/大、反固定說明）-> 返回暫停"
+    },
+    {
+      "id": "11",
+      "start_s": 157.0,
+      "end_s": 175.0,
+      "duration_s": 18.0,
+      "source_file": "X:\\AGENT_SCRATCH\\clean_v34\\clips_b_fixed\\B07_demo05.mp4",
+      "source_trim_s": [
+        0.0,
+        18.0
+      ],
+      "mode": "debug_cutscene",
+      "on_screen_label": "v3.4 Ep1 劇情過場 Demo 05 · 對話字幕 [調試直入過場·原聲繁中]",
+      "description": "Ep1 劇情對白 5 句繁中字幕（無插件 OSD）"
+    },
+    {
+      "id": "12",
+      "start_s": 175.0,
+      "end_s": 190.0,
+      "duration_s": 15.0,
+      "source_file": "X:\\AGENT_SCRATCH\\clean_v34\\clips_b_fixed\\B08_demo16.mp4",
+      "source_trim_s": [
+        0.0,
+        15.0
+      ],
+      "mode": "debug_cutscene",
+      "on_screen_label": "v3.4 Ep2 劇情過場 Demo 16 · 時空對峙 [調試直入過場·原聲繁中]",
+      "description": "時空漩渦對峙三島 4 句繁中字幕（無插件 OSD）"
+    },
+    {
+      "id": "13",
+      "start_s": 190.0,
+      "end_s": 216.0,
+      "duration_s": 26.0,
+      "source_file": "X:\\AGENT_SCRATCH\\clean_v34\\clips_b_fixed\\B03_ep2m3.mp4",
+      "source_trim_s": [
+        0.0,
+        26.0
+      ],
+      "mode": "cheat_debug",
+      "on_screen_label": "v3.4 Ep2M3 雅典衛城 3D 戰鬥 [調試直入·全武器秘籍]",
+      "description": "古希臘黃昏雅典衛城、探索跳躍、武士刀與轉管機槍對戰雙骷髏戰士"
+    },
+    {
+      "id": "14",
+      "start_s": 216.0,
+      "end_s": 237.5,
+      "duration_s": 21.5,
+      "source_file": "X:\\AGENT_SCRATCH\\clean_v34\\clips_b_fixed\\B04_ep3m1.mp4",
+      "source_trim_s": [
+        0.0,
+        21.5
+      ],
+      "mode": "cheat_debug",
+      "on_screen_label": "v3.4 Ep3M1 瘟疫村 3D 戰鬥 [調試直入·全武器秘籍]",
+      "description": "中世紀雪夜瘟疫村、石階推進、武士刀火花與轉管機槍射擊"
+    },
+    {
+      "id": "15",
+      "start_s": 237.5,
+      "end_s": 245.5,
+      "duration_s": 8.0,
+      "source_file": "X:\\AGENT_SCRATCH\\clean_v34\\clips_a_fixed\\A09a_ep4m6_stagename.mp4",
+      "source_trim_s": [
+        0.0,
+        8.0
+      ],
+      "mode": "debug_stage",
+      "on_screen_label": "v3.4 Ep4M6 關卡標題 · 第6關 核反應堆大廳 [調試直入]",
+      "description": "EPISODE 4 章 / MISSION 6 / 第6關 核反應堆大廳 與底部震動包滾動提示"
+    },
+    {
+      "id": "16",
+      "start_s": 245.5,
+      "end_s": 263.0,
+      "duration_s": 17.5,
+      "source_file": "X:\\AGENT_SCRATCH\\clean_v34\\clips_b_fixed\\B05_ep4m6.mp4",
+      "source_trim_s": [
+        0.0,
+        17.5
+      ],
+      "mode": "cheat_debug",
+      "on_screen_label": "v3.4 Ep4M6 核反應堆大廳 最終戰與續關 [調試直入·全武器秘籍]",
+      "description": "核反應堆大廳戰鬥、受擊閃紅、陣亡觸發中文 CONTINUE? 繼續 / YES 是 / NO 否"
+    },
+    {
+      "id": "17",
+      "start_s": 263.0,
+      "end_s": 277.0,
+      "duration_s": 14.0,
+      "source_file": "X:\\AGENT_SCRATCH\\clean_v34\\clips_a_fixed\\A10a_cutscene_demo25.mp4",
+      "source_trim_s": [
+        2.0,
+        16.0
+      ],
+      "mode": "debug_cutscene",
+      "on_screen_label": "v3.4 Ep4 劇情過場 Demo 25 · 秘密碼頭 [調試直入過場·原聲繁中]",
+      "description": "Ep4 劇情過場繁中字幕（這、這裏到底是…哪兒？ / 倒像個秘密碼頭…）"
+    },
+    {
+      "id": "18",
+      "start_s": 277.0,
+      "end_s": 300.0,
+      "duration_s": 23.0,
+      "source_file": "X:\\AGENT_SCRATCH\\clean_v34\\clips_a_fixed\\A10b_cutscene_demo43_end.mp4",
+      "source_trim_s": [
+        1.0,
+        24.0
+      ],
+      "mode": "debug_cutscene",
+      "on_screen_label": "v3.4 劇情過場 Demo 43 · 大刀往事 [調試直入過場·原聲繁中]",
+      "description": "浮世繪風格大刀背景敘事繁中字幕（三島大阪的陰謀 / 海老原薩史郎）"
+    }
+  ]
+}

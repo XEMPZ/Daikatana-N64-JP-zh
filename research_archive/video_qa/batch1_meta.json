@@ -1,0 +1,78 @@
+[
+  {
+    "name": "A01_boot_title_menus",
+    "file": "X:\\N64_PROJECT\\DOT_AGY_发布视频_20261229_1838\\A_main_video\\clips\\A01_boot_title_menus.mp4",
+    "frames_vi": [
+      220,
+      3040
+    ],
+    "png_count": 1000,
+    "duration_s": 33.33,
+    "raw_audio_dur_s": 65.04,
+    "audio_start_s": 31.71,
+    "audio_peak_all": 26109,
+    "audio_peak_clip": 8866,
+    "audio_rms_clip": 784.6,
+    "size_mb": 2.39,
+    "rec_wall_s": 67.0,
+    "polls": "[input-script] Shutdown after 3618 polls.",
+    "caption": "v3.4 實機冷啟動 · 菜單 · 中文手柄圖 [零改動原流程]"
+  },
+  {
+    "name": "A02a_save_game",
+    "file": "X:\\N64_PROJECT\\DOT_AGY_发布视频_20261229_1838\\A_main_video\\clips\\A02a_save_game.mp4",
+    "frames_vi": [
+      780,
+      1680
+    ],
+    "png_count": 450,
+    "duration_s": 15.0,
+    "raw_audio_dur_s": 32.58,
+    "audio_start_s": 17.58,
+    "audio_peak_all": 26109,
+    "audio_peak_clip": 9135,
+    "audio_rms_clip": 897.7,
+    "size_mb": 0.68,
+    "rec_wall_s": 34.1,
+    "polls": "[input-script] Shutdown after 2673 polls.",
+    "caption": "v3.4 記憶卡存檔 · 確認保存 [隔離MPK]"
+  },
+  {
+    "name": "A02b_cold_load_fix",
+    "file": "X:\\N64_PROJECT\\DOT_AGY_发布视频_20261229_1838\\A_main_video\\clips\\A02b_cold_load_fix.mp4",
+    "frames_vi": [
+      780,
+      1740
+    ],
+    "png_count": 480,
+    "duration_s": 16.0,
+    "raw_audio_dur_s": 33.62,
+    "audio_start_s": 17.62,
+    "audio_peak_all": 26109,
+    "audio_peak_clip": 9064,
+    "audio_rms_clip": 885.7,
+    "size_mb": 0.76,
+    "rec_wall_s": 34.9,
+    "polls": "[input-script] Shutdown after 2559 polls.",
+    "caption": "v3.4 冷重啟讀檔 · 修復 POWER/EXP 力量與經驗對齊"
+  },
+  {
+    "name": "A03_newgame_demo00",
+    "file": "X:\\N64_PROJECT\\DOT_AGY_发布视频_20261229_1838\\A_main_video\\clips\\A03_newgame_demo00.mp4",
+    "frames_vi": [
+      700,
+      2980
+    ],
+    "png_count": 1000,
+    "duration_s": 33.33,
+    "raw_audio_dur_s": 86.82,
+    "audio_start_s": 53.49,
+    "audio_peak_all": 26109,
+    "audio_peak_clip": 3271,
+    "audio_rms_clip": 489.1,
+    "size_mb": 5.68,
+    "rec_wall_s": 88.8,
+    "polls": "[input-script] Shutdown after 3628 polls.",
+    "caption": "v3.4 新遊戲 → 開場過場動畫 Demo 00 [原聲·繁中字幕]"
+  }
+]

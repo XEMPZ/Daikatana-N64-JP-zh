@@ -1,0 +1,71 @@
+{
+  "mpk_after_save": [
+    [
+      "DAIKATANA-F2013D6A.mpk",
+      131072,
+      "c124d790fac6cdf8feac0bec5dfe3bce8203a11545f4804177a8f5dc13f8b568"
+    ]
+  ],
+  "shots": [
+    {
+      "tag": "01_hover_save",
+      "file": "mpk_01_hover_save.png",
+      "mean": 11.6,
+      "std": 24.6
+    },
+    {
+      "tag": "02_save_empty",
+      "file": "mpk_02_save_empty.png",
+      "mean": 9.0,
+      "std": 16.4
+    },
+    {
+      "tag": "03_confirm_default_cancel",
+      "file": "mpk_03_confirm_default_cancel.png",
+      "mean": 11.4,
+      "std": 21.9
+    },
+    {
+      "tag": "04_confirm_hover_save",
+      "file": "mpk_04_confirm_hover_save.png",
+      "mean": 11.4,
+      "std": 21.9
+    },
+    {
+      "tag": "05_after_confirm_save",
+      "file": "mpk_05_after_confirm_save.png",
+      "mean": 12.0,
+      "std": 23.1
+    },
+    {
+      "tag": "06_hover_load",
+      "file": "mpk_06_hover_load.png",
+      "mean": 11.7,
+      "std": 24.7
+    },
+    {
+      "tag": "07_load_populated",
+      "file": "mpk_07_load_populated.png",
+      "mean": 10.1,
+      "std": 19.5
+    },
+    {
+      "tag": "08_load_confirm_or_result",
+      "file": "mpk_08_load_confirm_or_result.png",
+      "mean": 12.1,
+      "std": 23.4
+    },
+    {
+      "tag": "09_load_after_dd",
+      "file": "mpk_09_load_after_dd.png",
+      "mean": 12.1,
+      "std": 23.6
+    },
+    {
+      "tag": "10_after_load_confirm",
+      "file": "mpk_10_after_load_confirm.png",
+      "mean": 12.1,
+      "std": 23.6
+    }
+  ]
+}
