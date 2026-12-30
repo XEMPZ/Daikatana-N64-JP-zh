@@ -1,0 +1,42 @@
+{
+  "patch/Daikatana_JP_zh_v1.1.ips": {
+    "patch_sha256": "ab177dc3046603ba54533b7aa3aa83336c2dad17d67110a59e3e4885982ed8f5",
+    "reconstructed_rom_sha256": "dd2452011fc270515aa4ff02831ea220b5279054ec493cc787fa627e2db2973b"
+  },
+  "patch/Daikatana_JP_zh_v2.0.ips": {
+    "patch_sha256": "870640af53ce2bdce371c4e625bb605904c95b0bcfe8ab1f4c063cd738ab75cc",
+    "reconstructed_rom_sha256": "431103e1d06912e4b49ccffddaed60ded8355c77618dca1dbccb1481a72952a3"
+  },
+  "patch/Daikatana_JP_zh_v3.0.ips": {
+    "patch_sha256": "7f39ac11ae4b4b605e22e602b19e6b7f2b1031577cfc55ee0abdeb4380362a9b",
+    "reconstructed_rom_sha256": "3a39fb22eead672dd7534fb82a6baf61bbe8e2f470bec2a720be072530322e91"
+  },
+  "patch/Daikatana_JP_zh_v3.1.ips": {
+    "patch_sha256": "d4c17cbeff1f819feb777702f69b0fc63e873b224058d2415da70985825c8090",
+    "reconstructed_rom_sha256": "97e5b7e558548b42235afc026ac6c5e251dc05f5c309396f470a9118edb366b3"
+  },
+  "patch/Daikatana_JP_zh_v3.4.ips": {
+    "patch_sha256": "022737956809f57f3b3897cd630ba6905fa4d707898e9a4edccf86c12e34c1b6",
+    "reconstructed_rom_sha256": "eca77d158d31004628783e0aee69340f211b001b96c2973ce9c82835f273b7bf"
+  },
+  "patch/Daikatana_JP_zh_v3.6.ips": {
+    "patch_sha256": "d19659c7b24c8555d6ee6e7b0e499b8419c0d2791390db941a268a18214891cd",
+    "reconstructed_rom_sha256": "f06653286631a3487906a2062928d1f8e2cc44c5e67bd8df81c95d17bd849a86"
+  },
+  "research_archive/v1.0-beta/Daikatana_JP_zh_latest.ips": {
+    "patch_sha256": "97844f49a76d62f77503ef2bc0f0369b4ea80375b4d81ae012789f591a2cc518",
+    "reconstructed_rom_sha256": "407a34ea30a201b5d15a2f6b3252f58556b1ca61912700ff0624a1d137c478d1"
+  },
+  "research_archive/zh_qa_v32/Daikatana_JP_zh_v3.2_candidate.ips": {
+    "patch_sha256": "1a60e5e6ebfd733e68b02c153bb3faa4b4345b323bc1c5d76db408965816dfd1",
+    "reconstructed_rom_sha256": "f771cb69e842f7262fa746e9b5455479d0983a6669c2d01f1e87b63372e75ac1"
+  },
+  "research_archive/zh_qa_v33/Daikatana_JP_zh_v3.3_candidate.ips": {
+    "patch_sha256": "bc4906bdfe6ae9f65ff13bab521c4b9b7e08a5585fb3bedbf261e3365aeadf1c",
+    "reconstructed_rom_sha256": "e307f3430d49d14de41a0ebeafb60c3dd58c1586669603826c1f0b1469e6ace1"
+  },
+  "research_archive/zh_qa_v35/Daikatana_JP_zh_v3.5.ips": {
+    "patch_sha256": "846bceacbb269eecaae4e807555bd07b21cdbf356310ad65559855c154f0aeaf",
+    "reconstructed_rom_sha256": "1fd0c5cdc4ed5f81166229b887006fa5fc7ea2b1bd8f70b56d7fbe9d210c28aa"
+  }
+}

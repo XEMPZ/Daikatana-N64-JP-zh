@@ -1,0 +1,58 @@
+{
+  "attempts": 1,
+  "rom": "PROJECT_ROOT/work/phase2_stage_c_v10beta_stage_name/Daikatana_JP_zh_v1.0-beta_stage-name.z64",
+  "rom_sha256": "407a34ea30a201b5d15a2f6b3252f58556b1ca61912700ff0624a1d137c478d1",
+  "emulator": "Mupen64Plus 2.5.9",
+  "emumode": 2,
+  "execution": "Dynarec",
+  "video_plugin": "Glide64mk2",
+  "rsp_plugin": "HLE",
+  "audio": "dummy; no audio loopback",
+  "memory_log": "Core: Initializing 4 RDRAM modules for a total of 8 MB",
+  "controller_log": "Input: 1 controller(s) found, 1 plugged in and usable in the emulator",
+  "events": [
+    {
+      "input": "Shift_L (A)",
+      "wait_s": 16,
+      "purpose": "memory notice continue",
+      "emulator_alive_after_wait": true
+    },
+    {
+      "input": "Shift_L (A)",
+      "wait_s": 20,
+      "purpose": "main menu continue",
+      "emulator_alive_after_wait": true
+    },
+    {
+      "input": "Shift_L (A)",
+      "wait_s": 12,
+      "purpose": "single player start",
+      "emulator_alive_after_wait": true
+    },
+    {
+      "input": "Shift_L (A)",
+      "wait_s": 20,
+      "purpose": "skip intro 1",
+      "emulator_alive_after_wait": true
+    },
+    {
+      "input": "Shift_L (A)",
+      "wait_s": 20,
+      "purpose": "skip intro 2",
+      "emulator_alive_after_wait": true
+    },
+    {
+      "input": "Shift_L (A)",
+      "wait_s": 20,
+      "purpose": "skip intro 3 / StageName",
+      "emulator_alive_after_wait": true
+    }
+  ],
+  "screenshot": "PROJECT_ROOT/work/phase2_stage_c_v10beta_stage_name/runtime_smoke/stage_name_single_attempt.png",
+  "screenshot_bytes": 546575,
+  "visual_verdict": "静态已写、显示未验；唯一截图为 MARSH 游戏 HUD，未到 StageName 目标页面。",
+  "log": "PROJECT_ROOT/work/phase2_stage_c_v10beta_stage_name/runtime_smoke/emulator.log",
+  "target_page_reached": false,
+  "process_stopped_after_capture": true,
+  "stop_reason": "测试脚本在单张截图后发送 SIGTERM 关闭模拟器；没有第二次启动。"
+}

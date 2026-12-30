@@ -1,0 +1,86 @@
+{
+  "version": "v1.0-beta",
+  "rom_path": "PROJECT_ROOT/dist/Daikatana_JP_zh_latest.z64",
+  "source_version": "v0.9",
+  "source_sha256": "02ae9d7fdfad648af1e0eb43e166adfd0201c629a38e37953e2011e594fae3d0",
+  "source_crc1": "702F1BE9",
+  "source_crc2": "3324A46E",
+  "rom_size_bytes": 16777216,
+  "sha256": "407a34ea30a201b5d15a2f6b3252f58556b1ca61912700ff0624a1d137c478d1",
+  "crc_algorithm": "CIC-6102/7101",
+  "crc1": "C9D7A422",
+  "crc2": "263327B3",
+  "body_write_allowlist": [
+    {
+      "range": "[0x04961C,0x049628)",
+      "purpose": "StageName EPISODE %d -> 第%d章"
+    },
+    {
+      "range": "[0x049628,0x049634)",
+      "purpose": "StageName MISSION %d -> 第%d关"
+    }
+  ],
+  "changed_body_byte_count_from_v0.9": 20,
+  "unexpected_body_changes": 0,
+  "localized_strings": [
+    {
+      "name": "EPISODE",
+      "source": "EPISODE %d",
+      "translation": "第%d章",
+      "offset": "0x04961C",
+      "range": "[0x04961C,0x049628)",
+      "capacity": 12,
+      "bytes": "F6 25 64 F5 00",
+      "format_markers_preserved": ["%d"]
+    },
+    {
+      "name": "MISSION",
+      "source": "MISSION %d",
+      "translation": "第%d关",
+      "offset": "0x049628",
+      "range": "[0x049628,0x049634)",
+      "capacity": 12,
+      "bytes": "F6 25 64 8B 00",
+      "format_markers_preserved": ["%d"]
+    }
+  ],
+  "glyphs": {
+    "第": {"code": "0xF6", "slot": "0xA2"},
+    "章": {"code": "0xF5", "slot": "0xA1"},
+    "关": {"code": "0x8B", "slot": "0x34"}
+  },
+  "ips": {
+    "path": "PROJECT_ROOT/dist/Daikatana_JP_zh_latest.ips",
+    "base_sha256": "d733debf3a38c643127d58e84b086f44948bd630bf6449030db8cea1ca51abf8",
+    "base_crc1": "9D7E3C4B",
+    "base_crc2": "E60F4A6C",
+    "patch_sha256": "97844f49a76d62f77503ef2bc0f0369b4ea80375b4d81ae012789f591a2cc518",
+    "patch_bytes": 34810,
+    "records": 642,
+    "roundtrip_exact": true,
+    "target_sha256": "407a34ea30a201b5d15a2f6b3252f58556b1ca61912700ff0624a1d137c478d1"
+  },
+  "validation": {
+    "source_hash_matched": true,
+    "source_string_bytes_matched": true,
+    "field_boundaries_and_capacity_verified": true,
+    "glyph_codes_and_slots_matched": true,
+    "readback_matched": true,
+    "unexpected_body_changes": 0,
+    "crc_verified": true,
+    "ips_reconstructed_exact_rom": true,
+    "runtime_stage_name_display": "static written, display unverified",
+    "single_smoke_attempt": {
+      "emulator": "Mupen64Plus 2.5.9",
+      "emumode": 2,
+      "execution": "Dynarec",
+      "video_plugin": "Glide64mk2",
+      "rsp_plugin": "HLE",
+      "audio": "dummy; no audio loopback",
+      "memory": "8MB",
+      "screenshot": "stage_name_single_attempt.png",
+      "result": "Reached MARSH gameplay HUD, not the StageName page that displays EPISODE/MISSION; no retry."
+    },
+    "v0_9_startup_smoke": "incomplete as recorded; not reopened"
+  }
+}
