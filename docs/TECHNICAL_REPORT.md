@@ -1,5 +1,7 @@
 # 大刀 (John Romero's Daikatana, JP, N64) 汉化技术报告
 
+> 2026-12-31：v3.7（WB2R2）MiSTer 启动、低/高画质游戏内菜单短测通过。本文为历史研究记录，后续结论见 [实机修复报告](../research_archive/hardware_fix_20261231/README.md)。
+
 - 原始干净 ROM（Z64）：SHA-256 `d733debf3a38c643127d58e84b086f44948bd630bf6449030db8cea1ca51abf8`（`16,777,216 B`，CRC `9D7E3C4B / E60F4A6C`；原文件 V64 字节序 `37 80 40 12`）。
 - 本报告仅记录可复现的逆向结果、补丁架构、字库实验与实测验证数据。
 

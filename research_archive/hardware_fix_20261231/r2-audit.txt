@@ -1,0 +1,47 @@
+WB2 diff 25004 bytes 0xfb0b68 to 0xfb7cff
+{'sp': '0x803ff400', 'path': 'init', 'counts': Counter({'rom_lw': 1536, 'cache_19': 384, 'written_lines': 384, 'cache_10': 56}), 'exact': True, 'mismatched_bytes': 0, 'fetch': '27bdffc0'}
+{'sp': '0x803ff400', 'path': 'glyph', 'counts': Counter({'rom_lw': 32, 'cache_19': 8, 'written_lines': 8}), 'exact': True, 'mismatched_bytes': 0}
+{'sp': '0x803ff000', 'path': 'init', 'counts': Counter({'rom_lw': 1536, 'written_lines': 384, 'cache_19': 384, 'cache_10': 56}), 'exact': True, 'mismatched_bytes': 0, 'fetch': '27bdffc0'}
+{'sp': '0x803ff000', 'path': 'glyph', 'counts': Counter({'rom_lw': 32, 'cache_19': 8, 'written_lines': 8}), 'exact': True, 'mismatched_bytes': 0}
+New glyph miss and writeback simulations 201
+SystemError 2 direct calls 0x8022df08 0x8022df34
+ContPak 13 direct calls 0x8022e80c 0x8022e844 0x80230900 0x802309e8 0x80230a28 0x80230ce4 0x80230d24 0x80230dd4 0x80230e00 0x80230e2c 0x80230e58 0x80230e8c 0x80233568
+Title 0 direct calls
+MainSelect 50 direct calls 0x80230058 0x802300f4 0x80230188 0x802301c8 0x802301f4 0x80230288 0x80230324 0x802303b8 0x80230424 0x80230490 0x8023050c 0x80230588 0x802305d8 0x802306ec 0x80230730 0x80230760 0x80230790 0x802307c0 0x802307f0 0x8023086c 0x80230a4c 0x80230ab4 0x80230ba0 0x80230be8 0x80230c14 0x80230c88 0x80230cf0 0x80230d64 0x80230dcc 0x80230e34 0x80230e9c 0x80230f04 0x80230f4c 0x80230f78 0x80231008 0x80231070 0x802310b8 0x802310e4 0x8023112c 0x80231158 0x8023121c 0x80231a40 0x80231ca0 0x80231e00 0x80232a10 0x80232a3c 0x80232a80 0x80232ac0 0x80232b2c 0x80232b94
+StageName 2 direct calls 0x8022eab0 0x8022eb14
+Demo 0 direct calls
+Game 63 direct calls 0x80230c60 0x80230cc8 0x80230d10 0x80230d3c 0x80230e28 0x80230e70 0x80230e9c 0x80230f10 0x80230f78 0x80230fec 0x80231054 0x802310bc 0x80231124 0x8023118c 0x802311d4 0x80231200 0x80231248 0x80231274 0x802312f8 0x80231364 0x802313cc 0x80231448 0x802314b4 0x8023151c 0x80231914 0x8023197c 0x802319c4 0x802319f0 0x80231adc 0x80231b24 0x80231b50 0x80231bc4 0x80231c2c 0x80231ca0 0x80231d08 0x80231d70 0x80231dd8 0x80231e40 0x80231e88 0x80231eb4 0x80231efc 0x80231f28 0x80231fa4 0x80232010 0x80232078 0x802320f4 0x80232160 0x802321c8 0x802324f4 0x80232868 0x80232894 0x80232900 0x80232968 0x802329ac 0x802329d8 0x80232a44 0x80232aac 0x8023d0cc 0x8023d0f8 0x80243f4c 0x80243f78 0x80243fe8 0x80244018
+mGame 5 direct calls 0x8022fe14 0x8022ff80 0x8022ffe8 0x80230090 0x80230110
+wb-low frames 21 Game 2012 4151 fingerprint 89418c9b states [(0, -1), (1, 0), (1, 1), (1, 2), (1, 3), (1, 4)]
+pause 2460 glyphs 8 x extent 212 228 texture step Counter({(2048, 2048): 8}) dl 801f1b40
+option0 2860 glyphs 29 x extent 136 268 texture step Counter({(2048, 2048): 29}) dl 801f48d0
+r2-low frames 23 Game 2012 4721 fingerprint 243e4b11 states [(0, -1), (1, 0), (1, 1), (1, 2), (1, 3), (1, 4), (1, 5), (1, 6), (1, 7), (1, 8), (1, 9), (2, -1)]
+pause 2460 glyphs 8 x extent 214 242 texture step Counter({(1024, 1024): 8}) dl 801f1b40
+option0 2860 glyphs 29 x extent 137 271 texture step Counter({(1024, 1024): 29}) dl 801f48d0
+option1 2980 glyphs 27 x extent 80 269 texture step Counter({(1024, 1024): 27}) dl 801f46c0
+option2 3110 glyphs 27 x extent 80 269 texture step Counter({(1024, 1024): 27}) dl 801f46c0
+option3 3230 glyphs 28 x extent 175 284 texture step Counter({(1024, 1024): 28}) dl 801f4858
+option4 3360 glyphs 27 x extent 76 267 texture step Counter({(1024, 1024): 27}) dl 801f4770
+option5 3480 glyphs 27 x extent 121 267 texture step Counter({(1024, 1024): 27}) dl 801f4630
+option6 3610 glyphs 27 x extent 116 267 texture step Counter({(1024, 1024): 27}) dl 801f4820
+option7 3730 glyphs 27 x extent 80 269 texture step Counter({(1024, 1024): 27}) dl 801f46c0
+option8 3860 glyphs 27 x extent 101 293 texture step Counter({(1024, 1024): 27}) dl 801f4820
+option9 3980 glyphs 25 x extent 175 267 texture step Counter({(1024, 1024): 25}) dl 801f4380
+exit 4360 glyphs 13 x extent 109 281 texture step Counter({(1024, 1024): 13}) dl 801f2338
+wb-high frames 21 Game 2488 4178 fingerprint 89418c9b states [(0, -1), (1, 0), (1, 1), (1, 2), (1, 3), (1, 4)]
+pause 3010 glyphs 8 x extent 192 240 texture step Counter({(1024, 1024): 8}) dl 801f1b40
+option0 3410 glyphs 29 x extent 136 300 texture step Counter({(1024, 1024): 29}) dl 801f48d0
+r2-high frames 25 Game 2488 5278 fingerprint 243e4b11 states [(0, -1), (1, 0), (1, 1), (1, 2), (1, 3), (1, 4), (1, 5), (1, 6), (1, 7), (1, 8), (1, 9), (2, -1)]
+pause 3010 glyphs 8 x extent 214 240 texture step Counter({(1024, 1024): 8}) dl 801f1b40
+option0 3410 glyphs 29 x extent 129 283 texture step Counter({(1024, 1024): 29}) dl 801f48d0
+option1 3530 glyphs 27 x extent 80 269 texture step Counter({(1024, 1024): 27}) dl 801f46c0
+option2 3660 glyphs 27 x extent 80 269 texture step Counter({(1024, 1024): 27}) dl 801f46c0
+option3 3780 glyphs 28 x extent 175 280 texture step Counter({(1024, 1024): 28}) dl 801f4858
+option4 3910 glyphs 27 x extent 76 267 texture step Counter({(1024, 1024): 27}) dl 801f4770
+option5 4030 glyphs 27 x extent 113 267 texture step Counter({(1024, 1024): 27}) dl 801f4630
+option6 4160 glyphs 27 x extent 116 267 texture step Counter({(1024, 1024): 27}) dl 801f4988
+option7 4280 glyphs 27 x extent 80 269 texture step Counter({(1024, 1024): 27}) dl 801f46c0
+option8 4410 glyphs 27 x extent 101 293 texture step Counter({(1024, 1024): 27}) dl 801f4820
+option9 4530 glyphs 25 x extent 175 267 texture step Counter({(1024, 1024): 25}) dl 801f4380
+exit 4910 glyphs 13 x extent 110 279 texture step Counter({(1024, 1024): 13}) dl 801f2338
+Checks complete

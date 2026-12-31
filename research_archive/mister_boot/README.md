@@ -1,5 +1,7 @@
 # MiSTer N64 cold-start compatibility: unresolved (2026-12-30)
 
+> 2026-12-31：v3.7（WB2R2）MiSTer 启动、低/高画质游戏内菜单短测通过。本文为历史研究记录，后续结论见 [实机修复报告](../hardware_fix_20261231/README.md)。
+
 This is a diagnostic handoff, not a new release or fix. The v3.6 patch is unchanged.
 
 ## Hardware observations

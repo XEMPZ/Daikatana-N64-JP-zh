@@ -7,6 +7,17 @@
     "sha256_v64_n64": "6b0078ecf8b0db689b0d300c68ae3ca2ecee52088b2b7dc9b9c98bbe7916c261"
   },
   "patches": {
+    "v3.7": {
+      "ips": "Daikatana_JP_zh_v3.7.ips",
+      "ips_bytes": 372539,
+      "ips_records": 234,
+      "ips_sha256": "938ca4deb21a25e113d0581ea31d34f8d183fe51d155b9d571f9d954aa7a79e3",
+      "output_sha256": "8ff0ab1271f01f1c1bc052cbe19b25c0d2ce351c272dd3395f6dd16b3b83256c",
+      "crc": "DA9A9482 / FFC392BD",
+      "pj64_rdb_key": "[DA9A9482-FFC392BD-C:4A]",
+      "status": "recommended",
+      "description": "WB2R2：修复D-cache错误调用导致MiSTer/SC64启动黑屏；重新布局高/低画质游戏内暂停及选项中文旁注。2026-12-31 MiSTer用户实测通过，SC64尚待新版复测；无全通关保证。"
+    },
     "v3.6": {
       "ips": "Daikatana_JP_zh_v3.6.ips",
       "ips_bytes": 346806,
@@ -15,7 +26,7 @@
       "output_sha256": "f06653286631a3487906a2062928d1f8e2cc44c5e67bd8df81c95d17bd849a86",
       "crc": "DA9A97FA / 01AFD0BA",
       "pj64_rdb_key": "[DA9A97FA-01AFD0BA-C:4A]",
-      "status": "recommended",
+      "status": "historical_hardware_issue",
       "description": "最新推荐版：修复全游戏 10 个关卡内嵌剧情包乱码（121 条，字库扩容至 1,237 字）、根治 CACHE_SLOTS 导入覆盖导致暂停/OPTION/BUTTON CONFIG/主菜单动态旁注消失的致命 Bug（强制锁定 48 槽并加二进制断言）、SLOW/FAST 移至滑块下方居中"
     },
     "v3.4": {

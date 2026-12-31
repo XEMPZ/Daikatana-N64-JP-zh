@@ -1,0 +1,17 @@
+{
+  "version": "v3.7",
+  "variant": "WB2R2",
+  "name": "WB2R2",
+  "base_sha256": "cc2eea940a6abc20d40367e06f2d41a80d306dc03d1d8c0120e750c5d05aac2d",
+  "sha256": "8ff0ab1271f01f1c1bc052cbe19b25c0d2ce351c272dd3395f6dd16b3b83256c",
+  "ips_sha256": "938ca4deb21a25e113d0581ea31d34f8d183fe51d155b9d571f9d954aa7a79e3",
+  "ips_bytes": 372539,
+  "records": 234,
+  "crc": "da9a9482ffc392bd",
+  "code_len": 1780,
+  "extra_len": 1048,
+  "glyphs": 201,
+  "end": "0xfb7d00",
+  "user_mister": "2026-12-31 20:36 confirmed",
+  "sc64": "new patch untested"
+}

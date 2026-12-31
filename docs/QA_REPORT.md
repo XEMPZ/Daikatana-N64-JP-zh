@@ -1,5 +1,7 @@
 # QA 测试报告 (`v3.1`)
 
+> 2026-12-31：v3.7（WB2R2）MiSTer 启动、低/高画质游戏内菜单短测通过。本文为历史研究记录，后续结论见 [实机修复报告](../research_archive/hardware_fix_20261231/README.md)。
+
 被测 ROM：`Daikatana_JP_zh_v3.1.z64`（SHA-256 `97e5b7e558548b42235afc026ac6c5e251dc05f5c309396f470a9118edb366b3`，CRC `8FBF4E66 / BEED3D6B`，PJ64 RDB 键 `[8FBF4E66-BEED3D6B-C:4A]`）。
 
 ## 1. `v3.0 → v3.1` 缺陷排查与修复验证

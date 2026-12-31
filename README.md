@@ -2,14 +2,15 @@
 
 本项目为 N64 日版《大刀》（`John Romero's Daikatana (Japan)`）的爱好者汉化研究、补丁与攻略仓库。**不包含任何原版游戏 ROM、已打补丁 ROM、BIOS 或 Windows 专有字体。** 请自备合法持有的干净日版 ROM 应用 IPS 补丁。
 
-> **2026-12-30 实机兼容性更新：** MiSTer N64 核心在汉化版按 A 离开标题时出现黑屏；原盘无此问题，精确软件模拟器未复现。暂停进一步修复，等待独立玩家复现。见 [诊断记录](research_archive/mister_boot/README.md)。完整[研究结项归档](research_archive/README.md)已提供。
+> **2026-12-31 实机兼容性更新：v3.7（WB2R2）已通过用户 MiSTer 冷启动及游戏内高/低画质菜单短测。** 修复 v3.6 缓存错误导致的标题黑屏、低画质旁注碎裂与高画质扁字越界。早期 SC64 玩家复现的是旧版，修正版仍待 SC64 复测，不宣称全通关。见 [修复报告](research_archive/hardware_fix_20261231/README.md)。
 
 ## 版本选择
 
 | 版本 | 特色 | 补丁文件 | Project64 RDB 键 |
 | --- | --- | --- | --- |
-| **`v3.6`（最新推荐）** | **在 `v3.4` 基础上补全翻译全部 `10` 个关卡内嵌剧情包（`Ep1M1..Ep4M2`，`121` 条，消除 `Ep1M1` 机枪房等全关乱码，字库 `1,237` 字）、根治 `CACHE_SLOTS` 被导入覆盖回 `64` 导致 `Pause`/`OPTION`/`BUTTON CONFIG` 左半边/`MainSelect` 中文消失的致命 Bug（锁定 `48` 槽 + 硬性二进制断言）、`SLOW`/`FAST` 移至滑块下方居中** | [patch/Daikatana_JP_zh_v3.6.ips](patch/Daikatana_JP_zh_v3.6.ips) | `[DA9A97FA-01AFD0BA-C:4A]` |
-| `v3.4`（实验存档） | 扩容 `6 KB` 实机安全 RDRAM 旁注区、补齐 8 类拾取/技能横幅后缀匹配、修复低分渲染同步与 `Ep4M6` 关名、修复 `ContPak` 读档 `POWER/EXP` 溢出（**存在 `CACHE_SLOTS=64` 覆写表头与 10 个关卡内嵌剧情包未译 Bug，请改用 `v3.6`**） | [patch/Daikatana_JP_zh_v3.4.ips](patch/Daikatana_JP_zh_v3.4.ips) | `[8FBF5D66-598C6411-C:4A]` |
+| **`v3.7`（最新推荐，MiSTer 实测）** | 修复实机开场黑屏；修复游戏内低/高画质菜单中文旁注，保留 v3.6 全部剧情汉化。 | [patch/Daikatana_JP_zh_v3.7.ips](patch/Daikatana_JP_zh_v3.7.ips) | [DA9A9482-FFC392BD-C:4A] |
+| `v3.6`（历史版，实机黑屏） | **在 `v3.4` 基础上补全翻译全部 `10` 个关卡内嵌剧情包（`Ep1M1..Ep4M2`，`121` 条，消除 `Ep1M1` 机枪房等全关乱码，字库 `1,237` 字）、根治 `CACHE_SLOTS` 被导入覆盖回 `64` 导致 `Pause`/`OPTION`/`BUTTON CONFIG` 左半边/`MainSelect` 中文消失的致命 Bug（锁定 `48` 槽 + 硬性二进制断言）、`SLOW`/`FAST` 移至滑块下方居中** | [patch/Daikatana_JP_zh_v3.6.ips](patch/Daikatana_JP_zh_v3.6.ips) | `[DA9A97FA-01AFD0BA-C:4A]` |
+| `v3.4`（实验存档） | 扩容 `6 KB` 实机安全 RDRAM 旁注区、补齐 8 类拾取/技能横幅后缀匹配、修复低分渲染同步与 `Ep4M6` 关名、修复 `ContPak` 读档 `POWER/EXP` 溢出（**存在 `CACHE_SLOTS=64` 覆写表头与 10 个关卡内嵌剧情包未译 Bug，请改用 `v3.7`**） | [patch/Daikatana_JP_zh_v3.4.ips](patch/Daikatana_JP_zh_v3.4.ips) | `[8FBF5D66-598C6411-C:4A]` |
 | `v3.1`（历史稳定） | 完整汉化 `312×312` 手柄按键图（右侧 6 处暖金繁中说明 + 左侧 4 项动态键位正下方居中）、修复 `0.75×` 缩放花字（1:1 原生 `16px` 混排）、红框外对齐与 `OPTION` 排版精修 | [patch/Daikatana_JP_zh_v3.1.ips](patch/Daikatana_JP_zh_v3.1.ips) | `[8FBF4E66-BEED3D6B-C:4A]` |
 | `v3.0` | 繁体旧字形首版（保留英文 UI 与 17 关 Logo + 旁注小字，6 个非 JIS 口语缺字书面化清零） | [patch/Daikatana_JP_zh_v3.0.ips](patch/Daikatana_JP_zh_v3.0.ips) | `[8C377166-BF46F845-C:4A]` |
 | `v2.0` | 全简体中文（`SimSun2.TTC`），替换全部 UI、提示贴图与 17 关 Logo，突破 960 字过场字库上限（6,144 字） | [patch/Daikatana_JP_zh_v2.0.ips](patch/Daikatana_JP_zh_v2.0.ips) | `[7A59EE37-5B1051B9-C:4A]` |
@@ -25,7 +26,7 @@
 | --- | --- | --- |
 | ![PauseOpt](docs/images/v35_pause_opt_matrix.png) | ![ReproRA](docs/images/repro_ra_sheet.png) | ![PickupBanners](docs/images/v34_pickup_banners_grid.png) |
 
-> **`v3.6` 说明**：`v3.6` 未重新录制演示视频（Release `v3.1` 保留历史 5 分钟展示视频）。`v3.5` 构建时仍受 `CACHE_SLOTS=64` 导入顺序 Bug 影响，故未单独发布补丁，仅保留 `data/build_report_v3.5.json` 供回溯；请直接使用 **`v3.6`**。`Demo 00` 底部闪烁细条已用未修改原盘实证为原游戏 + `GLideN64` 过扫描边界未清屏所致（非汉化引入），在 RetroArch 将 `mupen64plus-OverscanBottom` 调至 `6`～`8` px 即可消除。详见 [QA 报告](docs/QA_REPORT.md) 与 [已知问题](docs/KNOWN_ISSUES.md)。
+> **`v3.6` 说明**：`v3.6` 未重新录制演示视频（Release `v3.1` 保留历史 5 分钟展示视频）。`v3.5` 构建时仍受 `CACHE_SLOTS=64` 导入顺序 Bug 影响，故未单独发布补丁，仅保留 `data/build_report_v3.5.json` 供回溯；请直接使用最新 **`v3.7`**。`Demo 00` 底部闪烁细条已用未修改原盘实证为原游戏 + `GLideN64` 过扫描边界未清屏所致（非汉化引入），在 RetroArch 将 `mupen64plus-OverscanBottom` 调至 `6`～`8` px 即可消除。详见 [QA 报告](docs/QA_REPORT.md) 与 [已知问题](docs/KNOWN_ISSUES.md)。
 
 ## 预览（`v3.4` 存档验证）
 
@@ -54,8 +55,8 @@
 自动支持 V64（`.n64`，`37 80 40 12`，SHA-256 `6b0078ecf8b0db689b0d300c68ae3ca2ecee52088b2b7dc9b9c98bbe7916c261`）与 Z64（`.z64`，`80 37 12 40`，SHA-256 `d733debf3a38c643127d58e84b086f44948bd630bf6449030db8cea1ca51abf8`）字节序，校验原盘 SHA-256 且不修改原文件：
 
 ```powershell
-# 默认应用最新推荐版 v3.6（也可指定 --version v3.4 / v3.1）
-python patch/apply_patch.py "你的干净日版ROM.n64" --version v3.6
+# 默认应用最新推荐版 v3.7（也可指定 --version v3.4 / v3.1）
+python patch/apply_patch.py "你的干净日版ROM.n64" --version v3.7
 ```
 
 仅校验不写出 ROM 时加 `--verify`。在 **Project64 3.0** 中运行前，请在 `Config/Project64.rdb` 中添加对应版本条目并设置 `Linking=Off`（详见 [已知问题](docs/KNOWN_ISSUES.md)）。

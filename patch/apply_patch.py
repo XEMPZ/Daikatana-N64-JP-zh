@@ -48,7 +48,7 @@ def apply_ips(orig: bytes, ips: bytes) -> bytes:
 def main():
     ap = argparse.ArgumentParser(description="Apply Daikatana (JP) N64 Chinese localization IPS patch")
     ap.add_argument("rom", help="Path to clean Daikatana (JP) ROM (.n64 V64 or .z64 Z64)")
-    ap.add_argument("--version", choices=["v3.6", "v3.4", "v3.1", "v3.0", "v2.0", "v1.1"], default="v3.6")
+    ap.add_argument("--version", choices=["v3.7", "v3.6", "v3.4", "v3.1", "v3.0", "v2.0", "v1.1"], default="v3.7")
     ap.add_argument("-o", "--out", help="Output .z64 path")
     ap.add_argument("--verify", action="store_true", help="Verify only; do not write output ROM")
     args = ap.parse_args()
